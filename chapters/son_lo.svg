@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -100 218 250" width="218" height="250">
+  <!-- Chapter 1, Sơn Lộ: đường núi hoang lúc chạng vạng, xa xa là cờ sơn trại -->
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121d33"/>
+      <stop offset=".7" stop-color="#2c3654"/>
+      <stop offset="1" stop-color="#433c55"/>
+    </linearGradient>
+    <radialGradient id="moonhalo">
+      <stop offset="0" stop-color="#e9e2c6" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e9e2c6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect y="-100" width="218" height="250" fill="url(#dusk)"/>
+  <g fill="#e8eef7">
+    <circle cx="14" cy="-80" r=".9" opacity=".55"/><circle cx="96" cy="-88" r="1" opacity=".6"/><circle cx="132" cy="-60" r=".7" opacity=".4"/>
+    <circle cx="186" cy="-84" r=".9" opacity=".5"/><circle cx="160" cy="-30" r=".7" opacity=".35"/><circle cx="20" cy="-22" r=".7" opacity=".35"/>
+    <circle cx="112" cy="-18" r=".6" opacity=".35"/><circle cx="206" cy="-44" r=".7" opacity=".4"/>
+  </g>
+  <circle cx="58" cy="-44" r="32" fill="url(#moonhalo)"/>
+  <circle cx="58" cy="-44" r="11" fill="#e9e2c6" opacity=".92"/>
+  <!-- Dãy núi xa -->
+  <path d="M0 34 L20 10 L36 22 L62 -12 L86 14 L106 0 L130 26 L154 -6 L178 16 L198 4 L218 18 V150 H0 Z" fill="#26344f"/>
+  <!-- Núi giữa, sơn trại trên sườn phải -->
+  <path d="M0 76 L28 46 L50 62 L84 30 L116 60 L148 40 L180 66 L218 48 V150 H0 Z" fill="#1d2a43"/>
+  <g stroke="#4b5f80" stroke-width="1" stroke-linecap="round">
+    <line x1="138" y1="52" x2="138" y2="44"/><line x1="142" y1="50" x2="142" y2="42"/><line x1="146" y1="48" x2="146" y2="40"/>
+    <line x1="150" y1="49" x2="150" y2="41"/><line x1="154" y1="51" x2="154" y2="43"/>
+    <line x1="146" y1="40" x2="146" y2="24"/>
+  </g>
+  <path d="M146 24 L158 28 L146 32 Z" fill="#e58c8c"/>
+  <circle cx="134" cy="54" r="1.8" fill="#e7b85c"/>
+  <!-- Sườn gần -->
+  <path d="M0 110 Q36 90 78 98 T158 90 T218 96 V150 H0 Z" fill="#17233a"/>
+  <!-- Đường núi vòng lên đèo -->
+  <path d="M96 150 Q72 132 98 120 Q124 110 106 98" stroke="#5c6f8c" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M106 98 Q92 88 108 78 Q118 70 112 62" stroke="#4f6383" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M96 150 Q72 132 98 120 Q124 110 106 98" stroke="#7d8ea6" stroke-width="1.2" fill="none" stroke-dasharray="3 5" opacity=".6"/>
+  <!-- Cột mốc bên đường -->
+  <line x1="72" y1="132" x2="72" y2="114" stroke="#8a6a2c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64 114 H82 L85 118 L82 122 H64 Z" fill="#5a4630" stroke="#8a6a2c" stroke-width=".8"/>
+  <!-- Đá và thông -->
+  <g fill="#223049"><ellipse cx="124" cy="132" rx="9" ry="4"/><ellipse cx="44" cy="140" rx="7" ry="3"/></g>
+  <g fill="#0c1727">
+    <path d="M2 150 L14 96 L26 150 Z"/><path d="M-4 150 L6 112 L16 150 Z"/><path d="M22 150 L32 118 L42 150 Z"/>
+    <path d="M178 150 L192 92 L206 150 Z"/><path d="M196 150 L208 108 L220 150 Z"/><path d="M164 150 L172 122 L180 150 Z"/>
+  </g>
+  <!-- Mắt sói trong bóng thông -->
+  <g fill="#e7b85c" opacity=".8"><circle cx="186" cy="138" r="1.1"/><circle cx="190" cy="138" r="1.1"/></g>
+</svg>

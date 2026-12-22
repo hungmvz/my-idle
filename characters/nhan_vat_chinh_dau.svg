@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Nhân vật chính, lớp đầu (búi tóc, tóc, mắt). Cùng khung 1024 với các lớp khác; nằm trên trang phục, dưới mũ.</title>
+  <defs>
+    <clipPath id="headclip"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Búi tóc, dây buộc -->
+    <circle cx="414" cy="176" r="62" fill="#2a2226"/>
+
+    <!-- Đầu -->
+    <circle cx="470" cy="370" r="206" fill="#eeac8c"/>
+    <!-- Tóc phủ đỉnh và sau đầu -->
+    <g clip-path="url(#headclip)">
+      <path d="M720 120 L680 220 C600 236 470 250 380 320 C350 344 330 372 318 404 L180 420 L180 100 Z" fill="#2a2226" stroke="none"/>
+      <path d="M680 220 C600 236 470 250 380 320 C350 344 330 372 318 404" fill="none" stroke-width="14"/>
+    </g>
+    <circle cx="470" cy="370" r="206" fill="none"/>
+    <rect x="372" y="160" width="96" height="30" rx="10" fill="#8a5a3a" stroke-width="14" transform="rotate(-16 420 175)"/>
+
+    <!-- Mắt: 2 vạch đen -->
+    <rect x="496" y="384" width="42" height="86" rx="21" fill="#161616" stroke="none"/>
+    <rect x="614" y="384" width="42" height="86" rx="21" fill="#161616" stroke="none"/>
+  </g>
+</svg>

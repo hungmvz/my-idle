@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mũ Vải (ô Mũ): khăn vải bọc đỉnh đầu và búi tóc, hai dải buộc phía sau. Khung 1024 của nhân vật.</title>
+  <defs>
+    <clipPath id="mu"><path d="M634 232 A214 214 0 0 0 263 315 Q450 292 634 232 Z"/></clipPath>
+  </defs>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Hai dải buộc bay ra sau -->
+    <path d="M282 296 C228 318 196 360 176 420 L204 430 C220 380 248 344 296 322 Z" fill="#3c4a63" stroke-width="16"/>
+    <path d="M280 318 C240 350 226 398 222 450 L250 452 C252 404 262 372 296 344 Z" fill="#3c4a63" stroke-width="16"/>
+    <!-- Bọc búi tóc -->
+    <ellipse cx="408" cy="166" rx="80" ry="72" fill="#3c4a63"/>
+    <!-- Chỏm mũ phủ đỉnh đầu -->
+    <path d="M634 232 A214 214 0 0 0 263 315 Q450 292 634 232 Z" fill="#3c4a63"/>
+    <g clip-path="url(#mu)">
+      <path d="M263 315 Q450 292 634 232 L634 198 Q450 258 263 281 Z" fill="#27303f" stroke="none"/>
+      <path d="M263 281 Q450 258 634 198" fill="none" stroke-width="10"/>
+    </g>
+    <path d="M634 232 A214 214 0 0 0 263 315 Q450 292 634 232 Z" fill="none"/>
+  </g>
+</svg>

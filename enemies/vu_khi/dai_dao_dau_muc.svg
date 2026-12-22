@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -110 730 220" width="730" height="220">
+  <title>Đại Đao Đầu Mục (vũ khí Boss): đao bản to, sống có vòng sắt. Điểm cầm = gốc toạ độ (0, 0) ở giữa chuôi; mũi đao hướng +x, tại x = 500.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Lưỡi đao bản to -->
+    <path d="M80 -60 L400 -72 Q480 -68 500 -10 L492 36 Q440 56 390 52 L80 42 Z" fill="#8f99a3"/>
+    <path d="M92 -46 L392 -56 Q462 -52 478 -22 L92 -22 Z" fill="#c3cbd3" stroke="none"/>
+    <path d="M262 -68 L278 -46 L296 -70" fill="#161616" stroke-width="8"/>
+    <!-- Vòng sắt trên sống đao -->
+    <circle cx="160" cy="-40" r="16" fill="none" stroke-width="16"/>
+    <circle cx="160" cy="-40" r="16" fill="none" stroke="#d6ad4f" stroke-width="6"/>
+    <circle cx="206" cy="-42" r="16" fill="none" stroke-width="16"/>
+    <circle cx="206" cy="-42" r="16" fill="none" stroke="#d6ad4f" stroke-width="6"/>
+    <!-- Chuôi dài -->
+    <rect x="-150" y="-24" width="230" height="48" rx="14" fill="#3a2c22"/>
+    <path d="M-124 -24 L-104 24 M-88 -24 L-68 24 M-52 -24 L-32 24 M-16 -24 L4 24 M20 -24 L40 24" fill="none" stroke-width="7"/>
+    <circle cx="-166" cy="0" r="26" fill="#d6ad4f"/>
+    <!-- Chắn đao -->
+    <rect x="56" y="-82" width="40" height="164" rx="12" fill="#d6ad4f"/>
+  </g>
+</svg>

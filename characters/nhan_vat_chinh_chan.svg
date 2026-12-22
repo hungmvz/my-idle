@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Nhân vật chính, lớp chân (bóng + bàn chân trần), nằm dưới cùng. Khung 1024 dùng chung với mọi lớp nhân vật.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Bóng dưới chân -->
+  <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <!-- Bàn chân, mũi chân hướng sang phải; chân sau tối hơn một chút -->
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round">
+    <rect x="394" y="780" width="100" height="56" rx="26" fill="#d99a7c"/>
+    <rect x="528" y="780" width="106" height="56" rx="26" fill="#eeac8c"/>
+  </g>
+</svg>

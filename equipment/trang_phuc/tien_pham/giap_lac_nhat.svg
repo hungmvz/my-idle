@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Giáp Lạc Nhật (Trang phục, Tiên Phẩm): áo đỏ thẫm viền vàng, biểu tượng mặt trời trước ngực, gấu áo vân lửa cam vàng. Khung 1024 của nhân vật, cùng dáng thân chuẩn.</title>
+  <defs>
+    <clipPath id="than"><path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z"/></clipPath>
+  </defs>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#b8332b"/>
+    <g clip-path="url(#than)" stroke="none">
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#952620"/>
+      <!-- Vân lửa ở gấu -->
+      <path d="M340 820 L340 760 Q364 726 380 752 Q392 704 420 744 Q440 700 466 742 Q490 696 514 740 Q538 700 560 742 Q584 706 604 748 Q626 724 650 756 L650 820 Z" fill="#f0a33c"/>
+      <path d="M340 820 L340 784 Q380 766 400 782 Q430 756 456 780 Q486 752 512 778 Q540 756 566 780 Q596 760 620 784 L650 790 L650 820 Z" fill="#ffd36b"/>
+    </g>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none"/>
+    <!-- Cổ áo vàng -->
+    <path d="M556 540 L596 548 L520 632 L482 626 Z" fill="#e7b85c" stroke-width="14"/>
+    <!-- Mặt trời trước ngực -->
+    <path d="M560 570 L572 590 L595 585 L590 608 L610 620 L590 632 L595 655 L572 650 L560 670 L548 650 L525 655 L530 632 L510 620 L530 608 L525 585 L548 590 Z" fill="#f0a33c" stroke-width="10"/>
+    <circle cx="560" cy="620" r="22" fill="#ffd36b" stroke-width="10"/>
+    <!-- Đai vàng -->
+    <path d="M362 668 Q492 690 616 668 L618 716 Q492 738 362 716 Z" fill="#e7b85c" stroke-width="16"/>
+    <path d="M392 692 Q492 714 600 694" fill="none" stroke="#b8332b" stroke-width="6"/>
+  </g>
+</svg>

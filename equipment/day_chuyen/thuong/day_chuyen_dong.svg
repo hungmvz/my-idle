@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Dây Chuyền Đồng (ô Dây chuyền): dây đeo đồng tiền đồng trước ngực; phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" stroke="#161616" stroke-width="16"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" stroke="#c58a45" stroke-width="6"/>
+    <!-- Đồng tiền lỗ vuông -->
+    <circle cx="572" cy="620" r="24" fill="#c58a45" stroke="#161616" stroke-width="14"/>
+    <rect x="564" y="612" width="16" height="16" fill="#161616"/>
+  </g>
+</svg>

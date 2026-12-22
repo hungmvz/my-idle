@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Giáp Thiên Phong (Trang phục, Truyền Thuyết): áo trắng viền vàng, giáp ngực vàng khắc gió xoáy, đai vàng. Khung 1024 của nhân vật, cùng dáng thân chuẩn.</title>
+  <defs>
+    <clipPath id="than"><path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z"/></clipPath>
+  </defs>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#eef1f4"/>
+    <g clip-path="url(#than)" stroke="none">
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#cfdbe6"/>
+      <!-- Viền vàng ở gấu -->
+      <path d="M340 820 L340 772 Q492 812 650 772 L650 820 Z" fill="#e0b84e"/>
+    </g>
+    <path d="M362 772 Q492 812 622 772" fill="none" stroke-width="10"/>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none"/>
+    <!-- Giáp ngực vàng, gió xoáy -->
+    <path d="M498 590 L612 580 C618 620 618 646 616 668 L498 668 Z" fill="#e0b84e" stroke-width="14"/>
+    <path d="M556 640 q-20 0 -20 -16 q0 -18 20 -18 q22 0 22 22 q0 28 -30 28" fill="none" stroke-width="8"/>
+    <!-- Cổ áo vàng -->
+    <path d="M556 540 L596 548 L520 632 L482 626 Z" fill="#e0b84e" stroke-width="14"/>
+    <!-- Đai vàng khảm ngọc -->
+    <path d="M362 668 Q492 690 616 668 L618 716 Q492 738 362 716 Z" fill="#c99a3a" stroke-width="16"/>
+    <circle cx="584" cy="694" r="15" fill="#7fd0c0" stroke-width="8"/>
+  </g>
+</svg>

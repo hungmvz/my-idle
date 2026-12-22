@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Giáp U Minh (Trang phục, Sử Thi): áo choàng tím sẫm viền bạc tím, gấu áo vân lửa ma, đai tím có ngọc phát sáng. Khung 1024 của nhân vật, cùng dáng thân chuẩn.</title>
+  <defs>
+    <clipPath id="than"><path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z"/></clipPath>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#4a3a63"/>
+    <g clip-path="url(#than)" stroke="none">
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#3a2d4f"/>
+      <!-- Vân lửa ma ở gấu -->
+      <path d="M340 820 L340 770 Q370 740 384 764 Q400 724 426 760 Q446 720 470 758 Q494 718 516 756 Q540 720 562 756 Q586 724 604 760 Q624 736 650 770 L650 820 Z" fill="#8a6cc0"/>
+    </g>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none"/>
+    <!-- Cổ áo viền bạc tím -->
+    <path d="M556 540 L596 548 L478 680 L438 676 Z" fill="#c8b8e8" stroke-width="14"/>
+    <!-- Đai tím, ngọc phát sáng -->
+    <path d="M362 668 Q492 690 616 668 L618 716 Q492 738 362 716 Z" fill="#6b4f96" stroke-width="16"/>
+    <circle cx="584" cy="694" r="26" fill="#c8a2f5" opacity=".8" filter="url(#glow)" stroke="none"/>
+    <path d="M584 674 L602 694 L584 714 L566 694 Z" fill="#c8a2f5" stroke-width="10"/>
+  </g>
+</svg>

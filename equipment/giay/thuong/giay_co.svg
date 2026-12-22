@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Giày Cỏ (ô Giày): giày rơm bọc bàn chân, nằm dưới vạt áo. Khung 1024 của nhân vật.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="388" y="782" width="112" height="58" rx="28" fill="#c9a452"/>
+    <rect x="522" y="782" width="118" height="58" rx="28" fill="#d9b660"/>
+    <!-- Đế giày -->
+    <path d="M402 826 L486 826 M536 826 L626 826" fill="none" stroke-width="8"/>
+    <!-- Vân rơm đan -->
+    <path d="M412 800 l10 16 M434 800 l10 16 M456 800 l10 16 M550 800 l10 16 M572 800 l10 16 M594 800 l10 16" fill="none" stroke="#8f6e28" stroke-width="6"/>
+  </g>
+</svg>

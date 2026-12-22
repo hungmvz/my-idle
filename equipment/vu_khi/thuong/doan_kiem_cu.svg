@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -100 740 200" width="740" height="200">
+  <title>Đoản Kiếm Cũ. Điểm cầm = gốc toạ độ (0, 0) ở giữa chuôi; mũi kiếm hướng +x, tại x = 560.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M76 -42 L450 -34 L560 0 L450 34 L76 42 Z" fill="#b9c2cb"/>
+    <path d="M84 -26 L450 -20 L536 -3 L84 -3 Z" fill="#e1e6eb" stroke="none"/>
+    <path d="M300 40 L318 18 L338 40" fill="#161616" stroke-width="9"/>
+    <circle cx="190" cy="12" r="9" fill="#a8846a" stroke="none"/>
+    <circle cx="400" cy="-14" r="8" fill="#a8846a" stroke="none"/>
+    <rect x="-104" y="-24" width="160" height="48" rx="16" fill="#5a3f2c"/>
+    <path d="M-76 -24 L-76 24 M-46 -24 L-46 24 M-16 -24 L-16 24 M14 -24 L14 24" fill="none" stroke-width="8"/>
+    <circle cx="-118" cy="0" r="24" fill="#8a7458"/>
+    <rect x="40" y="-82" width="40" height="164" rx="14" fill="#8a7458"/>
+  </g>
+</svg>

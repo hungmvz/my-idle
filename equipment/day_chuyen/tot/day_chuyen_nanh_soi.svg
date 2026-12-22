@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Dây Chuyền Nanh Sói (Dây chuyền, Tốt): dây da đeo ba chiếc nanh sói và hạt ngọc xanh trước ngực; phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke="#161616" stroke-width="16"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke="#8a5a3a" stroke-width="6"/>
+    <g fill="#f2ede2" stroke="#161616" stroke-width="10">
+      <path d="M540 598 Q542 632 556 640 Q556 616 556 602 Z"/>
+      <path d="M588 602 Q588 616 588 640 Q602 632 604 598 Z"/>
+      <path d="M562 604 Q566 650 572 656 Q578 650 582 604 Z"/>
+    </g>
+    <circle cx="572" cy="602" r="9" fill="#4fae6a" stroke="#161616" stroke-width="7"/>
+  </g>
+</svg>

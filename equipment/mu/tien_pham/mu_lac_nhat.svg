@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mũ Lạc Nhật (Mũ, Tiên Phẩm): mũ miện đỏ viền vàng bọc búi tóc, vầng mặt trời phía sau, dải lửa bay, quầng sáng đỏ. Khung 1024 của nhân vật.</title>
+  <defs>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <g transform="rotate(-30 414 176)"><circle cx="414" cy="120" r="110" fill="#ff5a3c" opacity=".55" filter="url(#glow)"/></g>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-30 414 176)">
+    <!-- Vầng mặt trời -->
+    <path d="M414 12 L436 44 L473 31 L472 70 L509 81 L486 112 L509 143 L472 154 L473 193 L436 180 L414 212 L392 180 L355 193 L356 154 L319 143 L342 112 L319 81 L356 70 L355 31 L392 44 Z" fill="#f0a33c" stroke-width="14"/>
+    </g>
+    <!-- Dải lửa bay sau đầu -->
+    <path d="M336 232 C272 262 232 326 214 404 Q236 380 250 396 C262 336 292 292 348 258 Z" fill="#e2552f" stroke-width="16"/>
+    <path d="M338 254 C292 300 270 356 266 428 Q284 410 296 424 C300 362 316 314 354 278 Z" fill="#f0a33c" stroke-width="16"/>
+    <!-- Vòng vàng quanh trán -->
+    <path d="M248 318 Q470 258 698 290 L698 308 Q470 278 248 338 Z" fill="#e7b85c" stroke-width="8" clip-path="url(#dau)"/>
+    <g transform="rotate(-30 414 176)">
+    <!-- Mũ miện -->
+    <path d="M330 248 L326 160 L352 178 L370 130 L392 170 L414 118 L436 170 L458 130 L476 178 L502 160 L498 248 Z" fill="#b8332b"/>
+    <path d="M328 210 L500 210 L498 248 L330 248 Z" fill="#e7b85c" stroke-width="14"/>
+    <path d="M414 216 L428 230 L414 244 L400 230 Z" fill="#d8443a" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

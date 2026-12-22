@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Icon app (nguồn của icon-*.png): đầu nhân vật chính và đoản kiếm trên nền đêm, quầng Linh khí phía sau.
+       Xuất PNG: mở file này qua server (npm run dev), chụp bằng headless Chrome cỡ 512,
+       rồi thu nhỏ ra 192 và 180 bằng sips (chụp thẳng cỡ nhỏ bị lỗi vì cửa sổ Chrome có độ rộng tối thiểu). -->
+  <defs>
+    <radialGradient id="qi" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#72c69a" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#72c69a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0b1220"/>
+  <circle cx="256" cy="230" r="250" fill="url(#qi)"/>
+  <g transform="scale(0.728) translate(-118 -2)">
+    <image href="../characters/nhan_vat_chinh_than.svg" width="1024" height="1024"/>
+    <image href="../equipment/trang_phuc/thuong/y_phuc_vai_tho.svg" width="1024" height="1024"/>
+    <image href="../characters/nhan_vat_chinh_dau.svg" width="1024" height="1024"/>
+    <g transform="translate(500 710) rotate(-32)"><image href="../equipment/vu_khi/thuong/doan_kiem_cu.svg" x="-160" y="-100" width="740" height="200"/></g>
+  </g>
+</svg>

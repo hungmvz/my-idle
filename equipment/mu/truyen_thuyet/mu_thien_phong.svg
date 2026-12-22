@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mũ Thiên Phong (Mũ, Truyền Thuyết): kim quan vàng bọc búi tóc, hai cánh gió, trâm ngọc, vòng vàng quanh trán, dải lụa trắng. Khung 1024 của nhân vật.</title>
+  <defs>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Dải lụa trắng -->
+    <path d="M336 232 C270 268 230 340 208 420 L236 428 C252 360 286 298 348 258 Z" fill="#f4f1ea" stroke-width="16"/>
+    <path d="M338 252 C290 300 268 360 262 440 L290 442 C294 372 312 316 352 276 Z" fill="#f4f1ea" stroke-width="16"/>
+    <!-- Vòng vàng quanh trán -->
+    <path d="M248 318 Q470 258 698 290 L698 308 Q470 278 248 338 Z" fill="#e0b84e" stroke-width="8" clip-path="url(#dau)"/>
+    <g transform="rotate(-30 414 176)">
+    <!-- Hai cánh gió -->
+    <path d="M336 212 C300 206 262 180 246 136 C270 150 284 150 296 146 C282 134 276 118 276 100 C300 128 320 140 338 150 Z" fill="#e0b84e" stroke-width="14"/>
+    <path d="M492 212 C528 206 566 180 582 136 C558 150 544 150 532 146 C546 134 552 118 552 100 C528 128 508 140 490 150 Z" fill="#e0b84e" stroke-width="14"/>
+    <!-- Kim quan -->
+    <path d="M334 248 L330 150 Q414 70 498 150 L494 248 Z" fill="#e0b84e"/>
+    <path d="M366 236 L364 140 M414 236 L414 112 M462 236 L464 140" fill="none" stroke="#c99a3a" stroke-width="10"/>
+    <path d="M334 214 L494 214" fill="none" stroke-width="10"/>
+    <!-- Trâm ngọc -->
+    <path d="M286 150 L548 150" fill="none" stroke-width="22"/>
+    <path d="M286 150 L548 150" fill="none" stroke="#f3d27a" stroke-width="9"/>
+    <circle cx="552" cy="150" r="15" fill="#7fd0c0" stroke-width="9"/>
+    <circle cx="414" cy="182" r="13" fill="#7fd0c0" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

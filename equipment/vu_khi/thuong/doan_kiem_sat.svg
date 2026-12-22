@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -100 720 200" width="720" height="200">
+  <title>Đoản Kiếm Sắt. Điểm cầm = gốc toạ độ (0, 0) ở giữa chuôi; mũi kiếm hướng +x, tại x = 540.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M76 -38 L440 -32 L540 0 L440 32 L76 38 Z" fill="#aab6c2"/>
+    <path d="M84 -24 L440 -19 L516 -3 L84 -3 Z" fill="#dfe6ee" stroke="none"/>
+    <!-- Rãnh giữa lưỡi -->
+    <path d="M100 0 L420 0" fill="none" stroke="#7d8996" stroke-width="8"/>
+    <rect x="-104" y="-22" width="160" height="44" rx="14" fill="#34405a"/>
+    <path d="M-80 -22 L-62 22 M-48 -22 L-30 22 M-16 -22 L2 22 M16 -22 L34 22" fill="none" stroke-width="7"/>
+    <circle cx="-118" cy="0" r="22" fill="#6f7b88"/>
+    <!-- Chắn kiếm hình nơ -->
+    <path d="M40 -84 L82 -66 L82 66 L40 84 Z" fill="#6f7b88"/>
+  </g>
+</svg>

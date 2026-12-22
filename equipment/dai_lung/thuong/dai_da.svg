@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Đai Da (ô Đai lưng): đai da khoá đồng, đè lên chỗ buộc eo của trang phục. Khung 1024 của nhân vật.</title>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M362 668 Q492 690 616 668 L618 716 Q492 738 362 716 Z" fill="#7a4b2a"/>
+    <path d="M372 692 Q492 714 552 702" fill="none" stroke="#c89a6a" stroke-width="5" stroke-dasharray="12 10"/>
+    <!-- Khoá đồng -->
+    <rect x="556" y="662" width="52" height="68" rx="12" fill="#d6ad4f" stroke-width="14"/>
+    <rect x="570" y="678" width="24" height="36" rx="4" fill="#7a4b2a" stroke-width="8"/>
+  </g>
+</svg>
