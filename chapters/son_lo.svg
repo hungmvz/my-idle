@@ -1,50 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -100 218 250" width="218" height="250">
-  <!-- Chapter 1, Sơn Lộ: đường núi hoang lúc chạng vạng, xa xa là cờ sơn trại -->
-  <defs>
-    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#121d33"/>
-      <stop offset=".7" stop-color="#2c3654"/>
-      <stop offset="1" stop-color="#433c55"/>
-    </linearGradient>
-    <radialGradient id="moonhalo">
-      <stop offset="0" stop-color="#e9e2c6" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#e9e2c6" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect y="-100" width="218" height="250" fill="url(#dusk)"/>
-  <g fill="#e8eef7">
-    <circle cx="14" cy="-80" r=".9" opacity=".55"/><circle cx="96" cy="-88" r="1" opacity=".6"/><circle cx="132" cy="-60" r=".7" opacity=".4"/>
-    <circle cx="186" cy="-84" r=".9" opacity=".5"/><circle cx="160" cy="-30" r=".7" opacity=".35"/><circle cx="20" cy="-22" r=".7" opacity=".35"/>
-    <circle cx="112" cy="-18" r=".6" opacity=".35"/><circle cx="206" cy="-44" r=".7" opacity=".4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 1, Sơn Lộ (đường núi): đế đất đá, mặt cỏ; núi tuyết có đường mòn, đường đất, cây thông, cột mốc, rào và cờ sơn trại -->
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35"/>
+  <path d="M10 130 H230 V172 Q230 182 220 182 H20 Q10 182 10 172 Z" fill="#4b3625" stroke="#161616" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M12 160 H228" stroke="#3a2a1c" stroke-width="3"/>
+  <g fill="#5e4632"><ellipse cx="40" cy="152" rx="5" ry="3"/><ellipse cx="96" cy="170" rx="6" ry="3"/><ellipse cx="168" cy="152" rx="4" ry="2.5"/><ellipse cx="206" cy="170" rx="5" ry="3"/></g>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#73604a" stroke="#161616" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#5a7f4c" stroke="#161616" stroke-width="2.5"/>
+  <g fill="#6a9157"><ellipse cx="60" cy="96" rx="22" ry="8"/><ellipse cx="190" cy="124" rx="20" ry="6"/><ellipse cx="110" cy="126" rx="14" ry="5"/></g>
+  <path d="M40 76 L78 30 L92 42 L118 2 L150 44 L162 34 L200 76 Z" fill="#66789a" stroke="#161616" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118 2 L126 40 L114 76 L200 76 L162 34 L150 44 Z" fill="#55667f"/>
+  <path d="M40 76 L78 30 L92 42 L118 2 L150 44 L162 34 L200 76" fill="none" stroke="#161616" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118 2 L107 19 L113 17 L118 23 L124 16 L130 19 Z" fill="#e8eef7" stroke="#161616" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M134 74 Q124 60 136 48 Q144 40 132 30" fill="none" stroke="#b9c4d6" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <path d="M100 134 C96 116 140 112 132 98 C126 88 120 84 128 74 L140 74 C134 84 142 92 148 100 C158 118 118 118 126 134 Z" fill="#c9a36b" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="50" y="102" width="9" height="28" rx="2" fill="#6b4a2e" stroke="#161616" stroke-width="2.5"/>
+  <g stroke="#161616" stroke-width="3" stroke-linejoin="round" fill="#3f6f48">
+    <path d="M28 110 L55 70 L82 110 Q55 118 28 110 Z"/><path d="M34 88 L55 52 L76 88 Q55 95 34 88 Z"/><path d="M40 66 L55 34 L70 66 Q55 72 40 66 Z"/>
   </g>
-  <circle cx="58" cy="-44" r="32" fill="url(#moonhalo)"/>
-  <circle cx="58" cy="-44" r="11" fill="#e9e2c6" opacity=".92"/>
-  <!-- Dãy núi xa -->
-  <path d="M0 34 L20 10 L36 22 L62 -12 L86 14 L106 0 L130 26 L154 -6 L178 16 L198 4 L218 18 V150 H0 Z" fill="#26344f"/>
-  <!-- Núi giữa, sơn trại trên sườn phải -->
-  <path d="M0 76 L28 46 L50 62 L84 30 L116 60 L148 40 L180 66 L218 48 V150 H0 Z" fill="#1d2a43"/>
-  <g stroke="#4b5f80" stroke-width="1" stroke-linecap="round">
-    <line x1="138" y1="52" x2="138" y2="44"/><line x1="142" y1="50" x2="142" y2="42"/><line x1="146" y1="48" x2="146" y2="40"/>
-    <line x1="150" y1="49" x2="150" y2="41"/><line x1="154" y1="51" x2="154" y2="43"/>
-    <line x1="146" y1="40" x2="146" y2="24"/>
+  <g fill="#558a5c"><path d="M36 106 L55 76 L50 106 Z"/><path d="M41 85 L55 58 L51 86 Z"/><path d="M45 64 L55 40 L52 66 Z"/></g>
+  <rect x="200" y="100" width="7" height="20" rx="2" fill="#6b4a2e" stroke="#161616" stroke-width="2.5"/>
+  <g stroke="#161616" stroke-width="3" stroke-linejoin="round" fill="#3f6f48">
+    <path d="M186 106 L203.5 78 L221 106 Q203.5 112 186 106 Z"/><path d="M190 88 L203.5 62 L217 88 Q203.5 93 190 88 Z"/>
   </g>
-  <path d="M146 24 L158 28 L146 32 Z" fill="#e58c8c"/>
-  <circle cx="134" cy="54" r="1.8" fill="#e7b85c"/>
-  <!-- Sườn gần -->
-  <path d="M0 110 Q36 90 78 98 T158 90 T218 96 V150 H0 Z" fill="#17233a"/>
-  <!-- Đường núi vòng lên đèo -->
-  <path d="M96 150 Q72 132 98 120 Q124 110 106 98" stroke="#5c6f8c" stroke-width="7" fill="none" stroke-linecap="round"/>
-  <path d="M106 98 Q92 88 108 78 Q118 70 112 62" stroke="#4f6383" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <path d="M96 150 Q72 132 98 120 Q124 110 106 98" stroke="#7d8ea6" stroke-width="1.2" fill="none" stroke-dasharray="3 5" opacity=".6"/>
-  <!-- Cột mốc bên đường -->
-  <line x1="72" y1="132" x2="72" y2="114" stroke="#8a6a2c" stroke-width="2" stroke-linecap="round"/>
-  <path d="M64 114 H82 L85 118 L82 122 H64 Z" fill="#5a4630" stroke="#8a6a2c" stroke-width=".8"/>
-  <!-- Đá và thông -->
-  <g fill="#223049"><ellipse cx="124" cy="132" rx="9" ry="4"/><ellipse cx="44" cy="140" rx="7" ry="3"/></g>
-  <g fill="#0c1727">
-    <path d="M2 150 L14 96 L26 150 Z"/><path d="M-4 150 L6 112 L16 150 Z"/><path d="M22 150 L32 118 L42 150 Z"/>
-    <path d="M178 150 L192 92 L206 150 Z"/><path d="M196 150 L208 108 L220 150 Z"/><path d="M164 150 L172 122 L180 150 Z"/>
+  <g fill="#8a6440" stroke="#161616" stroke-width="2" stroke-linejoin="round">
+    <path d="M152 118 V102 L154.5 97 L157 102 V118 Z"/><path d="M159 118 V100 L161.5 95 L164 100 V118 Z"/><path d="M166 118 V102 L168.5 97 L171 102 V118 Z"/>
   </g>
-  <!-- Mắt sói trong bóng thông -->
-  <g fill="#e7b85c" opacity=".8"><circle cx="186" cy="138" r="1.1"/><circle cx="190" cy="138" r="1.1"/></g>
+  <rect x="150" y="106" width="24" height="4" fill="#6b4a2e" stroke="#161616" stroke-width="1.5"/>
+  <rect x="174" y="70" width="4.5" height="50" rx="1" fill="#8a6440" stroke="#161616" stroke-width="2"/>
+  <path d="M178.5 72 L200 79 L178.5 87 Z" fill="#d8473a" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M84 130 V114 Q90 106 96 114 V130 Z" fill="#a7b2c4" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M87 118 H93 M87 123 H93" stroke="#6c7890" stroke-width="1.5"/>
+  <path d="M24 134 Q22 118 36 116 Q50 112 56 124 Q60 134 50 136 Z" fill="#8b97ad" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M32 121 Q38 117 44 119" stroke="#b8c3d6" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M62 134 Q62 126 70 126 Q78 126 77 134 Z" fill="#8b97ad" stroke="#161616" stroke-width="2.2" stroke-linejoin="round"/>
+  <g stroke="#3e6338" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M150 128 l3 -7 l3 7"/><path d="M200 130 l3 -6 l3 6"/><path d="M106 92 l2.5 -6 l2.5 6"/><path d="M28 92 l2.5 -6 l2.5 6"/>
+  </g>
 </svg>
