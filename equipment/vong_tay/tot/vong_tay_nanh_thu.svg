@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Vòng Tay Nanh Thú (Vòng tay, Tốt): vòng da bện đeo nanh thú, hạt xanh. Chỉ có icon, không vẽ lên người vì nhân vật không có tay.</title>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="#f2ede2" stroke-width="11"><path d="M84 200 L82 244 L108 212 Z"/><path d="M114 210 L128 252 L142 210 Z"/><path d="M172 200 L174 244 L148 212 Z"/></g>
+    <circle cx="128" cy="122" r="80" fill="none" stroke-width="46"/>
+    <circle cx="128" cy="122" r="80" fill="none" stroke="#8a5a3a" stroke-width="22"/>
+    <circle cx="128" cy="122" r="80" fill="none" stroke="#c39a6a" stroke-width="8" stroke-dasharray="10 21"/>
+    <circle cx="88" cy="196" r="13" fill="#4fae6a" stroke-width="9"/><circle cx="168" cy="196" r="13" fill="#4fae6a" stroke-width="9"/>
+  </g>
+</svg>

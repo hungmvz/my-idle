@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Nhẫn Lạc Nhật (Nhẫn, Tiên Phẩm): vòng đỏ viền vàng, mặt trời rực lửa, quầng sáng đỏ. Chỉ có icon, không vẽ lên người vì nhân vật không có tay.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="128" cy="76" r="62" fill="#ff5a3c" opacity=".6" filter="url(#glow)" stroke="none"/>
+    <path fill-rule="evenodd" fill="#b8332b" d="M50 152 a78 58 0 1 0 156 0 a78 58 0 1 0 -156 0 Z M82 158 a46 30 0 1 0 92 0 a46 30 0 1 0 -92 0 Z"/>
+    <path d="M66 164 Q74 188 100 196" fill="none" stroke="#f0a33c" stroke-width="7"/>
+    <path d="M128 16 L142 40 L168 32 L164 58 L188 74 L164 90 L168 116 L142 108 L128 132 L114 108 L88 116 L92 90 L68 74 L92 58 L88 32 L114 40 Z" fill="#f0a33c" stroke-width="13"/>
+    <circle cx="128" cy="74" r="22" fill="#d8443a" stroke-width="10"/>
+    <path d="M118 70 Q122 62 130 62" fill="none" stroke="#ffd36b" stroke-width="6"/>
+  </g>
+</svg>

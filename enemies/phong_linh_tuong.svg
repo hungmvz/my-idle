@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Phong Linh Tướng (Đạo tặc, Boss): người, dáng thân của nhân vật chính phóng to 1,15 lần; tướng gió giáp trắng vàng, áo choàng lam cuộn gió, mũ cánh vàng. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="300" ry="50" fill="#000" opacity=".3" filter="url(#soft)"/>
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)" stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Áo choàng cuộn gió -->
+      <path d="M400 540 C300 560 230 640 170 640 C190 670 210 680 230 680 C200 720 170 730 140 730 C180 780 240 780 280 760 C270 790 256 804 240 812 C310 830 380 810 420 770 Z" fill="#3a6fb0"/>
+      <path d="M380 620 C320 640 290 680 250 700 M390 700 C350 720 330 740 306 760" fill="none" stroke="#8fc3ea" stroke-width="15"/>
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#9aa2aa"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#c9ced4"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#eef2f5"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#c3cdd6" stroke="none"/>
+      <path d="M363 744 Q492 784 619 744 L618 780 Q492 822 362 780 Z" fill="#3a6fb0" stroke-width="14"/>
+      <!-- Giáp ngực vàng -->
+      <path d="M420 556 L612 556 Q622 620 616 668 L430 672 Z" fill="#e0b84e" stroke-width="16"/>
+      <path d="M470 630 c30 -56 110 -50 100 0 c-10 30 -56 22 -48 -8" fill="none" stroke="#fff" stroke-width="15"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#3a6fb0" stroke-width="16"/>
+      <path d="M548 672 L604 670 L598 730 L576 748 L554 732 Z" fill="#8fc3ea" stroke-width="14"/>
+      <!-- Giáp vai sắt -->
+      <path d="M340 600 Q384 586 430 600 L428 650 Q384 640 346 656 Q336 630 340 600 Z" fill="#c9ced4"/>
+      <path d="M328 566 Q376 520 436 552 L432 610 Q384 596 336 614 Q322 590 328 566 Z" fill="#f3d27a"/>
+      <path d="M556 600 Q600 586 646 606 Q646 640 632 660 Q596 642 562 646 Z" fill="#c9ced4"/>
+      <path d="M544 560 Q596 518 652 552 Q660 586 646 612 Q598 594 552 604 Z" fill="#f3d27a"/>
+      <g fill="#c9ced4" stroke-width="5"><circle cx="356" cy="576" r="7"/><circle cx="408" cy="568" r="7"/><circle cx="572" cy="580" r="7"/><circle cx="626" cy="574" r="7"/></g>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#f0bd9c"/>
+      <g clip-path="url(#dau)">
+        <path d="M536 510 Q584 500 626 504" fill="none" stroke-width="13"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Lông vũ dài -->
+      <path d="M430 180 C340 130 240 160 190 250 C240 230 270 240 280 260 C250 280 230 310 226 350 C290 300 370 290 440 250 Z" fill="#8fc3ea"/>
+      <!-- Mũ trắng viền vàng -->
+      <path d="M262 340 C250 220 350 164 470 164 C590 164 684 220 696 310 Q560 280 430 320 L396 346 L376 510 L322 546 L270 480 Z" fill="#eef2f5"/>
+      <path d="M266 344 Q440 254 694 300" fill="none" stroke-width="44"/><path d="M266 344 Q440 254 694 300" fill="none" stroke="#e0b84e" stroke-width="20"/>
+      <!-- Cánh vàng hai bên trán -->
+      <path d="M560 270 C530 220 540 170 580 140 C590 166 606 172 624 162 C632 190 650 196 670 188 C672 230 650 266 620 286 Z" fill="#e0b84e"/>
+      <path d="M330 320 C310 260 330 210 370 180 C380 206 396 212 414 202 C422 230 440 236 458 228 C456 270 430 306 400 330 Z" fill="#e0b84e"/>
+      <circle cx="590" cy="256" r="20" fill="#3a6fb0" stroke-width="12"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

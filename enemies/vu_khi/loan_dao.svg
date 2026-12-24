@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -110 690 220" width="690" height="220">
+  <title>Loan Đao (vũ khí kẻ thù): đao cong lưỡi đen của Hắc Phong. Điểm cầm = gốc toạ độ (0, 0) ở giữa chuôi; mũi hướng +x, tại x = 500.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 -26 C200 -50 360 -60 500 40 C440 60 400 40 360 34 C260 20 160 34 70 28 Z" fill="#5a6072"/>
+    <path d="M84 16 C180 20 280 6 370 22 C410 30 440 40 474 38 C400 6 220 -6 84 4 Z" fill="#aeb8c6" stroke="none"/>
+    <rect x="-96" y="-20" width="146" height="40" rx="12" fill="#2a2c38"/>
+    <path d="M-70 -20 L-52 20 M-34 -20 L-16 20 M2 -20 L20 20" fill="none" stroke="#7fa6a8" stroke-width="8"/>
+    <circle cx="-110" cy="0" r="20" fill="#7fa6a8" stroke-width="16"/>
+    <ellipse cx="60" cy="0" rx="16" ry="50" fill="#7b838c"/>
+  </g>
+</svg>

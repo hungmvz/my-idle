@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Lang Vương (Yêu thú, Boss): vua sói lông bạc đứng thẳng, vương miện vàng, áo choàng đỏ, giáp ngực, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+      <!-- Áo choàng đỏ -->
+      <path d="M560 500 L700 510 C800 600 850 700 850 800 L800 780 L770 822 L720 790 L660 820 Z" fill="#a3312c"/>
+      <!-- Bàn chân -->
+      <rect x="370" y="772" width="140" height="70" rx="32" fill="#9aa1ad"/>
+      <rect x="560" y="772" width="140" height="70" rx="32" fill="#9aa1ad"/>
+      <!-- Thân -->
+      <path d="M350 520 L700 520 C736 610 744 700 726 796 Q530 842 336 796 C320 700 324 610 350 520 Z" fill="#b9c0ca"/>
+      <!-- Giáp ngực, đai vàng -->
+      <path d="M352 560 Q520 620 700 556 L716 660 Q530 712 336 664 Z" fill="#5d646c" stroke-width="18"/>
+      <path d="M430 610 L470 640 L430 670 L390 640 Z" fill="#d6ad4f" stroke-width="12"/>
+      <path d="M336 676 Q530 726 724 672 L728 720 Q530 770 332 724 Z" fill="#d6ad4f" stroke-width="16"/>
+      <!-- Tay phía gần, vuốt -->
+      <path d="M520 660 C440 676 370 690 300 684" fill="none" stroke-width="116"/>
+      <path d="M520 660 C440 676 370 690 300 684" fill="none" stroke="#b9c0ca" stroke-width="72"/>
+      <path d="M250 652 L206 640 L238 676 Z M242 688 L196 692 L238 710 Z M250 722 L212 744 L254 742 Z" fill="#f4efe4" stroke-width="10"/>
+      <!-- Bờm bạc -->
+      <path d="M560 200 L664 236 L638 296 L726 350 L666 396 L730 470 L650 486 L672 566 L590 552 L560 606 L500 560 L440 596 L400 540 Z" fill="#e6e9ee"/>
+      <!-- Tai -->
+      <path d="M500 270 L590 150 L620 300 Z" fill="#b9c0ca"/>
+      <path d="M534 262 L580 198 L594 280 Z" fill="#7d8490" stroke="none"/>
+      <path d="M330 270 L330 150 L430 230 Z" fill="#b9c0ca"/>
+      <!-- Đầu -->
+      <circle cx="460" cy="390" r="175" fill="#b9c0ca"/>
+      <!-- Vương miện -->
+      <path d="M340 262 L324 160 L396 210 L450 134 L502 210 L580 166 L572 270 Q456 214 340 262 Z" fill="#d6ad4f"/>
+      <circle cx="454" cy="204" r="18" fill="#c0392b" stroke-width="10"/>
+      <!-- Mõm -->
+      <path d="M390 466 C320 446 240 446 208 476 C184 502 200 548 250 560 C310 572 380 560 420 532 Z" fill="#e6e9ee"/>
+      <path d="M196 476 C196 452 240 448 250 470 C258 490 226 504 206 494 Z" fill="#161616" stroke-width="10"/>
+      <path d="M244 530 Q306 554 372 520" fill="none" stroke-width="12"/>
+      <path d="M264 536 L278 576 L296 540 Z M326 540 L342 576 L356 528 Z" fill="#fff" stroke-width="9"/>
+      <!-- Mắt, lông mày nhíu, sẹo -->
+      <rect x="416" y="366" width="40" height="76" rx="20" fill="#161616" stroke="none"/>
+      <rect x="318" y="366" width="40" height="76" rx="20" fill="#161616" stroke="none"/>
+      <path d="M304 334 L366 358 M408 358 L474 332" fill="none" stroke-width="20"/>
+      <path d="M490 350 L520 460" fill="none" stroke="#c46a6a" stroke-width="12"/>
+    </g>
+  </g>
+</svg>

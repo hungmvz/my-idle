@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Kim Sí Ưng (Dã thú, Tinh nhuệ): đại bàng nâu cánh vàng dang rộng, mào vàng, móng bọc sắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="260" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cánh phía xa dang lên -->
+    <path d="M560 560 C560 420 620 280 760 170 L770 250 L850 210 L836 290 L910 276 L872 354 L930 370 L860 430 L890 466 C820 540 700 600 600 640 Z" fill="#b98a2c"/>
+    <!-- Đuôi -->
+    <path d="M660 660 L850 700 L816 744 L860 790 L780 806 L620 770 Z" fill="#6b4524"/>
+    <path d="M490 720 V800 M490 806 L438 830 M490 806 L480 836 M490 806 L526 832" fill="none" stroke-width="42"/>
+    <path d="M490 720 V800 M490 806 L438 830 M490 806 L480 836 M490 806 L526 832" fill="none" stroke="#9aa2aa" stroke-width="15"/>
+    <path d="M610 720 V800 M610 806 L558 830 M610 806 L600 836 M610 806 L646 832" fill="none" stroke-width="42"/>
+    <path d="M610 720 V800 M610 806 L558 830 M610 806 L600 836 M610 806 L646 832" fill="none" stroke="#9aa2aa" stroke-width="15"/>
+    <!-- Thân -->
+    <path d="M360 540 C390 470 600 460 680 560 C740 650 700 770 580 780 C440 790 340 690 360 540 Z" fill="#8a5a30"/>
+    <path d="M390 600 q18 22 36 0 q18 22 36 0 q18 22 36 0 M410 654 q18 22 36 0 q18 22 36 0 M446 708 q18 22 36 0" fill="none" stroke="#f3d27a" stroke-width="13"/>
+    <!-- Cánh phía gần dang lên, lông vàng -->
+    <path d="M500 600 C520 480 640 380 820 340 L806 410 L900 410 L864 474 L940 500 L870 548 L920 594 L836 616 L860 664 C760 720 600 720 530 690 C500 670 492 640 500 600 Z" fill="#e0b84e"/>
+    <path d="M580 600 C640 520 720 460 800 436 M600 640 C680 570 760 540 850 520 M640 676 C700 630 760 610 826 600" fill="none" stroke="#b98a2c" stroke-width="16"/>
+    <!-- Mào vàng, đầu -->
+    <path d="M330 262 L330 150 L396 220 L440 120 L480 220 L560 160 L550 290 L620 300 L540 390 Z" fill="#e0b84e"/>
+    <circle cx="390" cy="400" r="166" fill="#8a5a30"/>
+    <path d="M256 390 Q300 336 350 370 Q400 336 446 390 L436 484 Q360 524 276 494 Z" fill="#fbeed6" stroke="none"/>
+    <!-- Mỏ quặp -->
+    <path d="M300 420 C230 400 160 430 150 500 C148 540 160 560 176 566 C186 530 220 516 300 516 Z" fill="#e0b84e"/>
+    <path d="M206 512 Q250 540 310 530 L304 500 Z" fill="#b98a2c" stroke-width="14"/><circle cx="240" cy="450" r="8" fill="#161616" stroke="none"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="376" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="290" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M278 350 L334 370 M370 370 L426 350" fill="none" stroke-width="22"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thạch Viên (Yêu thú, Tinh nhuệ): vượn đá xám phủ rêu, thân nứt nẻ, tay dài chống đất, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="330" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tay phía xa -->
+    <path d="M690 480 C790 560 800 680 780 790" fill="none" stroke-width="136"/>
+    <path d="M690 480 C790 560 800 680 780 790" fill="none" stroke="#7d8388" stroke-width="92"/>
+    <!-- Chân -->
+    <rect x="440" y="744" width="120" height="96" rx="36" fill="#7d8388"/>
+    <rect x="590" y="744" width="120" height="96" rx="36" fill="#7d8388"/>
+    <!-- Thân khối đá -->
+    <path d="M360 480 L470 410 L660 420 L760 500 L770 640 L710 780 L460 784 L380 700 Z" fill="#a0a6aa"/>
+    <path d="M470 560 L600 540 L650 620 L610 720 L490 720 L450 640 Z" fill="#c6cacc" stroke-width="14"/>
+    <path d="M690 500 L664 560 L704 600 L690 660 M530 560 L550 620 L528 660" fill="none" stroke="#6b7176" stroke-width="12"/>
+    <!-- Rêu trên vai -->
+    <path d="M560 408 L664 414 L764 494 C750 540 720 520 706 500 C690 530 660 510 650 480 C626 500 590 480 584 450 Z" fill="#6f9a52" stroke-width="16"/>
+    <!-- Tay phía gần chống đất -->
+    <path d="M430 520 C330 580 290 680 290 780" fill="none" stroke-width="150"/>
+    <path d="M430 520 C330 580 290 680 290 780" fill="none" stroke="#a0a6aa" stroke-width="106"/>
+    <path d="M246 846 v-34 M290 852 v-36 M332 846 v-34" fill="none" stroke-width="12"/>
+    <path d="M340 600 L366 650 L330 690" fill="none" stroke="#6b7176" stroke-width="12"/>
+    <!-- Tai -->
+    <circle cx="592" cy="330" r="50" fill="#7d8388"/>
+    <!-- Đầu khối đá -->
+    <path d="M300 210 L420 150 L540 180 L600 290 L580 420 L480 490 L330 480 L240 400 L240 290 Z" fill="#a0a6aa"/>
+    <path d="M300 210 L420 150 L540 180 L556 210 C520 240 500 214 480 200 C460 236 420 230 410 206 C380 240 330 240 300 210 Z" fill="#6f9a52" stroke-width="14"/>
+    <!-- Mặt -->
+    <path d="M250 300 L430 290 L456 380 L420 450 L320 456 L254 396 Z" fill="#c6cacc" stroke-width="14"/>
+    <path d="M266 414 L420 414" fill="none" stroke-width="12"/>
+    <path d="M290 412 L300 380 L316 412 Z M376 412 L388 380 L402 412 Z" fill="#fff" stroke-width="8"/>
+    <path d="M520 300 L500 350 L530 390" fill="none" stroke="#6b7176" stroke-width="12"/>
+    <!-- Mắt và gờ mày nhíu -->
+    <rect x="366" y="308" width="36" height="62" rx="18" fill="#161616" stroke="none"/>
+    <rect x="284" y="308" width="36" height="62" rx="18" fill="#161616" stroke="none"/>
+    <path d="M264 276 L328 300 M358 300 L428 274" fill="none" stroke-width="22"/>
+  </g>
+</svg>

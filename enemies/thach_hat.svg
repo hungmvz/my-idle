@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thạch Hạt (Độc vật, Thường): bọ cạp vỏ đá xám, đuôi cong mang kim độc, hai càng to, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="310" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Chân -->
+    <path d="M500 720 L440 830 M590 730 L560 834 M680 720 L710 832 M740 700 L820 826" fill="none" stroke-width="50"/>
+    <path d="M500 720 L440 830 M590 730 L560 834 M680 720 L710 832 M740 700 L820 826" fill="none" stroke="#6d6a66" stroke-width="16"/>
+    <!-- Đuôi từng đốt, kim độc -->
+    <path d="M740 660 C900 640 920 440 820 340 C770 290 690 270 620 300" fill="none" stroke-width="112"/>
+    <path d="M740 660 C900 640 920 440 820 340 C770 290 690 270 620 300" fill="none" stroke="#8d8a85" stroke-width="68"/>
+    <path d="M800 640 L846 700 M842 560 L910 580 M850 470 L914 446 M812 392 L856 336 M744 336 L760 274" fill="none" stroke-width="14"/>
+    <path d="M640 240 C570 240 530 300 530 390 C570 380 610 370 650 350 C690 320 690 250 640 240 Z" fill="#8a5aa8"/>
+    <!-- Thân vỏ đá -->
+    <path d="M330 650 C350 560 470 520 600 530 C730 540 810 600 806 680 C800 760 690 780 560 780 C420 780 320 740 330 650 Z" fill="#8d8a85"/>
+    <path d="M560 534 L590 600 L566 690 L590 776 M680 552 L704 640 L684 766" fill="none" stroke-width="14"/>
+    <path d="M620 580 l30 10 M730 630 l30 14 M620 710 l26 -10" fill="none" stroke="#6d6a66" stroke-width="12"/>
+    <!-- Càng phía xa -->
+    <path d="M400 620 L300 520" fill="none" stroke-width="56"/>
+    <path d="M400 620 L300 520" fill="none" stroke="#6d6a66" stroke-width="16"/>
+    <path d="M330 540 C260 540 210 480 226 400 L276 450 L296 380 C360 410 380 500 330 540 Z" fill="#6d6a66"/>
+    <!-- Đầu -->
+    <circle cx="420" cy="620" r="132" fill="#a19e98"/>
+    <path d="M466 510 L486 556 L526 566" fill="none" stroke="#6d6a66" stroke-width="12"/>
+    <path d="M326 690 Q380 720 430 700" fill="none" stroke-width="12"/>
+    <path d="M350 704 L360 732 L376 710 Z" fill="#fff" stroke-width="8"/>
+    <!-- Càng phía gần -->
+    <path d="M440 740 L280 770" fill="none" stroke-width="62"/>
+    <path d="M440 740 L280 770" fill="none" stroke="#8d8a85" stroke-width="20"/>
+    <path d="M300 710 C230 670 140 690 110 760 L190 752 L124 806 C180 850 280 840 318 790 C330 760 324 730 300 710 Z" fill="#8d8a85"/>
+    <!-- Mắt và gờ mày nhíu -->
+    <rect x="400" y="586" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <rect x="322" y="586" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <path d="M310 562 L362 580 M394 580 L450 560" fill="none" stroke-width="16"/>
+  </g>
+</svg>

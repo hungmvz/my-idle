@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Vòng Tay U Minh (Vòng tay, Sử Thi): vòng tím sẫm vân lửa ma, ba viên ngọc tím phát sáng. Chỉ có icon, không vẽ lên người vì nhân vật không có tay.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="128" cy="62" r="46" fill="#c8a2f5" opacity=".7" filter="url(#glow)" stroke="none"/>
+    <circle cx="128" cy="136" r="76" fill="none" stroke-width="54"/>
+    <circle cx="128" cy="136" r="76" fill="none" stroke="#5a4678" stroke-width="26"/>
+    <path d="M58 150 A72 72 0 0 0 100 202" fill="none" stroke="#8a6cc0" stroke-width="8"/>
+    <path d="M128 18 L158 60 L128 102 L98 60 Z" fill="#c8b8e8"/>
+    <path d="M128 40 L142 60 L128 80 L114 60 Z" fill="#a463d6" stroke-width="9"/>
+    <path d="M58 116 L72 136 L58 156 L44 136 Z M198 116 L212 136 L198 156 L184 136 Z" fill="#c8a2f5" stroke-width="11"/>
+  </g>
+</svg>

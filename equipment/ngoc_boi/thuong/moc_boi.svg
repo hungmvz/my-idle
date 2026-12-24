@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mộc Bội (Ngọc bội, Thường): thẻ gỗ khắc treo dưới đai, dây thừng. Khung 1024 của nhân vật.</title>
+  <g stroke="#161616" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M504 716 L504 736" fill="none" stroke-width="8"/>
+    <path d="M484 736 H524 L530 746 V790 H478 V746 Z" fill="#a0683a" stroke-width="13"/>
+    <path d="M504 750 V778 M492 758 H516 M494 772 H514" fill="none" stroke="#5e3b1f" stroke-width="6"/>
+    <!-- Nút và tua -->
+    <circle cx="504" cy="796" r="7" fill="#b89b62" stroke-width="8"/>
+    <path d="M497 802 L511 802 L519 832 L489 832 Z" fill="#b89b62" stroke-width="10"/>
+  </g>
+</svg>

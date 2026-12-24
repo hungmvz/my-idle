@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -80 780 160" width="780" height="160">
+  <title>Thiết Côn (vũ khí kẻ thù): gậy sắt chấp pháp bịt đồng hai đầu. Điểm cầm = gốc toạ độ (0, 0); đầu gậy hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-22" width="710" height="44" rx="18" fill="#6a727b"/>
+    <path d="M70 -6 H380" fill="none" stroke="#9aa2aa" stroke-width="10"/>
+    <rect x="-70" y="-24" width="130" height="48" rx="10" fill="#b3322b"/>
+    <path d="M-46 -24 L-30 24 M-14 -24 L2 24 M18 -24 L34 24" fill="none" stroke-width="7"/>
+    <rect x="400" y="-38" width="120" height="76" rx="18" fill="#d6ad4f"/>
+    <path d="M440 -38 v76 M480 -38 v76" fill="none" stroke-width="10"/>
+    <rect x="-212" y="-34" width="60" height="68" rx="16" fill="#d6ad4f"/>
+  </g>
+</svg>

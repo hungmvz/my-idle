@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Ngũ Độc Ngô Công (Độc vật, Tinh nhuệ): rết lớn ngóc đầu, mỗi đốt một màu độc, đầu bọc sắt, càng độc, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="620" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Râu đuôi -->
+    <path d="M880 716 L930 650 M896 736 L960 700" fill="none" stroke-width="20"/>
+    <!-- Chân nhọn -->
+    <path d="M740 810 L724 852 L700 860 M660 800 L640 850 L614 856 M820 800 L816 846 L792 858 M570 760 L520 830 L490 826 M500 690 L420 740 L396 726 M470 610 L380 640 L360 616 M590 660 L650 640 L664 612 M560 570 L624 540 L632 508 M660 720 L710 680 L716 650 M750 740 L790 696 L790 670" fill="none" stroke="#161616" stroke-width="26"/>
+    <circle cx="870" cy="740" r="44" fill="#6b2f3a"/><circle cx="870" cy="740" r="18" fill="#8fd14f" stroke-width="10"/>
+    <circle cx="820" cy="776" r="54" fill="#6b2f3a"/><circle cx="820" cy="776" r="23" fill="#9a5cc0" stroke-width="10"/>
+    <circle cx="740" cy="784" r="62" fill="#6b2f3a"/><circle cx="740" cy="784" r="26" fill="#e0a030" stroke-width="10"/>
+    <circle cx="656" cy="770" r="68" fill="#6b2f3a"/><circle cx="656" cy="770" r="29" fill="#4f93d8" stroke-width="10"/>
+    <circle cx="580" cy="720" r="74" fill="#6b2f3a"/><circle cx="580" cy="720" r="31" fill="#c43a3a" stroke-width="10"/>
+    <circle cx="530" cy="640" r="78" fill="#6b2f3a"/><circle cx="530" cy="640" r="33" fill="#8fd14f" stroke-width="10"/>
+    <circle cx="500" cy="550" r="82" fill="#6b2f3a"/><circle cx="500" cy="550" r="34" fill="#9a5cc0" stroke-width="10"/>
+    <!-- Râu -->
+    <path d="M330 270 C300 170 230 150 170 180 M460 260 C480 160 560 130 620 160" fill="none" stroke-width="24"/>
+    <!-- Càng độc -->
+    <path d="M300 520 C240 540 210 580 230 640 C260 620 300 610 340 570 Z M430 540 C400 580 390 620 420 660 C450 630 480 600 480 550 Z" fill="#8fd14f"/>
+    <!-- Đầu -->
+    <circle cx="400" cy="410" r="160" fill="#a33c3c"/>
+    <!-- Mũ sắt -->
+    <path d="M250 360 C260 270 330 236 410 238 C500 240 560 300 566 390 L500 350 Q400 300 250 360 Z" fill="#7b838c"/>
+    <path d="M380 240 L404 160 L440 244 Z M470 262 L560 190 L544 320 Z" fill="#c9ced4" stroke-width="16"/>
+    <path d="M280 520 Q340 500 410 526" fill="none" stroke-width="13"/>
+    <path d="M300 516 L310 546 L328 514 Z M364 514 L374 548 L390 520 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="390" y="404" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="288" y="404" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M276 376 L332 396 M384 396 L440 376" fill="none" stroke-width="16"/>
+  </g>
+</svg>

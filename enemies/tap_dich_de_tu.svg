@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tạp Dịch Đệ Tử (Đạo tặc, Thường): người, cùng dáng thân và khung toạ độ với nhân vật chính; áo vải thô vá, khăn trùm tóc, má lấm bụi. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#6b5a42"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#7d6a4e"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#a89878"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#8a7b5e" stroke="none"/>
+      <!-- Cổ áo vắt chéo -->
+      <path d="M604 524 L500 668 L448 668 L560 520 Z" fill="#c9bb98" stroke-width="14"/>
+      <path d="M612 560 L540 668 L616 666 Z" fill="#efe6d0" stroke-width="12"/>
+      <g transform="rotate(-10 440 740)"><rect x="410" y="722" width="50" height="44" rx="6" fill="#7f93a3" stroke-width="10"/></g>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#6b5a42" stroke-width="16"/>
+      <!-- Nút khăn sau đầu -->
+      <path d="M290 330 L200 300 L214 356 L180 400 L296 380 Z" fill="#7f93a3" stroke-width="16"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#e6b08c"/>
+      <g clip-path="url(#dau)">
+        <path d="M340 300 C320 360 320 430 340 480 L180 500 L180 260 Z" fill="#3a2c26" stroke-width="14"/>
+        <!-- Khăn trùm tóc -->
+        <path d="M720 100 L700 270 Q470 230 250 380 L180 380 L180 100 Z" fill="#7f93a3" stroke-width="16"/>
+        <path d="M420 190 Q500 170 560 190" fill="none" stroke="#a8b8c4" stroke-width="14"/>
+        <path d="M560 512 l40 10 M572 534 l34 6" fill="none" stroke="#a9775a" stroke-width="11"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

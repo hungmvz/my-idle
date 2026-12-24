@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Phong Linh Thú (Yêu thú, Tinh nhuệ): linh thú trắng ngọc có cánh gió, sừng bạc, đuôi xoáy, vòng cổ sắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="550" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi dài -->
+    <path d="M710 640 C800 700 880 660 870 590 C866 550 810 546 806 590 C790 540 850 490 906 530 C960 580 930 740 800 750 C750 750 710 720 700 690 Z" fill="#6cc3ba"/>
+    <!-- Chân phía xa -->
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#8fbdb4"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#8fbdb4"/>
+    <!-- Thân -->
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#d5ece6"/>
+    <path d="M480 640 c40 -54 116 -24 94 30 c-16 34 -66 24 -56 -10" fill="none" stroke="#4fa9a0" stroke-width="14"/>
+    <!-- Cánh gió -->
+    <path d="M560 610 C560 480 660 400 830 330 C826 370 836 390 860 400 C820 420 810 440 826 470 C790 480 776 500 786 530 C750 540 736 560 740 590 C700 640 610 660 560 610 Z" fill="#6cc3ba"/>
+    <path d="M600 590 C640 520 700 460 790 410 M630 612 C670 560 720 520 770 500" fill="none" stroke="#d5ece6" stroke-width="16"/>
+    <!-- Chân phía gần, móng -->
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#d5ece6"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#d5ece6"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke-width="9"/>
+    <!-- Sừng xoắn, tai dài -->
+    <path d="M430 290 C420 200 480 150 560 130 C540 170 560 190 600 190 C560 220 530 250 530 310 Z" fill="#c9ced4"/>
+    <path d="M300 300 C270 220 290 170 340 130 C344 170 370 180 400 176 C380 210 376 250 390 290 Z" fill="#c9ced4"/>
+    <path d="M500 330 L680 260 L640 350 L540 430 Z" fill="#d5ece6"/><path d="M540 350 L630 304 L606 346 L552 390 Z" fill="#6cc3ba" stroke="none"/>
+    <!-- Vòng cổ sắt -->
+    <path d="M400 590 Q500 610 556 520" fill="none" stroke-width="66"/><path d="M400 590 Q500 610 556 520" fill="none" stroke="#7b838c" stroke-width="28"/>
+    <!-- Đầu -->
+    <circle cx="380" cy="430" r="172" fill="#d5ece6"/>
+    <path d="M330 292 L380 262 L430 292 L380 372 Z" fill="#6cc3ba" stroke-width="14"/>
+    <!-- Mõm -->
+    <path d="M300 500 C240 482 176 494 160 536 C152 584 200 612 250 606 C300 612 344 588 346 546 C344 520 326 506 300 500 Z" fill="#ffffff"/>
+    <path d="M176 508 Q206 484 240 502 Q226 536 206 538 Q184 532 176 508 Z" fill="#161616" stroke-width="8"/>
+    <path d="M206 540 V560 M176 566 Q206 584 238 566 Q272 584 306 560" fill="none" stroke-width="10"/>
+    <path d="M190 574 L200 608 L214 576 Z M258 576 L270 610 L284 572 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="400" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="400" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 372 L282 392 M320 392 L376 372" fill="none" stroke-width="16"/>
+  </g>
+</svg>

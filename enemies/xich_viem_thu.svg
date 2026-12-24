@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Xích Viêm Thú (Yêu thú, Boss): kỳ thú lửa bốn chân, vảy đỏ, bờm lửa lớn, sừng vàng, chân đạp lửa, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+      <!-- Đuôi lửa -->
+      <path d="M690 640 C780 640 780 560 760 510 C800 520 816 540 820 560 C840 500 820 430 860 380 C870 430 910 450 906 520 C920 510 926 496 928 480 C956 580 920 700 810 716 C760 720 710 700 690 680 Z" fill="#e2552f"/>
+      <path d="M770 684 C820 670 820 610 850 560 C862 596 890 606 878 650 C866 690 810 700 770 684 Z" fill="#ffd36b" stroke="none"/>
+      <!-- Chân phía xa -->
+      <rect x="400" y="690" width="82" height="146" rx="34" fill="#8a2a22"/><rect x="620" y="690" width="82" height="146" rx="34" fill="#8a2a22"/>
+      <!-- Thân, vảy, giáp bụng vàng -->
+      <path d="M370 640 C390 540 520 510 620 520 C730 530 780 610 766 690 C750 760 660 770 560 770 C440 770 356 740 370 640 Z" fill="#b8332b"/>
+      <path d="M400 726 Q560 770 744 716 Q700 770 560 770 Q440 770 400 726 Z" fill="#e7b85c" stroke="none"/>
+      <path d="M580 580 q22 24 44 0 M650 600 q22 24 44 0 M610 640 q22 24 44 0 M680 660 q22 24 44 0" fill="none" stroke="#8a2a22" stroke-width="14"/>
+      <!-- Chân phía gần, lửa dưới chân -->
+      <rect x="456" y="696" width="92" height="142" rx="38" fill="#b8332b"/><rect x="676" y="696" width="92" height="142" rx="38" fill="#b8332b"/>
+      <path d="M440 838 C420 800 440 770 456 750 C462 776 480 780 488 768 C504 790 520 784 526 766 C556 790 574 812 560 838 Z M660 838 C640 800 660 770 676 750 C682 776 700 780 708 768 C724 790 740 784 746 766 C776 790 794 812 780 838 Z" fill="#f0a33c" stroke-width="16"/>
+      <!-- Bờm lửa -->
+      <path d="M420 170 C480 150 520 160 550 190 C560 180 562 170 558 156 C620 176 650 220 640 280 C660 276 672 262 676 246 C716 320 710 390 670 430 C692 436 706 430 716 420 C720 500 670 560 600 570 C610 590 610 604 604 620 C540 640 470 630 420 590 Z" fill="#e2552f"/>
+      <path d="M470 220 C540 220 590 270 590 330 C630 390 610 450 580 480 C580 530 520 560 470 550 Z" fill="#f0a33c" stroke="none"/>
+      <!-- Sừng vàng -->
+      <path d="M470 230 C500 180 570 176 600 196 C640 180 650 164 648 146 C690 186 660 250 600 254 C560 250 530 260 510 290 Z" fill="#e7b85c"/>
+      <path d="M340 236 C320 180 330 160 360 142 C380 170 400 190 410 220 Z" fill="#e7b85c"/>
+      <!-- Đầu -->
+      <circle cx="410" cy="390" r="172" fill="#b8332b"/>
+      <path d="M270 340 Q330 300 370 344 Q420 300 470 346 L462 440 L290 440 Z" fill="#ffd36b" stroke="none"/>
+      <!-- Mõm vuông -->
+      <path d="M330 450 C260 430 180 440 164 490 C150 550 180 590 240 590 C310 596 370 580 390 530 Z" fill="#d9593a"/>
+      <circle cx="192" cy="478" r="13" fill="#161616" stroke="none"/><circle cx="240" cy="466" r="13" fill="#161616" stroke="none"/>
+      <path d="M176 540 Q260 570 360 530" fill="none" stroke-width="13"/>
+      <path d="M200 548 L212 588 L232 554 Z M286 556 L304 592 L320 546 Z" fill="#fff" stroke-width="9"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="388" y="366" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="290" y="366" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M278 338 L334 358 M382 358 L438 338" fill="none" stroke-width="20"/>
+    </g>
+  </g>
+</svg>

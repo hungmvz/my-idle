@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Dây Chuyền Lạc Nhật (Dây chuyền, Tiên Phẩm): mặt trời vàng cam, lõi đỏ, quầng sáng đỏ; phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="16"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke="#e7b85c" stroke-width="6"/>
+    <circle cx="572" cy="626" r="36" fill="#ff5a3c" opacity=".6" filter="url(#glow)" stroke="none"/>
+    <path d="M572 584 L582 602 L602 596 L596 616 L614 626 L596 636 L602 656 L582 650 L572 668 L562 650 L542 656 L548 636 L530 626 L548 616 L542 596 L562 602 Z" fill="#f0a33c" stroke-width="10"/>
+    <circle cx="572" cy="626" r="17" fill="#d8443a" stroke-width="9"/>
+    <path d="M564 622 Q568 616 574 616" fill="none" stroke="#ffd36b" stroke-width="5"/>
+  </g>
+</svg>

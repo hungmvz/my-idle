@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -110 780 220" width="780" height="220">
+  <title>Chổi Tre (vũ khí kẻ thù): chổi quét sân của tạp dịch. Điểm cầm = gốc toạ độ (0, 0) ở cán; đầu chổi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-15" width="470" height="30" rx="14" fill="#b5a04a"/>
+    <path d="M-110 -15 v30 M60 -15 v30 M180 -15 v30" fill="none" stroke-width="8"/>
+    <path d="M250 -34 L470 -84 L450 -52 L510 -46 L474 -18 L516 0 L474 20 L508 50 L450 54 L466 86 L250 34 Z" fill="#cda85c"/>
+    <path d="M300 -26 L420 -50 M300 0 L440 0 M300 26 L420 50" fill="none" stroke="#a07f3c" stroke-width="10"/>
+    <path d="M262 -36 L268 36 M288 -40 L292 40" fill="none" stroke="#b3322b" stroke-width="14"/>
+  </g>
+</svg>

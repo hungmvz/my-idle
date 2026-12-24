@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Dây Chuyền U Minh (Dây chuyền, Sử Thi): trăng khuyết bạc tím ôm ngọc tím phát sáng; phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="16"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke="#c8b8e8" stroke-width="6"/>
+    <circle cx="572" cy="630" r="30" fill="#c8a2f5" opacity=".8" filter="url(#glow)" stroke="none"/>
+    <path d="M552 604 A32 32 0 1 0 592 604 A24 24 0 1 1 552 604 Z" fill="#c8b8e8" stroke-width="11"/>
+    <path d="M572 606 L586 624 L572 642 L558 624 Z" fill="#a463d6" stroke-width="9"/>
+  </g>
+</svg>

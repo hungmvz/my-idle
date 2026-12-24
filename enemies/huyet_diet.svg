@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Huyết Điệt (Độc vật, Thường): đỉa máu căng tròn, giác hút đầy răng, lưng sọc đen, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="560" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Thân liền một khối, ngóc đầu -->
+    <path d="M890 790 C850 690 740 640 650 660 C580 670 570 560 550 460 C520 300 300 290 240 440 C200 560 270 640 320 710 C360 800 430 838 560 838 L810 838 C880 838 910 826 890 790 Z" fill="#a32a35"/>
+    <path d="M300 690 C370 800 440 826 560 826 L810 826 C850 826 880 822 884 806 C760 800 520 800 420 700 C380 650 340 640 300 690 Z" fill="#e08a7a" stroke="none"/>
+    <!-- Sọc lưng -->
+    <path d="M516 410 Q470 430 460 470 M548 520 Q500 530 480 570 M574 620 Q530 640 520 690 M660 672 Q620 700 630 750 M750 682 Q716 710 726 760 M826 720 Q800 740 806 776" fill="none" stroke="#5a1420" stroke-width="22"/>
+    <!-- Giọt sáng trên lưng -->
+    <path d="M400 356 Q440 350 470 380" fill="none" stroke="#e8707a" stroke-width="18"/>
+    <!-- Giác hút -->
+    <ellipse cx="270" cy="576" rx="76" ry="72" fill="#e08a7a"/>
+    <ellipse cx="264" cy="578" rx="46" ry="44" fill="#4a0f18" stroke-width="12"/>
+    <path d="M228 552 L250 572 L254 540 Z M276 540 L278 572 L300 556 Z M230 604 L252 588 L254 616 Z M278 616 L280 588 L300 602 Z" fill="#fff" stroke-width="6"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="390" y="406" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="290" y="406" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M278 378 L334 398 M384 398 L440 378" fill="none" stroke-width="16"/>
+  </g>
+</svg>

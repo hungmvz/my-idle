@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thiên Phong Ngọc Bội (Ngọc bội, Truyền Thuyết): bạch ngọc khung vàng khắc gió xoáy, hai cánh nhỏ, tua vàng. Khung 1024 của nhân vật.</title>
+  <g stroke="#161616" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M504 716 L504 736" fill="none" stroke-width="8"/>
+    <path d="M480 772 C462 770 452 758 450 742 C462 750 472 750 482 748 Z M528 772 C546 770 556 758 558 742 C546 750 536 750 526 748 Z" fill="#e0b84e" stroke-width="9"/>
+    <circle cx="504" cy="762" r="28" fill="#e0b84e" stroke-width="12"/>
+    <circle cx="504" cy="762" r="18" fill="#f4f1ea" stroke-width="6"/>
+    <path d="M503 768 q-8 0 -8 -7 q0 -8 9 -8 q10 0 10 10 q0 10 -10 11" fill="none" stroke="#3f9c8c" stroke-width="5"/>
+    <!-- Nút và tua -->
+    <circle cx="504" cy="796" r="7" fill="#7fd0c0" stroke-width="8"/>
+    <path d="M497 802 L511 802 L519 832 L489 832 Z" fill="#e0b84e" stroke-width="10"/>
+  </g>
+</svg>

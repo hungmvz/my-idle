@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thủ Dược Yêu Viên (Yêu thú, Tinh nhuệ): vượn lông xanh rêu canh vườn thuốc, gùi linh thảo sau lưng, vòng tay sắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="310" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Gùi tre, linh thảo -->
+    <path d="M690 420 C680 350 720 300 760 290 C756 340 740 380 720 430 M760 430 C770 370 820 340 860 350 C850 390 810 420 780 440" fill="#6fb552"/>
+    <path d="M730 400 C700 360 716 316 744 306 C772 330 770 370 746 400 Z" fill="#e0566a" stroke-width="16"/>
+    <path d="M650 430 L850 430 L826 690 L660 690 Z" fill="#c9a452"/>
+    <path d="M656 500 H842 M660 570 H836 M664 636 H830 M714 432 L716 690 M782 432 L772 690" fill="none" stroke="#8f6e28" stroke-width="11"/>
+    <!-- Chân -->
+    <rect x="410" y="756" width="116" height="84" rx="34" fill="#4d6b4a"/><rect x="580" y="756" width="116" height="84" rx="34" fill="#4d6b4a"/>
+    <!-- Thân -->
+    <path d="M390 500 C470 440 640 450 700 520 C750 610 750 720 710 790 Q550 826 390 790 C350 700 350 580 390 500 Z" fill="#6a8f62"/>
+    <path d="M440 580 Q540 540 610 600 Q640 700 590 770 Q510 790 440 766 Q400 670 440 580 Z" fill="#d9c79a" stroke-width="14"/>
+    <path d="M620 470 C600 560 620 680 690 770" fill="none" stroke="#5a3a28" stroke-width="26"/>
+    <!-- Tay phía gần giơ tới, vòng sắt -->
+    <path d="M430 560 C340 620 300 660 250 660" fill="none" stroke-width="128"/>
+    <path d="M430 560 C340 620 300 660 250 660" fill="none" stroke="#6a8f62" stroke-width="84"/>
+    <path d="M300 590 L354 688" fill="none" stroke-width="56"/><path d="M300 590 L354 688" fill="none" stroke="#7b838c" stroke-width="30"/>
+    <path d="M204 636 l-22 -8 M198 664 l-24 2 M208 690 l-20 12" fill="none" stroke-width="16"/>
+    <!-- Tai, đầu -->
+    <circle cx="592" cy="350" r="56" fill="#d9c79a"/>
+    <path d="M280 340 C270 230 350 160 440 160 L450 110 L490 160 L530 130 L540 184 C610 220 620 330 590 420 C560 500 470 520 400 516 C320 510 284 440 280 340 Z" fill="#6a8f62"/>
+    <path d="M270 330 C300 270 370 290 390 316 C420 280 480 290 486 350 C490 390 460 400 460 430 C456 490 380 506 320 500 C262 492 238 440 262 410 C274 390 262 360 270 330 Z" fill="#d9c79a" stroke-width="16"/>
+    <path d="M284 412 h12 M310 412 h12" fill="none" stroke-width="12"/>
+    <path d="M270 450 Q340 474 420 444" fill="none" stroke-width="12"/><path d="M296 456 L304 486 L320 460 Z M364 460 L378 486 L390 454 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="392" y="326" width="38" height="64" rx="19" fill="#161616" stroke="none"/>
+    <rect x="294" y="326" width="38" height="64" rx="19" fill="#161616" stroke="none"/>
+    <path d="M282 298 L338 318 M386 318 L442 298" fill="none" stroke-width="20"/>
+  </g>
+</svg>

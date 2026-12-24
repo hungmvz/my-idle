@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -130 780 260" width="780" height="260">
+  <title>Huyết Trượng (vũ khí kẻ thù): trượng xương ngậm huyết châu. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-16" width="540" height="32" rx="14" fill="#33202a"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#b8323c" stroke-width="10"/>
+    <path d="M320 -24 C350 -100 440 -120 500 -80 C450 -80 410 -60 400 -24 L400 24 C410 60 450 80 500 80 C440 120 350 100 320 24 Z" fill="#e6e0cc"/>
+    <circle cx="446" cy="0" r="52" fill="#d23b3b"/><path d="M424 -20 q14 -18 34 -14" fill="none" stroke="#f6b0a8" stroke-width="12"/>
+    <path d="M300 -26 V26" fill="none" stroke-width="44"/><path d="M300 -22 V22" fill="none" stroke="#7b838c" stroke-width="20"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -130 790 260" width="790" height="260">
+  <title>Quỷ Đầu Kích (vũ khí Boss): kích sắt đen đầu quỷ, lưỡi trăng lửa ma. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-18" width="540" height="36" rx="14" fill="#30323e"/>
+    <path d="M-70 -18 L-50 18 M-30 -18 L-10 18 M10 -18 L30 18" fill="none" stroke="#54c3a8" stroke-width="10"/>
+    <path d="M-206 -26 L-226 0 L-206 26 L-180 0 Z" fill="#54c3a8" stroke-width="14"/>
+    <path d="M360 -26 L440 -30 L520 0 L440 30 L360 26 Z" fill="#8f99a3"/><path d="M380 0 H480" fill="none" stroke="#c3cbd3" stroke-width="10"/>
+    <!-- Lưỡi trăng hai bên -->
+    <path d="M300 -30 C290 -70 310 -100 350 -112 C400 -110 430 -84 436 -56 C410 -72 370 -70 346 -30 Z M300 30 C290 70 310 100 350 112 C400 110 430 84 436 56 C410 72 370 70 346 30 Z" fill="#54c3a8"/>
+    <!-- Đầu quỷ -->
+    <path d="M280 -40 H350 L372 0 L350 40 H280 L262 0 Z" fill="#e6e0cc"/>
+    <circle cx="322" cy="-16" r="9" fill="#161616" stroke="none"/><circle cx="322" cy="16" r="9" fill="#161616" stroke="none"/>
+  </g>
+</svg>

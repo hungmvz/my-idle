@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hắc Thử (Độc vật, Thường): chuột cống lông đen xám, răng cửa to, mụn độc xanh trên lưng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="250" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi dài trụi lông -->
+    <path d="M730 770 C850 800 900 720 850 650 C826 612 866 570 900 590" fill="none" stroke-width="48"/>
+    <path d="M730 770 C850 800 900 720 850 650 C826 612 866 570 900 590" fill="none" stroke="#d98f94" stroke-width="14"/>
+    <!-- Tai phía xa -->
+    <circle cx="300" cy="400" r="66" fill="#5f5a69"/>
+    <circle cx="300" cy="400" r="32" fill="#d98f94" stroke="none"/>
+    <!-- Thân gù -->
+    <path d="M360 820 C340 620 440 490 580 490 C730 490 800 620 786 760 C782 806 750 822 700 822 Z" fill="#5f5a69"/>
+    <path d="M388 812 C380 740 410 690 470 680 C530 690 560 760 548 812 Z" fill="#8a8494" stroke="none"/>
+    <!-- Bàn chân sau -->
+    <rect x="600" y="786" width="150" height="54" rx="26" fill="#d98f94"/>
+    <!-- Mụn độc -->
+    <g fill="#8fd14f" stroke-width="10">
+      <circle cx="640" cy="560" r="24"/><circle cx="712" cy="624" r="19"/><circle cx="640" cy="650" r="15"/>
+    </g>
+    <!-- Bàn tay nhỏ -->
+    <path d="M430 744 L372 758 M430 744 L380 782" fill="none" stroke-width="36"/>
+    <path d="M430 744 L372 758 M430 744 L380 782" fill="none" stroke="#d98f94" stroke-width="12"/>
+    <rect x="392" y="790" width="120" height="50" rx="24" fill="#d98f94"/>
+    <!-- Đầu nhọn về phía mõm -->
+    <path d="M520 440 C590 520 560 640 450 660 C340 676 220 650 166 606 C146 588 150 564 172 552 C240 510 270 420 370 392 C430 380 486 398 520 440 Z" fill="#5f5a69"/>
+    <!-- Tai phía gần -->
+    <circle cx="490" cy="396" r="82" fill="#5f5a69"/>
+    <circle cx="490" cy="396" r="42" fill="#d98f94" stroke="none"/>
+    <!-- Răng cửa, mũi, ria -->
+    <path d="M212 628 L208 684 L238 688 L244 640 Z M244 640 L238 688 L268 688 L276 648 Z" fill="#f4e9b8" stroke-width="10"/>
+    <path d="M196 622 Q270 654 350 640" fill="none" stroke-width="12"/>
+    <circle cx="166" cy="574" r="24" fill="#d98f94" stroke-width="12"/>
+    <path d="M330 606 L420 590 M330 620 L424 624" fill="none" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="374" y="486" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <rect x="288" y="486" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <circle cx="386" cy="506" r="8" fill="#fff" stroke="none"/>
+    <circle cx="300" cy="506" r="8" fill="#fff" stroke="none"/>
+    <path d="M276 460 L330 476 M368 476 L424 458" fill="none" stroke-width="16"/>
+  </g>
+</svg>

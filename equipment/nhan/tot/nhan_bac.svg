@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Nhẫn Bạc (Nhẫn, Tốt): vòng bạc khắc rãnh, mặt ngọc xanh lá. Chỉ có icon, không vẽ lên người vì nhân vật không có tay.</title>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path fill-rule="evenodd" fill="#b9c0ca" d="M50 152 a78 58 0 1 0 156 0 a78 58 0 1 0 -156 0 Z M82 158 a46 30 0 1 0 92 0 a46 30 0 1 0 -92 0 Z"/>
+    <path d="M66 164 Q74 188 100 196" fill="none" stroke="#eef1f4" stroke-width="7"/>
+    <circle cx="128" cy="86" r="34" fill="#b9c0ca"/>
+    <circle cx="128" cy="86" r="18" fill="#4fae6a" stroke-width="10"/>
+    <path d="M120 82 Q124 76 130 76" fill="none" stroke="#c9f0d2" stroke-width="5"/>
+  </g>
+</svg>

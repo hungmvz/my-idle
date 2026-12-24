@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thiết Vũ Ưng (Dã thú, Thường): chim ưng lông xám thép, cánh khép như lá sắt, chân vàng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="230" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi -->
+    <path d="M680 640 L860 720 L830 760 L870 800 L800 806 L640 760 Z" fill="#4a5361"/>
+    <path d="M500 720 V800 M500 806 L448 830 M500 806 L490 836 M500 806 L536 832" fill="none" stroke-width="42"/>
+    <path d="M500 720 V800 M500 806 L448 830 M500 806 L490 836 M500 806 L536 832" fill="none" stroke="#e0b84e" stroke-width="15"/>
+    <path d="M600 720 V800 M600 806 L548 830 M600 806 L590 836 M600 806 L636 832" fill="none" stroke-width="42"/>
+    <path d="M600 720 V800 M600 806 L548 830 M600 806 L590 836 M600 806 L636 832" fill="none" stroke="#e0b84e" stroke-width="15"/>
+    <!-- Thân -->
+    <path d="M370 540 C400 470 600 460 680 560 C740 650 700 760 580 770 C440 780 350 680 370 540 Z" fill="#8b95a3"/>
+    <path d="M390 600 q18 20 36 0 q18 20 36 0 M410 650 q18 20 36 0 q18 20 36 0 M446 700 q18 20 36 0" fill="none" stroke="#dfe4e9" stroke-width="13"/>
+    <!-- Cánh khép, lông như lá sắt -->
+    <path d="M500 540 C600 480 720 520 770 600 L880 640 L806 664 L850 712 L770 706 L790 758 L710 730 L700 776 C590 760 500 660 500 540 Z" fill="#5f6a79"/>
+    <path d="M560 580 L700 620 M570 630 L710 676 M610 686 L700 720" fill="none" stroke="#c9ced4" stroke-width="15"/>
+    <!-- Mào, đầu -->
+    <path d="M420 250 L520 180 L510 250 L600 240 L550 310 L620 340 L530 390 Z" fill="#5f6a79"/>
+    <circle cx="390" cy="400" r="160" fill="#8b95a3"/>
+    <path d="M262 390 Q300 340 350 370 Q400 340 440 390 L430 480 Q360 520 280 490 Z" fill="#dfe4e9" stroke="none"/>
+    <!-- Mỏ quặp -->
+    <path d="M300 420 C230 400 160 430 150 500 C148 540 160 560 176 566 C186 530 220 516 300 516 Z" fill="#e0b84e"/>
+    <path d="M206 512 Q250 540 310 530 L304 500 Z" fill="#b98a2c" stroke-width="14"/><circle cx="240" cy="450" r="8" fill="#161616" stroke="none"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="376" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="290" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M278 350 L334 370 M370 370 L426 350" fill="none" stroke-width="20"/>
+  </g>
+</svg>

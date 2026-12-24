@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -120 770 240" width="770" height="240">
+  <title>Quải Trượng (vũ khí Boss): gậy gỗ xù xì, đầu gậy ôm ngọc tím. Điểm cầm = gốc toạ độ (0, 0) ở thân gậy; đầu gậy hướng +x, tại x = 500.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Thân gậy cong -->
+    <path d="M-206 14 Q-60 -22 90 6 T360 0" fill="none" stroke-width="66"/>
+    <path d="M-206 14 Q-60 -22 90 6 T360 0" fill="none" stroke="#7a5433" stroke-width="24"/>
+    <path d="M150 -14 L176 -60" fill="none" stroke-width="44"/>
+    <path d="M150 -14 L176 -60" fill="none" stroke="#7a5433" stroke-width="12"/>
+    <!-- Đầu gậy: hai nhánh ôm viên ngọc -->
+    <circle cx="436" cy="0" r="46" fill="#a463d6" stroke-width="16"/>
+    <path d="M412 -14 Q420 -30 440 -30" fill="none" stroke="#dcb8f5" stroke-width="10"/>
+    <path d="M340 -20 C360 -96 440 -106 496 -60 C450 -70 400 -60 384 -16 L384 18 C400 62 450 72 496 60 C440 106 360 96 340 22 Z" fill="#7a5433"/>
+    <!-- Dây vải buộc bùa -->
+    <path d="M286 -28 L292 30 M312 -28 L318 28" fill="none" stroke="#b3322b" stroke-width="12"/>
+  </g>
+</svg>

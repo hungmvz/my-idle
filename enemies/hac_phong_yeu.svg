@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hắc Phong Yêu (Yêu thú, Boss): yêu quái gió đen, thân là cơn lốc, sừng cong, vuốt dài, sương quấn quanh (Mê Vụ), quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+      <!-- Sương phía sau -->
+      <path d="M640 836 C590 826 600 776 650 780 C660 720 740 710 770 762 C830 750 850 826 790 836 Z" fill="#a9b6c4"/>
+      <!-- Thân lốc xoáy -->
+      <path d="M330 520 C420 480 640 480 730 520 C770 560 740 600 700 610 C740 640 700 690 660 690 C690 720 650 760 620 760 C630 800 570 836 530 836 C500 836 450 810 460 770 C410 760 390 720 420 694 C360 690 330 640 370 612 C310 600 300 550 330 520 Z" fill="#454a5e"/>
+      <path d="M350 566 Q530 626 706 562 M392 650 Q540 698 680 640 M438 728 Q540 764 634 718 M488 790 Q540 806 584 780" fill="none" stroke="#7fa6a8" stroke-width="18"/>
+      <!-- Tay phía xa -->
+      <path d="M690 540 C770 540 820 490 836 420" fill="none" stroke-width="96"/>
+      <path d="M690 540 C770 540 820 490 836 420" fill="none" stroke="#353949" stroke-width="52"/>
+      <path d="M806 404 L786 354 L830 384 Z M836 392 L842 340 L866 386 Z M864 404 L896 366 L890 418 Z" fill="#efe6d0" stroke-width="10"/>
+      <!-- Tay phía gần, vuốt dài -->
+      <path d="M480 580 C400 620 340 640 280 630" fill="none" stroke-width="108"/>
+      <path d="M480 580 C400 620 340 640 280 630" fill="none" stroke="#454a5e" stroke-width="64"/>
+      <path d="M240 594 L176 570 L222 624 Z M230 632 L160 640 L230 660 Z M244 668 L190 706 L260 690 Z" fill="#efe6d0" stroke-width="10"/>
+      <!-- Tóc gió -->
+      <path d="M520 190 C640 130 760 180 800 280 C750 250 710 256 690 276 C760 310 780 390 750 460 C720 410 680 400 650 410 L560 480 Z" fill="#2c2f3d"/>
+      <!-- Sừng cong -->
+      <path d="M560 270 C636 240 658 190 642 138 C600 158 544 166 500 220 Z" fill="#efe6d0"/>
+      <path d="M340 256 C290 230 270 184 288 140 C330 162 380 172 410 220 Z" fill="#efe6d0"/>
+      <!-- Đầu -->
+      <circle cx="450" cy="370" r="172" fill="#454a5e"/>
+      <path d="M292 340 Q350 290 400 334 Q460 290 510 340 Q530 430 460 480 Q380 520 310 470 Q276 410 292 340 Z" fill="#a9b6c4" stroke="none"/>
+      <path d="M300 456 Q380 500 470 450 L450 480 L426 470 L404 496 L380 476 L356 494 L336 470 Z" fill="#2b1d26" stroke-width="12"/>
+      <path d="M330 468 L338 496 L354 476 Z M412 478 L424 500 L438 466 Z" fill="#fff" stroke-width="8"/>
+      <!-- Ấn gió trên trán -->
+      <path d="M396 270 C410 240 456 248 454 276 C452 296 424 294 428 276" fill="none" stroke="#7fa6a8" stroke-width="12"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="416" y="352" width="40" height="76" rx="20" fill="#161616" stroke="none"/>
+      <rect x="324" y="352" width="40" height="76" rx="20" fill="#161616" stroke="none"/>
+      <path d="M306 320 L370 344 M410 344 L478 318" fill="none" stroke-width="20"/>
+      <!-- Sương trước chân -->
+      <path d="M300 836 C250 830 260 780 310 786 C320 740 390 740 404 780 C450 764 490 800 470 836 Z" fill="#c9d3dd"/>
+    </g>
+  </g>
+</svg>

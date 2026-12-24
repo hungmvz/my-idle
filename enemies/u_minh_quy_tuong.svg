@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>U Minh Quỷ Tướng (Tà tu, Boss): người, dáng thân của nhân vật chính phóng to 1,15 lần; tướng quỷ mặt xanh, mũ giáp đen sừng lửa ma, giáp vai đầu lâu, áo choàng tím. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="300" ry="50" fill="#000" opacity=".3" filter="url(#soft)"/>
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)" stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Áo choàng rách -->
+      <path d="M380 540 C300 600 250 700 236 800 L280 780 L300 826 L346 790 L380 830 L420 780 Z" fill="#4a2f63"/>
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#1f2026"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#2a2c34"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#30323e"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#22232c" stroke="none"/>
+      <path d="M363 740 L430 756 L430 806 M430 756 L500 762 L500 814 M500 762 L570 754 L572 806 M570 754 L619 740" fill="none" stroke-width="12"/>
+      <!-- Giáp ngực vảy -->
+      <path d="M440 560 L612 560 C620 610 620 640 616 668 L440 672 Z" fill="#5d646c" stroke-width="16"/>
+      <path d="M470 596 q18 18 36 0 q18 18 36 0 q18 18 36 0 M490 630 q18 18 36 0 q18 18 36 0" fill="none" stroke-width="9"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#4a2f63" stroke-width="16"/>
+      <path d="M556 668 L620 668 L612 730 L588 750 L562 730 Z" fill="#54c3a8" stroke-width="14"/>
+      <!-- Giáp vai đầu lâu -->
+      <path d="M310 590 C310 520 440 510 446 584 C446 616 430 624 420 630 L416 660 L342 662 L338 632 C322 626 310 616 310 590 Z" fill="#e6e0cc"/>
+      <circle cx="354" cy="592" r="15" fill="#161616" stroke="none"/><circle cx="402" cy="590" r="15" fill="#161616" stroke="none"/><path d="M366 660 v-22 M390 660 v-22" fill="none" stroke-width="9"/>
+      <path d="M560 556 Q610 516 660 556 Q666 600 648 630 Q604 604 560 610 Z" fill="#5d646c"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#6fa08e"/>
+      <g clip-path="url(#dau)">
+        <!-- Mũ giáp che má -->
+        <path d="M720 100 L720 286 Q590 270 480 316 L460 430 L490 580 L420 640 L180 640 L180 100 Z" fill="#30323e" stroke-width="18"/>
+        <path d="M480 316 Q590 270 720 286" fill="none" stroke="#54c3a8" stroke-width="16"/>
+        <path d="M530 506 Q580 524 630 496" fill="none" stroke-width="13"/>
+        <path d="M546 510 L554 474 L572 513 Z M598 510 L612 470 L624 500 Z" fill="#fff" stroke-width="8"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Sừng lửa ma -->
+      <path d="M330 220 C260 200 230 160 236 120 C262 136 276 130 280 116 C300 140 370 140 410 172 Z" fill="#54c3a8"/>
+      <path d="M590 196 C600 164 646 154 684 152 C682 174 694 182 710 178 C710 220 690 240 660 262 Z" fill="#54c3a8"/>
+      <!-- Ngù đỏ -->
+      <path d="M440 176 C430 152 440 138 470 132 C500 138 512 152 504 176 Z" fill="#b3322b"/>
+      <circle cx="420" cy="450" r="11" fill="#54c3a8" stroke-width="7"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -110 690 200" width="690" height="200">
+  <title>Phong Đao (vũ khí kẻ thù): đao mảnh cong như làn gió. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-120" y="-17" width="150" height="34" rx="14" fill="#2c7576"/>
+    <path d="M-96 -15 l16 30 M-60 -15 l16 30 M-24 -15 l16 30" fill="none" stroke="#d9d2c0" stroke-width="10"/>
+    <path d="M40 -22 C200 -10 380 -20 510 -80 C470 20 300 60 40 24 Z" fill="#dfe9ee"/>
+    <path d="M70 2 C220 16 360 0 450 -40" fill="none" stroke="#7fc0c4" stroke-width="12"/>
+    <ellipse cx="34" cy="0" rx="18" ry="46" fill="#c9a452"/>
+  </g>
+</svg>

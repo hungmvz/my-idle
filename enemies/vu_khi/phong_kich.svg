@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -140 790 280" width="790" height="280">
+  <title>Phong Kích (vũ khí kẻ thù): kích bạc lưỡi cánh gió. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 530.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-16" width="580" height="32" rx="14" fill="#3a4a5e"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#5aa0cf" stroke-width="10"/>
+    <path d="M370 -24 L440 -36 L530 0 L440 36 L370 24 Z" fill="#dfe4e9"/>
+    <path d="M300 -20 C270 -60 280 -100 320 -116 C330 -90 350 -86 370 -94 C376 -70 396 -64 416 -70 C410 -40 390 -24 360 -20 Z" fill="#5aa0cf"/>
+    <path d="M310 20 L300 70 L340 54 L360 20 Z" fill="#c9ced4"/>
+    <path d="M320 -22 V22 M350 -22 V22" fill="none" stroke-width="12"/><path d="M400 0 H480" fill="none" stroke="#9aa2aa" stroke-width="10"/>
+  </g>
+</svg>
