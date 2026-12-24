@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Phàm Nhân Tu Tiên</title>
 <meta name="theme-color" content="#0b1220">
 <meta name="mobile-web-app-capable" content="yes">
@@ -13,8 +13,8 @@
 <link rel="icon" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/icon-180.png">
 <!-- CSS nạp bằng thẻ link (không import trong app.js): trình duyệt chờ CSS rồi mới vẽ, kể cả bản dev, nên không lộ trang chưa có CSS lúc mở -->
-  <script type="module" crossorigin src="./assets/index-DCn1Ay5I.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BwPEjEK8.css">
+  <script type="module" crossorigin src="./assets/index-7c88VtCi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C7jZWlyM.css">
 </head>
 <body>
 <div class="app">
@@ -22,7 +22,8 @@
   <main class="screens">
     <section class="screen" id="scr-shop" aria-label="Cửa hàng" hidden></section>
     <section class="screen" id="scr-chapter" aria-label="Chapter"></section>
-    <section class="screen" id="scr-char" aria-label="Nhân vật" hidden></section>
+    <section class="screen" id="scr-char" aria-label="Trang bị" hidden></section>
+    <section class="screen" id="scr-forge" aria-label="Rèn" hidden></section>
   </main>
   <section class="battle" id="scr-battle" aria-label="Trận đấu" hidden></section>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -30,7 +31,10 @@
   <nav class="tabbar" aria-label="Menu chính">
     <button data-act="tab" data-id="shop" aria-label="Cửa hàng"><svg aria-hidden="true"><use href="#i-tab-shop"/></svg></button>
     <button data-act="tab" data-id="chapter" aria-label="Chapter"><svg aria-hidden="true"><use href="#i-tab-map"/></svg></button>
-    <button data-act="tab" data-id="char" aria-label="Nhân vật"><svg aria-hidden="true"><use href="#i-tab-char"/></svg></button>
+    <button data-act="tab" data-id="char" aria-label="Trang bị"><svg aria-hidden="true"><use href="#i-tab-char"/></svg></button>
+  </nav>
+  <nav class="backbar" id="backbar" hidden>
+    <button class="b3 steel" data-act="tab" data-id="char" aria-label="Quay lại Trang bị"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
   </nav>
 </div>
 </body>
