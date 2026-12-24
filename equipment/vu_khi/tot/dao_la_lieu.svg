@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -130 790 270" width="790" height="270">
+  <title>Đao Lá Liễu (Vũ khí, Tốt): đao cong lá liễu, thép sáng, chắn đồng tròn, tua xanh ngọc. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 550; lưỡi bén ở phía +y.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-128 12 L-150 72 L-108 72 Z" fill="#4fae6a" stroke-width="12"/>
+    <path d="M76 -22 Q290 8 556 -66 Q520 36 400 58 Q240 80 76 32 Z" fill="#c3ccd5"/>
+    <path d="M90 18 Q290 58 420 36 Q486 22 520 -24 Q500 30 398 45 Q240 66 90 24 Z" fill="#e8edf2" stroke="none"/>
+    <path d="M100 2 Q290 28 470 -20" fill="none" stroke="#8f9aa6" stroke-width="7"/>
+    <rect x="-104" y="-21" width="152" height="42" rx="12" fill="#2f5a3c"/>
+    <path d="M-80 -21 L-62 21 M-48 -21 L-30 21 M-16 -21 L2 21 M16 -21 L34 21" fill="none" stroke="#161616" stroke-width="7"/>
+    <circle cx="-118" cy="0" r="20" fill="#c9a14a"/>
+    <ellipse cx="62" cy="2" rx="20" ry="62" fill="#c9a14a"/>
+    <circle cx="62" cy="2" r="11" fill="#4fae6a" stroke-width="8"/>
+  </g>
+</svg>

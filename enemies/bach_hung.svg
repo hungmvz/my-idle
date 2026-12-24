@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Bạch Hùng (Yêu thú, Tinh nhuệ): gấu trắng đứng thẳng, vòng cổ và vòng tay sắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="370" y="770" width="140" height="74" rx="34" fill="#c3d0da"/>
+    <rect x="560" y="770" width="140" height="74" rx="34" fill="#c3d0da"/>
+    <path d="M680 580 C760 600 790 550 800 490" fill="none" stroke="#161616" stroke-width="104"/>
+    <path d="M680 580 C760 600 790 550 800 490" fill="none" stroke="#c3d0da" stroke-width="60"/>
+    <path d="M764 462 L750 418 L790 444 Z M796 450 L802 402 L828 442 Z M828 462 L858 426 L854 476 Z" fill="#f4efe4" stroke-width="10"/>
+    <path d="M330 520 C400 480 640 480 700 520 C732 600 740 700 722 800 Q530 850 318 800 C300 700 302 600 330 520 Z" fill="#f2f5f7"/>
+    <path d="M390 640 Q500 600 600 650 Q630 730 590 804 Q490 822 400 804 Q360 720 390 640 Z" fill="#dfeaf0" stroke="none"/>
+    <path d="M360 556 Q500 610 660 560" fill="none" stroke="#161616" stroke-width="66"/>
+    <path d="M360 556 Q500 610 660 560" fill="none" stroke="#7b838c" stroke-width="22"/>
+    <circle cx="470" cy="602" r="30" fill="#8fd3ee" stroke-width="16"/>
+    <path d="M500 660 C430 684 360 684 300 664" fill="none" stroke="#161616" stroke-width="118"/>
+    <path d="M500 660 C430 684 360 684 300 664" fill="none" stroke="#f2f5f7" stroke-width="74"/>
+    <path d="M256 630 L210 610 L240 654 Z M242 666 L194 666 L236 690 Z M250 702 L210 724 L254 724 Z" fill="#f4efe4" stroke-width="10"/>
+    <path d="M352 618 L362 734" fill="none" stroke="#161616" stroke-width="56"/>
+    <path d="M352 618 L362 734" fill="none" stroke="#7b838c" stroke-width="30"/>
+    <circle cx="310" cy="250" r="46" fill="#f2f5f7" stroke-width="22"/>
+    <circle cx="580" cy="250" r="50" fill="#f2f5f7" stroke-width="22"/>
+    <circle cx="580" cy="250" r="22" fill="#c3d0da" stroke="none"/>
+    <circle cx="450" cy="380" r="170" fill="#f2f5f7" stroke-width="22"/>
+    <path d="M300 326 Q352 290 390 334 Q446 290 500 340 L490 424 L310 424 Z" fill="#dfeaf0" stroke="none"/>
+    <ellipse cx="340" cy="456" rx="100" ry="72" fill="#dfeaf0" stroke-width="22"/>
+    <path d="M240 428 Q272 402 304 424 Q292 456 270 456 Q250 452 240 428 Z" fill="#161616" stroke-width="8"/>
+    <path d="M270 488 Q330 516 400 482" fill="none" stroke="#161616" stroke-width="12"/>
+    <path d="M288 494 L300 528 L316 502 Z M356 502 L370 530 L382 492 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="412" y="340" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="318" y="340" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M306 312 L362 332 M406 332 L462 312" fill="none" stroke-width="20"/>
+  </g>
+</svg>

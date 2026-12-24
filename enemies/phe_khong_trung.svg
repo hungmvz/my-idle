@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Phệ Không Trùng (Độc vật, Thường): trùng cắn không gian, thân tím lốm đốm sao, miệng tròn, râu ngắn, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="836" cy="780" r="54" fill="#443888" stroke-width="22"/>
+    <circle cx="766" cy="742" r="80" fill="#5a4aa8" stroke-width="22"/>
+    <circle cx="674" cy="704" r="100" fill="#443888" stroke-width="22"/>
+    <circle cx="562" cy="676" r="120" fill="#5a4aa8" stroke-width="22"/>
+    <path d="M500 790 L488 826 M570 796 L570 828 M650 800 L656 828 M724 812 L734 830" fill="none" stroke="#161616" stroke-width="52"/>
+    <path d="M500 790 L488 826 M570 796 L570 828 M650 800 L656 828 M724 812 L734 830" fill="none" stroke="#443888" stroke-width="8"/>
+    <circle cx="604" cy="606" r="18" fill="#7fe0f0" stroke-width="10"/>
+    <circle cx="700" cy="650" r="15" fill="#7fe0f0" stroke-width="10"/>
+    <circle cx="778" cy="706" r="13" fill="#7fe0f0" stroke-width="10"/>
+    <path d="M330 380 C320 320 290 290 250 290 M450 370 C470 310 500 290 540 296" fill="none" stroke="#161616" stroke-width="46"/>
+    <path d="M330 380 C320 320 290 290 250 290 M450 370 C470 310 500 290 540 296" fill="none" stroke="#443888" stroke-width="2"/>
+    <circle cx="390" cy="530" r="170" fill="#8a7ad8" stroke-width="22"/>
+    <path d="M480 414 L487 433 L506 440 L487 447 L480 466 L473 447 L454 440 L473 433 Z" fill="#dff8ff" stroke-width="9"/>
+    <ellipse cx="296" cy="606" rx="78" ry="64" fill="#6e2a36" stroke-width="18"/>
+    <path d="M236 572 L262 594 L268 554 Z M286 548 L300 582 L318 550 Z M340 564 L334 596 L366 590 Z M238 636 L266 618 L268 654 Z M288 662 L302 628 L320 658 Z M344 646 L334 618 L368 618 Z" fill="#fff" stroke-width="7"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="386" y="440" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="286" y="440" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M274 412 L330 432 M380 432 L436 412" fill="none" stroke-width="18"/>
+  </g>
+</svg>

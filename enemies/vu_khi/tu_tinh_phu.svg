@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -140 780 290" width="780" height="290">
+  <title>Tử Tinh Phủ (vũ khí kẻ thù): rìu lớn lưỡi tử tinh. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-17" width="690" height="34" rx="14" fill="#3a3446"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#a87ad0" stroke-width="10"/>
+    <path d="M310 20 C300 70 270 110 230 126 C320 150 440 150 510 100 C480 80 450 50 446 20 Z" fill="#a45ae0"/>
+    <path d="M262 122 C340 134 420 130 476 100" fill="none" stroke="#e6c8ff" stroke-width="13"/>
+    <path d="M330 -20 L350 -90 L390 -50 L420 -110 L440 -20 Z" fill="#a45ae0" stroke-width="18"/>
+    <rect x="306" y="-32" width="144" height="64" rx="14" fill="#8f95a8"/><circle cx="378" cy="0" r="13" fill="#a45ae0" stroke-width="9"/>
+  </g>
+</svg>

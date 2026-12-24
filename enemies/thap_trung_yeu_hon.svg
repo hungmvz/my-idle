@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tháp Trung Yêu Hồn (Tà tu, Thường): hồn yêu bị nhốt trong tháp, hồn hoả xanh lục có sừng, bùa phong ấn trên trán, xích quấn thân, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="520" cy="838" rx="190" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Thân hồn hoả -->
+    <path d="M400 170 C420 220 460 220 480 180 C500 130 540 110 580 90 C570 160 600 190 640 220 C660 210 670 190 670 160 C730 250 760 360 730 480 C790 470 810 440 816 410 C850 540 800 680 700 730 C710 760 740 776 780 780 C720 826 600 820 540 780 C400 800 260 720 240 540 C220 380 290 230 400 170 Z" fill="#5fc7a0"/>
+    <path d="M640 330 C680 460 670 600 560 700 C640 690 720 620 736 520 C690 540 660 520 650 480 C670 430 660 380 640 330 Z" fill="#3c9a80" stroke="none"/>
+    <!-- Sừng -->
+    <path d="M330 270 C270 250 230 200 230 140 C280 170 330 170 380 200 Z" fill="#e6e0cc"/>
+    <!-- Mặt sáng -->
+    <path d="M280 430 Q350 360 410 420 Q470 370 530 440 Q560 560 450 610 Q330 630 280 540 Z" fill="#c9f5df" stroke="none"/>
+    <path d="M320 560 Q400 520 500 556 Q480 640 400 640 Q330 634 320 560 Z" fill="#1f4a44" stroke-width="16"/>
+    <path d="M350 552 L364 590 L382 546 Z M430 546 L450 588 L466 550 Z" fill="#fff" stroke-width="8"/>
+    <!-- Xích quấn -->
+    <path d="M250 660 Q460 760 740 620" fill="none" stroke-width="42"/><path d="M250 660 Q460 760 740 620" fill="none" stroke="#7b838c" stroke-width="20" stroke-dasharray="30 18" stroke-linecap="butt"/>
+    <!-- Bùa phong ấn -->
+    <path d="M430 240 L520 228 L540 400 L452 410 Z" fill="#e8c95c" stroke-width="15"/>
+    <path d="M476 260 L494 380 M456 296 L516 288 M464 340 L522 332" fill="none" stroke="#b3322b" stroke-width="11"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="410" y="450" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="306" y="450" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M294 422 L350 442 M404 442 L460 422" fill="none" stroke-width="16"/>
+  </g>
+</svg>

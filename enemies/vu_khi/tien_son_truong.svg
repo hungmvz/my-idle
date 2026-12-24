@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Tiên Sơn Trượng (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-16" width="560" height="32" rx="14" fill="#8a5a30" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#e8c050" stroke-width="10"/>
+    <path d="M340 0 C340 -60 380 -96 430 -110 C424 -80 430 -66 450 -60 C480 -50 500 -24 515 0 C500 24 480 50 450 60 C430 66 424 80 430 110 C380 96 340 60 340 0 Z" fill="#e8c050"/>
+    <path d="M390 0 Q430 -50 480 0 Q430 50 390 0 Z" fill="#fff" stroke-width="16"/>
+  </g>
+</svg>

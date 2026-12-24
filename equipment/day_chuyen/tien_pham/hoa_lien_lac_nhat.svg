@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hỏa Tâm Liên (Dây chuyền, Tiên Phẩm, kiểu Tốc): mặt giọt lửa hai lớp, hạt vàng, quầng sáng đỏ. Phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <g fill="#ff5a3c" opacity="0.6" filter="url(#glow)"><circle cx="574" cy="642" r="38"/></g>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="16"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="6" stroke="#e7b85c"/>
+    <path d="M580 604 C584 620 612 626 608 652 Q602 676 574 676 Q542 674 540 648 Q542 632 552 624 Q554 634 562 632 Q560 616 580 604 Z" fill="#e2552f" stroke-width="10"/>
+    <path d="M576 632 Q592 644 588 656 Q582 666 572 666 Q558 662 560 650 Q568 650 576 632 Z" fill="#ffd36b" stroke-width="6"/>
+    <circle cx="572" cy="602" r="9" fill="#e7b85c" stroke-width="7"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -170 800 340" width="800" height="340">
+  <title>Chùy Lang Nha (Vũ khí, bộ Tốt đến Sử Thi): chùy thép xanh đầu tròn tua tủa nanh sói, đai sắt khảm đá xanh. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 540; lưỡi bén ở phía +y.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-140" y="-23" width="540" height="46" rx="14" fill="#3a4a5e"/>
+    <path d="M560 50 L487 47 L490 120 L440 66 L390 120 L393 47 L320 50 L374 0 L320 -50 L393 -47 L390 -120 L440 -66 L490 -120 L487 -47 L560 -50 L506 -0 Z" fill="#f2ede2" stroke-width="14"/>
+    <path d="M358 0 A82 82 0 1 0 522 0 A82 82 0 1 0 358 0 Z" fill="#a9c3dd"/>
+    <path d="M372 24 A72 72 0 0 0 508 24 Q440 62 372 24 Z" fill="#6f8fb0" stroke="none"/>
+    <path d="M392 -40 Q412 -64 444 -66 Q420 -46 410 -24 Z" fill="#d6e4f2" stroke="none"/>
+    <path d="M404 -76 Q376 0 404 76 M476 -76 Q504 0 476 76" fill="none" stroke="#161616" stroke-width="9"/>
+    <circle cx="440" cy="0" r="20" fill="#4b5866" stroke-width="12"/>
+    <circle cx="440" cy="0" r="9" fill="#3f8be0" stroke-width="5"/>
+    <rect x="330" y="-35" width="36" height="70" rx="10" fill="#4b5866"/>
+    <rect x="-96" y="-27" width="150" height="54" rx="12" fill="#2b3a4d"/>
+    <path d="M-76 -27 L-54 27 M-44 -27 L-22 27 M-12 -27 L10 27 M20 -27 L42 27" fill="none" stroke="#161616" stroke-width="7"/>
+    <circle cx="-140" cy="0" r="24" fill="#4b5866"/>
+  </g>
+</svg>

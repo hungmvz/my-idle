@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Trấn Tháp Thạch Sư (Yêu thú, Tinh nhuệ): sư tử đá trấn tháp, bờm xoắn ốc, vòng cổ sắt chuông đồng, rêu bám, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="800" cy="520" r="56" fill="#7f918a"/><path d="M778 520 a22 22 0 1 1 28 22" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="850" cy="590" r="50" fill="#7f918a"/><path d="M830 590 a20 20 0 1 1 25 20" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="800" cy="640" r="54" fill="#7f918a"/><path d="M778 640 a22 22 0 1 1 27 22" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <!-- Chân sau -->
+    <path d="M620 836 C590 700 660 600 750 640 C830 690 800 800 790 836 Z" fill="#8b9d96"/>
+    <!-- Thân ngồi -->
+    <path d="M400 560 C500 480 660 520 710 640 C730 740 700 800 660 826 L420 826 C370 740 370 640 400 560 Z" fill="#a3b5ae"/>
+    <path d="M660 560 q40 40 40 90 M640 620 l34 40 l-14 30" fill="none" stroke="#6b7a75" stroke-width="13"/>
+    <path d="M700 604 C660 580 620 560 590 556 C600 530 650 530 690 556 C730 580 740 610 730 630 Z" fill="#7fae5a" stroke="none"/>
+    <!-- Chân trước -->
+    <rect x="370" y="650" width="96" height="188" rx="38" fill="#8b9d96"/><rect x="470" y="650" width="100" height="188" rx="38" fill="#a3b5ae"/>
+    <path d="M500 834 v-22 M530 834 v-22 M396 834 v-22 M426 834 v-22" fill="none" stroke-width="10"/>
+    <circle cx="500" cy="240" r="66" fill="#7f918a"/><path d="M474 240 a26 26 0 1 1 33 26" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="580" cy="310" r="70" fill="#7f918a"/><path d="M552 310 a28 28 0 1 1 35 28" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="620" cy="410" r="70" fill="#7f918a"/><path d="M592 410 a28 28 0 1 1 35 28" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="600" cy="510" r="68" fill="#7f918a"/><path d="M573 510 a27 27 0 1 1 34 27" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="530" cy="590" r="62" fill="#7f918a"/><path d="M505 590 a25 25 0 1 1 31 25" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="390" cy="220" r="60" fill="#7f918a"/><path d="M366 220 a24 24 0 1 1 30 24" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <circle cx="290" cy="250" r="52" fill="#7f918a"/><path d="M269 250 a21 21 0 1 1 26 21" fill="none" stroke="#5d6b66" stroke-width="12"/>
+    <!-- Vòng cổ, chuông -->
+    <path d="M330 600 Q440 660 560 600" fill="none" stroke-width="58"/><path d="M330 600 Q440 660 560 600" fill="none" stroke="#5d646c" stroke-width="28"/>
+    <circle cx="430" cy="664" r="34" fill="#c9a452" stroke-width="17"/><path d="M430 668 V690" fill="none" stroke-width="12"/>
+    <!-- Đầu vuông -->
+    <path d="M250 330 C300 260 460 250 520 330 C560 420 550 540 490 590 C420 620 320 616 270 590 C220 530 216 400 250 330 Z" fill="#a3b5ae"/>
+    <path d="M270 366 Q320 330 360 370 Q410 330 466 370 L456 460 L280 460 Z" fill="#d5e0da" stroke="none"/>
+    <!-- Mõm vuông, miệng gầm -->
+    <path d="M210 480 Q300 440 410 480 L420 560 Q310 620 206 560 Z" fill="#8b9d96"/>
+    <path d="M250 480 Q300 440 350 478 Q330 512 300 512 Q264 510 250 480 Z" fill="#4a5652" stroke-width="12"/>
+    <path d="M226 542 Q310 574 400 540" fill="none" stroke-width="12"/><path d="M246 548 L262 590 L280 556 Z M336 556 L354 592 L372 546 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="390" y="376" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="300" y="376" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M288 348 L344 368 M384 368 L440 348" fill="none" stroke-width="20"/>
+  </g>
+</svg>

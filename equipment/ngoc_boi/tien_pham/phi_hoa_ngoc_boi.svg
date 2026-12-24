@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hỏa Linh Ngọc Bội (Ngọc bội, Tiên Phẩm, kiểu Tốc): huyết ngọc hình đuôi lửa cong, hạt vàng, tua lửa. Khung 1024 của nhân vật.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <g fill="#ff5a3c" opacity="0.6" filter="url(#glow)"><circle cx="504" cy="768" r="40"/></g>
+  <g stroke="#161616" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M504 716 L504 736" fill="none" stroke-width="8"/>
+    <path d="M504 732 C500 746 464 752 468 780 Q474 804 506 804 Q540 800 540 768 Q540 748 528 738 Q528 750 518 750 Q520 740 504 732 Z" fill="#e2552f" stroke-width="11"/>
+    <path d="M506 760 Q490 768 490 780 Q494 792 506 792 Q522 788 520 772 Q510 774 506 760 Z" fill="#ffd36b" stroke-width="7"/>
+    <path d="M498 808 L512 808 C520 818 518 828 524 840 L512 832 L504 843 L496 832 L484 840 C490 828 490 818 498 808 Z" fill="#e7b85c" stroke-width="8"/>
+  </g>
+</svg>

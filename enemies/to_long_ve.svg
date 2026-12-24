@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tổ Long Vệ (Yêu thú, Tinh nhuệ): long nhân hộ vệ vảy lam đứng thẳng, giáp vàng gai, sừng, đuôi, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M640 720 C780 740 850 690 870 590 C930 680 910 830 680 830 Z" fill="#3f7fa8"/>
+    <path d="M560 230 L640 220 L620 290 L700 310 L650 370 L720 420 L650 460 Z" fill="#e8c050"/>
+    <rect x="370" y="770" width="140" height="74" rx="34" fill="#2c5c7c"/>
+    <rect x="560" y="770" width="140" height="74" rx="34" fill="#2c5c7c"/>
+    <path d="M680 580 C760 600 790 550 800 490" fill="none" stroke="#161616" stroke-width="104"/>
+    <path d="M680 580 C760 600 790 550 800 490" fill="none" stroke="#2c5c7c" stroke-width="60"/>
+    <path d="M764 462 L750 418 L790 444 Z M796 450 L802 402 L828 442 Z M828 462 L858 426 L854 476 Z" fill="#f4efe4" stroke-width="10"/>
+    <path d="M330 520 C400 480 640 480 700 520 C732 600 740 700 722 800 Q530 850 318 800 C300 700 302 600 330 520 Z" fill="#3f7fa8"/>
+    <path d="M390 640 Q500 600 600 650 Q630 730 590 804 Q490 822 400 804 Q360 720 390 640 Z" fill="#e8f0b8" stroke="none"/>
+    <path d="M336 540 Q520 500 698 546 L716 670 Q520 720 316 672 Z" fill="#e8c050"/>
+    <path d="M326 606 Q520 640 708 606" fill="none" stroke="#a87a20" stroke-width="14"/>
+    <circle cx="560" cy="560" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="640" cy="572" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="590" cy="660" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="670" cy="650" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <path d="M318 716 Q530 762 730 710 L728 756 L690 806 L650 766 L600 822 L550 776 L500 826 L450 776 L400 816 L366 766 L322 790 Z" fill="#8a2c2c" stroke-width="18"/>
+    <path d="M322 734 Q530 780 728 730" fill="none" stroke="#e8c050" stroke-width="13"/>
+    <path d="M500 660 C430 684 360 684 300 664" fill="none" stroke="#161616" stroke-width="118"/>
+    <path d="M500 660 C430 684 360 684 300 664" fill="none" stroke="#3f7fa8" stroke-width="74"/>
+    <path d="M256 630 L210 610 L240 654 Z M242 666 L194 666 L236 690 Z M250 702 L210 724 L254 724 Z" fill="#f4efe4" stroke-width="10"/>
+    <path d="M500 580 L520 500 L570 540 L610 460 L640 540 L700 490 L716 610 Q610 560 500 610 Z" fill="#e8c050"/>
+    <path d="M352 618 L362 734" fill="none" stroke="#161616" stroke-width="56"/>
+    <path d="M352 618 L362 734" fill="none" stroke="#9aa2aa" stroke-width="30"/>
+    <path d="M370 230 C310 210 270 190 262 152 C310 176 370 160 420 200 Z M500 212 C560 200 600 180 620 150 C650 200 620 260 570 276 Z" fill="#f2ead4"/>
+    <circle cx="450" cy="380" r="170" fill="#3f7fa8" stroke-width="22"/>
+    <path d="M300 326 Q352 290 390 334 Q446 290 500 340 L490 424 L310 424 Z" fill="#cfe6f0" stroke="none"/>
+    <path d="M380 444 C320 430 250 434 200 446 C160 452 150 516 180 544 C240 580 370 574 420 526 Z" fill="#e8f0b8"/>
+    <circle cx="200" cy="476" r="18" fill="#e8f0b8" stroke-width="13"/>
+    <path d="M190 522 Q280 552 396 512" fill="none" stroke="#161616" stroke-width="13"/>
+    <path d="M216 532 L228 574 L250 538 Z M314 538 L332 576 L348 528 Z" fill="#fff" stroke-width="9"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="412" y="340" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="318" y="340" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M306 312 L362 332 M406 332 L462 312" fill="none" stroke-width="20"/>
+  </g>
+</svg>

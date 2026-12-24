@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -120 800 240" width="800" height="240">
-  <title>Kiếm Thiên Phong (Vũ khí, Truyền Thuyết): lưỡi trắng bạc khảm vàng, chắn vàng hình gió xoáy, chuôi trắng quấn chỉ vàng, có quầng sáng vàng. Điểm cầm = gốc toạ độ (0, 0); mũi kiếm hướng +x, tại x = 580.</title>
+  <title>Kiếm Truy Phong (Vũ khí, Truyền Thuyết): lưỡi trắng bạc khảm vàng, chắn vàng hình gió xoáy, chuôi trắng quấn chỉ vàng, có quầng sáng vàng. Điểm cầm = gốc toạ độ (0, 0); mũi kiếm hướng +x, tại x = 580.</title>
   <defs>
     <filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
   </defs>

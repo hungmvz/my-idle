@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Xích Long Trọng Giáp (Trang phục, Tiên Phẩm, kiểu Thủ): giáp tấm đỏ sẫm chồng lớp viền vàng, vai gai lửa, đai mặt trời. Khung 1024 của nhân vật.</title>
+  <defs>
+    <clipPath id="cat"><path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z"/></clipPath>
+  </defs>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M366 574 L320 548 L348 536 L324 500 L378 512 Z M612 572 L662 546 L634 534 L654 500 L598 512 Z" fill="#f0a33c" stroke-width="16"/>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#8c231d"/>
+    <g clip-path="url(#cat)">
+    <path d="M330 520 H660 V604 Q492 636 330 604 Z" fill="#b8332b" stroke-width="12"/>
+    <path d="M330 610 Q492 642 660 610 V672 H330 Z" fill="#8c231d" stroke-width="12"/>
+    <path d="M330 722 Q492 742 660 722 V764 Q492 794 330 764 Z" fill="#b8332b" stroke-width="12"/>
+    <path d="M330 596 Q492 628 660 596 M330 756 Q492 786 660 756" fill="none" stroke-width="9" stroke="#e7b85c"/>
+    <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#161616" stroke="none" opacity=".15"/>
+    </g>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none" stroke-width="22"/>
+    <path d="M482 536 L604 528 L608 560 L540 584 Z" fill="#e7b85c" stroke-width="13"/>
+    <path d="M540 646 Q520 620 540 600 Q544 616 554 612 Q548 590 570 576 Q568 596 584 602 Q602 622 584 646 Z" fill="#f0a33c" stroke-width="10"/>
+    <path d="M362 668 Q492 690 616 668 L618 716 Q492 738 362 716 Z" fill="#e7b85c" stroke-width="16"/>
+    <path d="M578 654 L587 672 L606 666 L600 685 L618 694 L600 703 L606 722 L587 716 L578 734 L569 716 L550 722 L556 703 L538 694 L556 685 L550 666 L569 672 Z" fill="#f0a33c" stroke-width="11"/>
+    <circle cx="578" cy="694" r="16" fill="#d8443a" stroke-width="9"/>
+  </g>
+</svg>

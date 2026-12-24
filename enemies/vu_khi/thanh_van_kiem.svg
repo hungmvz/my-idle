@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -100 730 200" width="730" height="200">
+  <title>Thanh Vân Kiếm (vũ khí kẻ thù): kiếm lam ngọc, chắn tay hình mây. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 530.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-130 0 C-150 30 -140 60 -156 84" fill="none" stroke="#4fa3b8" stroke-width="16"/>
+    <rect x="-124" y="-16" width="154" height="32" rx="14" fill="#2f5f7a"/>
+    <path d="M-96 -15 l16 30 M-60 -15 l16 30 M-24 -15 l16 30" fill="none" stroke="#e6eef2" stroke-width="10"/>
+    <path d="M40 -24 L460 -24 L530 0 L460 24 L40 24 Z" fill="#bfe8ee"/><path d="M80 0 H450" fill="none" stroke="#4fa3b8" stroke-width="11"/>
+    <path d="M20 -20 C10 -50 40 -74 62 -56 C80 -40 70 -20 58 0 C70 20 80 40 62 56 C40 74 10 50 20 20 Z" fill="#dfe4e9"/><circle cx="40" cy="0" r="11" fill="#4fa3b8" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Lôi Kiếp Kỳ Lân (Yêu thú, Tinh nhuệ): kỳ lân lam sấm, vảy bạc, sừng vàng, bờm điện, giáp sắt cổ, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M720 660 L820 600 L786 580 L880 470 L862 550 L916 560 L820 680 L730 700 Z" fill="#ffd84a"/>
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#38489c"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#38489c"/>
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#4f6ac8" stroke-width="22"/>
+    <path d="M540 600 q20 22 40 0 M610 590 q20 22 40 0 M570 650 q20 22 40 0 M650 650 q20 22 40 0" fill="none" stroke="#d5e4ff" stroke-width="13"/>
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#4f6ac8"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#4f6ac8"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke="#161616" stroke-width="9"/>
+    <path d="M430 230 C500 180 560 200 590 240 C600 220 600 200 594 180 C660 230 680 300 664 350 C684 350 696 340 702 326 C720 400 700 460 650 490 C670 500 690 498 700 490 C690 560 630 610 560 600 C540 640 470 640 420 600 Z" fill="#ffd84a"/>
+    <path d="M400 610 Q480 640 560 580" fill="none" stroke="#161616" stroke-width="68"/>
+    <path d="M400 610 Q480 640 560 580" fill="none" stroke="#7b838c" stroke-width="24"/>
+    <path d="M490 320 L680 250 L640 340 L540 420 Z" fill="#4f6ac8"/>
+    <path d="M530 340 L630 294 L606 336 L550 380 Z" fill="#38489c" stroke="none"/>
+    <path d="M350 280 L380 120 L430 280 Z" fill="#ffd84a"/>
+    <path d="M368 226 L410 214 M362 256 L420 244" fill="none" stroke="#161616" stroke-width="10"/>
+    <circle cx="380" cy="430" r="172" fill="#4f6ac8" stroke-width="22"/>
+    <path d="M222 380 Q290 340 330 384 Q390 340 432 392 L424 480 L236 482 Z" fill="#d5e4ff" stroke="none"/>
+    <path d="M310 484 C230 462 160 468 146 518 C134 574 166 608 220 610 C290 616 344 598 354 550 Z" fill="#d5e4ff"/>
+    <circle cx="176" cy="506" r="13" fill="#161616" stroke="none"/>
+    <circle cx="222" cy="498" r="13" fill="#161616" stroke="none"/>
+    <path d="M160 564 Q240 590 336 556" fill="none" stroke="#161616" stroke-width="13"/>
+    <path d="M184 570 L196 608 L216 576 Z M266 578 L284 612 L298 570 Z" fill="#fff" stroke-width="9"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 364 L282 384 M320 384 L376 364" fill="none" stroke-width="16"/>
+  </g>
+</svg>

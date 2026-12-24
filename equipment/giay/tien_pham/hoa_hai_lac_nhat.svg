@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Lưu Hỏa Hài (Giày, Tiên Phẩm, kiểu Tốc): hài cam mũi cong viền đỏ, vệt lửa dài phụt ra sau gót. Khung 1024 của nhân vật.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <g fill="#ff5a3c" opacity="0.5" filter="url(#glow)"><ellipse cx="480" cy="804" rx="160" ry="40"/></g>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+    <path d="M400 836 C340 846 300 820 288 776 Q310 794 326 786 Q314 766 322 744 Q340 768 360 764 Q376 772 404 776 Z" fill="#e2552f" stroke-width="11"/>
+    <path d="M400 828 C362 832 338 818 330 796 Q350 804 360 794 Q376 792 402 796 Z" fill="#ffd36b" stroke-width="11"/>
+    <path d="M392 744 L454 744 L456 790 L480 792 C506 794 524 780 526 762 C544 792 526 840 486 840 L412 840 C384 840 384 806 390 796 Z" fill="#d9822a"/>
+    <path d="M404 824 Q440 832 492 820" fill="none" stroke-width="10" stroke="#ffd36b"/>
+    <path d="M388 740 H458 V760 H388 Z" fill="#b8332b" stroke-width="12"/>
+    <circle cx="430" cy="790" r="12" fill="#d8443a" stroke-width="8"/>
+    </g>
+    <g transform="translate(134 0)">
+    <path d="M400 836 C340 846 300 820 288 776 Q310 794 326 786 Q314 766 322 744 Q340 768 360 764 Q376 772 404 776 Z" fill="#e2552f" stroke-width="11"/>
+    <path d="M400 828 C362 832 338 818 330 796 Q350 804 360 794 Q376 792 402 796 Z" fill="#ffd36b" stroke-width="11"/>
+    <path d="M392 744 L454 744 L456 790 L480 792 C506 794 524 780 526 762 C544 792 526 840 486 840 L412 840 C384 840 384 806 390 796 Z" fill="#f0a33c"/>
+    <path d="M404 824 Q440 832 492 820" fill="none" stroke-width="10" stroke="#ffd36b"/>
+    <path d="M388 740 H458 V760 H388 Z" fill="#b8332b" stroke-width="12"/>
+    <circle cx="430" cy="790" r="12" fill="#d8443a" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

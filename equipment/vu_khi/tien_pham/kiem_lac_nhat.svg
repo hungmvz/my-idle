@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -130 820 260" width="820" height="260">
-  <title>Kiếm Lạc Nhật (Vũ khí, Tiên Phẩm): lưỡi đỏ thẫm vân lửa, chắn hình mặt trời lặn, quầng sáng đỏ rực. Điểm cầm = gốc toạ độ (0, 0); mũi kiếm hướng +x, tại x = 580.</title>
+  <title>Kiếm Xích Tiêu (Vũ khí, Tiên Phẩm): lưỡi đỏ thẫm vân lửa, chắn hình mặt trời lặn, quầng sáng đỏ rực. Điểm cầm = gốc toạ độ (0, 0); mũi kiếm hướng +x, tại x = 580.</title>
   <defs>
     <filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="15"/></filter>
     <clipPath id="luoi"><path d="M76 -36 L470 -32 L580 0 L470 32 L76 36 Z"/></clipPath>

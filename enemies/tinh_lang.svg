@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tinh Lang (Dã thú, Thường): sói đêm lam thẫm chòm sao trên thân, bờm bay, chóp đuôi sáng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M720 650 C790 630 820 560 780 460 C830 470 846 500 856 520 C880 530 896 570 886 600 C880 660 820 700 720 690 Z" fill="#3f4a9c"/>
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#262c60"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#262c60"/>
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#3f4a9c" stroke-width="22"/>
+    <path d="M520 610 L580 650 L650 610 L710 660" fill="none" stroke="#cfd8ff" stroke-width="7"/>
+    <path d="M520 590 L526 604 L540 610 L526 616 L520 630 L514 616 L500 610 L514 604 Z" fill="#ffe27a" stroke-width="7"/>
+    <path d="M580 628 L587 645 L604 652 L587 659 L580 676 L573 659 L556 652 L573 645 Z" fill="#ffe27a" stroke-width="8"/>
+    <path d="M650 590 L656 604 L670 610 L656 616 L650 630 L644 616 L630 610 L644 604 Z" fill="#ffe27a" stroke-width="7"/>
+    <path d="M710 638 L717 655 L734 662 L717 669 L710 686 L703 669 L686 662 L703 655 Z" fill="#ffe27a" stroke-width="8"/>
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#3f4a9c"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#3f4a9c"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke="#161616" stroke-width="9"/>
+    <path d="M480 280 C580 250 700 270 770 330 C720 326 690 336 676 350 C740 370 780 410 800 460 C740 430 690 430 660 446 C700 480 720 520 724 560 C680 530 630 530 600 550 L520 640 L440 620 L380 560 Z" fill="#6a5ac8"/>
+    <path d="M420 310 L488 160 L540 320 Z" fill="#3f4a9c"/>
+    <path d="M450 290 L484 214 L510 296 Z" fill="#ffe27a" stroke="none"/>
+    <path d="M264 330 L276 166 L376 280 Z" fill="#3f4a9c"/>
+    <path d="M290 304 L294 224 L344 284 Z" fill="#ffe27a" stroke="none"/>
+    <circle cx="380" cy="430" r="172" fill="#3f4a9c" stroke-width="22"/>
+    <path d="M222 380 Q290 340 330 384 Q390 340 432 392 L424 480 L236 482 Z" fill="#8f9ae0" stroke="none"/>
+    <path d="M310 508 C250 490 182 490 152 518 C130 542 146 584 192 594 C246 604 304 594 340 570 Z" fill="#cfd8ff"/>
+    <path d="M140 518 C140 496 180 492 190 512 C196 530 168 542 150 534 Z" fill="#161616" stroke-width="10"/>
+    <path d="M190 566 Q240 586 296 560" fill="none" stroke="#161616" stroke-width="10"/>
+    <path d="M206 570 L218 602 L232 574 Z M256 574 L270 602 L282 566 Z" fill="#fff" stroke-width="8"/>
+    <path d="M480 344 L487 363 L506 370 L487 377 L480 396 L473 377 L454 370 L473 363 Z" fill="#ffe27a" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 364 L282 384 M320 384 L376 364" fill="none" stroke-width="16"/>
+  </g>
+</svg>

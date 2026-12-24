@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Bạch Vũ Liên (Dây chuyền, Truyền Thuyết, kiểu Tốc): mặt lông vũ trắng sống vàng, hạt ngọc xanh. Phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="16"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="6" stroke="#f3d27a"/>
+    <path d="M578 606 C612 618 616 652 586 676 Q578 668 570 676 C540 660 540 624 566 606 Z" fill="#f4f1ea" stroke-width="10"/>
+    <path d="M574 616 Q582 644 580 664" fill="none" stroke-width="6" stroke="#e0b84e"/>
+    <path d="M562 632 L574 638 M590 630 L580 640" fill="none" stroke-width="5" stroke="#c99a3a"/>
+    <circle cx="572" cy="604" r="11" fill="#7fd0c0" stroke-width="8"/>
+  </g>
+</svg>

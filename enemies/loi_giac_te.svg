@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Lôi Giác Tê (Yêu thú, Tinh nhuệ): tê giác da xám tím, sừng vàng phóng điện, giáp sắt trên vai, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M730 660 C830 680 870 620 846 540" fill="none" stroke="#161616" stroke-width="68"/>
+    <path d="M730 660 C830 680 870 620 846 540" fill="none" stroke="#7a7898" stroke-width="24"/>
+    <path d="M806 560 C780 500 800 450 846 420 C890 456 900 520 874 566 Z" fill="#7a7898"/>
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#57557a"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#57557a"/>
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#7a7898" stroke-width="22"/>
+    <path d="M440 560 Q560 480 700 560 L690 650 Q560 580 450 650 Z" fill="#7b838c"/>
+    <circle cx="500" cy="580" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="580" cy="562" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="650" cy="582" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#7a7898"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#7a7898"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke="#161616" stroke-width="9"/>
+    <path d="M420 310 L488 160 L540 320 Z" fill="#7a7898"/>
+    <path d="M450 290 L484 214 L510 296 Z" fill="#57557a" stroke="none"/>
+    <path d="M264 330 L276 166 L376 280 Z" fill="#7a7898"/>
+    <path d="M290 304 L294 224 L344 284 Z" fill="#57557a" stroke="none"/>
+    <circle cx="380" cy="430" r="172" fill="#7a7898" stroke-width="22"/>
+    <path d="M222 380 Q290 340 330 384 Q390 340 432 392 L424 480 L236 482 Z" fill="#c3c1dc" stroke="none"/>
+    <path d="M340 470 C260 440 170 452 136 520 C124 590 190 622 264 616 C334 616 372 590 374 550 Z" fill="#9a98b8"/>
+    <path d="M160 470 C116 400 116 320 160 256 C184 330 220 390 256 436 Z" fill="#ffd84a"/>
+    <path d="M256 444 C246 400 256 370 280 344 C294 380 310 410 330 440 Z" fill="#ffd84a"/>
+    <circle cx="176" cy="530" r="11" fill="#161616" stroke="none"/>
+    <path d="M190 580 Q260 596 330 570" fill="none" stroke="#161616" stroke-width="12"/>
+    <path d="M470 360 l30 24 l-22 10 l30 30" fill="none" stroke="#ffd84a" stroke-width="13"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 364 L282 384 M320 384 L376 364" fill="none" stroke-width="16"/>
+  </g>
+</svg>

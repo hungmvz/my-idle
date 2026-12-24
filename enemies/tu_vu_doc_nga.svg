@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tử Vụ Độc Nga (Độc vật, Thường): bướm đêm độc màu tím, cánh có đốm mắt, râu lông chim, phấn độc, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="500" cy="838" rx="190" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cánh dưới -->
+    <path d="M530 560 C640 560 740 620 780 720 C720 730 700 750 690 790 C600 780 520 700 500 620 Z" fill="#6a4590"/>
+    <path d="M420 580 C380 660 310 700 230 700 C230 640 220 610 190 590 C250 520 340 500 420 520 Z" fill="#543574"/>
+    <!-- Cánh trên -->
+    <path d="M510 520 C540 340 680 210 890 190 C860 260 880 300 920 340 C880 380 870 420 890 480 C790 560 640 600 520 580 Z" fill="#8a5fb5"/>
+    <circle cx="730" cy="380" r="62" fill="#e8d5f0" stroke-width="16"/><circle cx="730" cy="380" r="26" fill="#d0507a" stroke-width="12"/>
+    <path d="M560 500 C590 420 640 340 700 290 M800 260 L850 240 M826 440 L860 450" fill="none" stroke="#c9a5e0" stroke-width="15"/>
+    <circle cx="660" cy="680" r="24" fill="#e8d5f0" stroke-width="12"/>
+    <!-- Bụng lông -->
+    <path d="M430 500 C540 500 580 600 570 700 C560 750 520 780 490 770 C440 750 400 640 400 560 Z" fill="#d9c5e0"/>
+    <path d="M424 610 Q500 630 566 600 M440 670 Q510 690 570 664 M462 726 Q510 740 556 720" fill="none" stroke="#8a6a9a" stroke-width="14"/>
+    <!-- Cổ lông -->
+    <path d="M310 500 L300 570 L350 556 L370 616 L420 576 L460 626 L490 566 L550 580 L540 480 Z" fill="#f0e6f4"/>
+    <!-- Râu lông chim -->
+    <path d="M360 280 C340 200 280 160 210 160 M440 270 C460 190 530 150 600 160" fill="none" stroke-width="22"/>
+    <path d="M330 220 l-30 24 M296 186 l-24 28 M250 166 l-12 30 M474 212 l30 26 M512 180 l24 28 M556 162 l12 30" fill="none" stroke-width="15"/>
+    <!-- Đầu -->
+    <circle cx="400" cy="410" r="150" fill="#b48fd0"/>
+    <path d="M280 390 Q330 340 376 386 Q424 340 480 392 L470 470 L290 470 Z" fill="#f0e6f4" stroke="none"/>
+    <path d="M320 506 Q370 526 420 500" fill="none" stroke-width="12"/><path d="M340 512 L350 540 L368 514 Z M388 512 L402 538 L412 504 Z" fill="#fff" stroke-width="7"/>
+    <!-- Phấn độc -->
+    <g fill="#c77ae0" stroke-width="8"><circle cx="830" cy="620" r="13"/><circle cx="870" cy="560" r="10"/><circle cx="820" cy="700" r="9"/></g>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="392" y="384" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="300" y="384" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M288 356 L344 376 M386 376 L442 356" fill="none" stroke-width="16"/>
+  </g>
+</svg>

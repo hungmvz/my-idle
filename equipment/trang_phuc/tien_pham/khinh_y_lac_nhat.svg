@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tịch Dương Khinh Y (Trang phục, Tiên Phẩm, kiểu Tốc): áo lụa cam hoàng hôn vắt chéo đỏ, vạt lửa bay sau lưng, gấu áo đỏ thẫm. Khung 1024 của nhân vật.</title>
+  <defs>
+    <clipPath id="cat"><path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z"/></clipPath>
+  </defs>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M392 684 C330 660 284 684 256 728 Q286 718 300 736 Q316 706 338 716 Q356 700 396 722 Z" fill="#e2552f" stroke-width="16"/>
+    <path d="M392 704 C340 716 310 754 306 804 Q328 780 342 792 Q346 760 362 764 Q372 738 400 726 Z" fill="#f0a33c" stroke-width="16"/>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#f0a33c"/>
+    <g clip-path="url(#cat)" stroke="none">
+    <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#d9822a" stroke="none"/>
+    <path d="M340 830 V770 Q370 790 392 752 Q410 790 436 756 Q458 792 484 756 Q508 792 532 756 Q556 790 580 752 Q604 786 650 756 V830 Z" fill="#b8332b" stroke="none"/>
+    </g>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none" stroke-width="22"/>
+    <path d="M560 534 L602 540 L486 676 L432 672 Z" fill="#b8332b" stroke-width="14"/>
+    <path d="M572 552 L470 668" fill="none" stroke-width="7" stroke="#ffd36b"/>
+    <path d="M362 668 Q492 690 616 668 L618 716 Q492 738 362 716 Z" fill="#b8332b" stroke-width="16"/>
+    <path d="M376 694 Q492 712 604 694" fill="none" stroke-width="7" stroke="#ffd36b"/>
+    <path d="M584 668 Q606 690 598 708 Q584 722 570 708 Q564 692 584 668 Z" fill="#ffd36b" stroke-width="8"/>
+  </g>
+</svg>

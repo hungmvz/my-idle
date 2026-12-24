@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Phán Quan Bút Sinh Tử (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-15" width="560" height="30" rx="13" fill="#5a2a24" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#e8c050" stroke-width="10"/>
+    <rect x="330" y="-26" width="50" height="52" rx="10" fill="#e8c050" stroke-width="22"/>
+    <path d="M378 -30 C430 -50 470 -30 520 0 C470 30 430 50 378 30 Z" fill="#2a2a30"/>
+    <path d="M400 -8 H460" fill="none" stroke="#7b838c" stroke-width="9"/>
+  </g>
+</svg>

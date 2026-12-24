@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Luân Hồi Liêm (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 515.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-17" width="690" height="34" rx="14" fill="#2f4444" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#c9f0e0" stroke-width="10"/>
+    <path d="M390 -34 C460 -50 520 -20 520 36 C510 96 430 144 290 144 C380 120 424 86 424 40 L400 34 Z" fill="#c9f0e0"/>
+    <path d="M500 40 C488 86 430 122 350 132" fill="none" stroke="#fff" stroke-width="11"/>
+    <circle cx="408" cy="0" r="28" fill="#d8303a" stroke-width="22"/>
+  </g>
+</svg>

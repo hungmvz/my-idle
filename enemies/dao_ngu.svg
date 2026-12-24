@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Đao Ngư (Dã thú, Thường): cá đao lam bạc bay là là, mũi là lưỡi đao thép dài, vây sắc, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="520" cy="838" rx="220" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M760 540 C830 520 870 450 920 420 C910 500 910 560 940 640 C870 630 820 600 760 600 Z" fill="#2f6f96"/>
+    <path d="M430 380 C500 280 600 260 690 270 C660 310 660 350 690 410 Z" fill="#2f6f96"/>
+    <path d="M290 540 L60 470 C80 540 160 610 280 620 Z" fill="#dfe4e9"/>
+    <path d="M100 496 L280 566" fill="none" stroke="#fff" stroke-width="11"/>
+    <path d="M220 560 C260 420 420 370 560 400 C680 420 770 500 790 570 C740 680 620 740 480 730 C340 730 240 680 220 560 Z" fill="#5f9ec4"/>
+    <path d="M250 620 C330 690 640 700 750 620 C690 700 600 736 480 730 C360 730 280 690 250 620 Z" fill="#e6f3f8" stroke="none"/>
+    <path d="M220 560 C260 420 420 370 560 400 C680 420 770 500 790 570 C740 680 620 740 480 730 C340 730 240 680 220 560 Z" fill="none"/>
+    <path d="M520 430 Q570 560 510 690" fill="none" stroke="#161616" stroke-width="14"/>
+    <path d="M540 590 C500 620 490 680 520 730 C560 720 590 730 610 750 C640 700 640 640 620 600 Z" fill="#2f6f96"/>
+    <path d="M250 640 Q320 660 390 636" fill="none" stroke="#161616" stroke-width="12"/>
+    <path d="M276 646 L288 674 L304 650 Z M334 652 L348 676 L360 646 Z" fill="#fff" stroke-width="7"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="396" y="490" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="300" y="490" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M288 462 L344 482 M390 482 L446 462" fill="none" stroke-width="16"/>
+  </g>
+</svg>

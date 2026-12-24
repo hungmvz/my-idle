@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Cốt Long (Yêu thú, Tinh nhuệ): cốt long xương trắng cuộn mình, hốc mắt lửa xanh, gai xương, vòng sắt cổ, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Đuôi có vây -->
+      <path d="M700 760 C820 780 880 700 850 590 L800 540 L880 530 L910 460 L930 550 C960 700 900 836 700 836 Z" fill="#a89c7c"/>
+      <!-- Vòng thân sau -->
+    <path d="M420 780 L700 780 C830 780 830 640 700 640 L560 640" fill="none" stroke-width="128"/>
+    <path d="M420 780 L700 780 C830 780 830 640 700 640 L560 640" fill="none" stroke="#e6e0cc" stroke-width="84"/>
+      <path d="M440 800 H700" fill="none" stroke="#4a4438" stroke-width="26"/>
+      <path d="M620 616 l22 22 l22 -22 M700 620 l22 22 l20 -26 M480 762 l22 20 l22 -20 M580 762 l22 20 l22 -20 M680 764 l22 20 l22 -20" fill="none" stroke="#8a8068" stroke-width="13"/>
+      <!-- Vây lưng -->
+      <path d="M600 320 L700 330 L660 400 L740 440 L676 490 L736 560 L640 600 Z" fill="#a89c7c"/>
+      <!-- Cổ -->
+    <path d="M520 690 C640 640 620 520 540 440" fill="none" stroke-width="160"/>
+    <path d="M520 690 C640 640 620 520 540 440" fill="none" stroke="#e6e0cc" stroke-width="116"/>
+      <path d="M500 700 C580 660 580 560 510 490" fill="none" stroke="#4a4438" stroke-width="44" stroke-linecap="butt"/>
+      <path d="M532 610 l52 16 M540 566 l52 0 M470 680 l40 34" fill="none" stroke="#e6e0cc" stroke-width="11"/>
+    <path d="M590 610 L700 570" fill="none" stroke="#161616" stroke-width="66"/>
+    <path d="M590 610 L700 570" fill="none" stroke="#7b838c" stroke-width="22"/>
+      <!-- Vuốt trước -->
+      <path d="M500 700 C430 700 370 690 320 650" fill="none" stroke-width="88"/><path d="M500 700 C430 700 370 690 320 650" fill="none" stroke="#e6e0cc" stroke-width="44"/>
+      <path d="M306 622 L262 590 L286 640 Z M290 646 L238 640 L280 672 Z M296 676 L256 704 L312 696 Z" fill="#f4efe4" stroke-width="11"/>
+      <!-- Sừng -->
+      <path d="M470 270 C510 220 560 200 620 160 M540 212 L540 160 M580 186 L640 200" fill="none" stroke-width="50"/><path d="M470 270 C510 220 560 200 620 160 M540 212 L540 160 M580 186 L640 200" fill="none" stroke="#c9bf9f" stroke-width="16"/>
+      <path d="M320 270 C290 230 280 200 276 160 M288 214 L236 190" fill="none" stroke-width="50"/><path d="M320 270 C290 230 280 200 276 160 M288 214 L236 190" fill="none" stroke="#c9bf9f" stroke-width="16"/>
+      <!-- Đầu -->
+      <circle cx="410" cy="386" r="156" fill="#e6e0cc"/>
+      <path d="M284 340 Q334 300 372 344 Q420 300 470 346 L460 430 L296 432 Z" fill="#4a4438" stroke="none"/>
+      <!-- Mõm rồng -->
+      <path d="M340 450 C290 436 230 440 180 450 C140 456 130 520 160 550 C220 586 340 580 390 530 C396 480 376 460 340 450 Z" fill="#f2eedd"/>
+      <circle cx="184" cy="478" r="22" fill="#f2eedd" stroke-width="14"/><circle cx="184" cy="480" r="7" fill="#161616" stroke="none"/>
+      <path d="M170 526 Q260 556 366 516" fill="none" stroke-width="13"/><path d="M196 536 L208 578 L230 542 Z M294 542 L312 580 L328 534 Z" fill="#fff" stroke-width="9"/>
+    <path d="M284 340 Q334 300 372 344 Q420 300 470 346 L460 430 L296 432 Z" fill="#3a342a" stroke="none"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="396" y="350" width="38" height="72" rx="19" fill="#6fe0c8" stroke="none"/>
+    <rect x="302" y="350" width="38" height="72" rx="19" fill="#6fe0c8" stroke="none"/>
+    <path d="M290 322 L346 342 M390 342 L446 322" fill="none" stroke-width="20"/>
+    <path d="M490 300 L520 340 L500 370" fill="none" stroke="#a89c7c" stroke-width="12"/>
+  </g>
+</svg>

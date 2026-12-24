@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Ngọc Thuẫn Liên (Dây chuyền, Truyền Thuyết, kiểu Thủ): mặt khiên vàng viền dày, lõi bạch ngọc khảm ngọc xanh. Phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="18"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="8" stroke="#f3d27a"/>
+    <path d="M572 594 L608 606 Q612 646 572 672 Q532 646 536 606 Z" fill="#e0b84e" stroke-width="11"/>
+    <path d="M572 608 L594 616 Q594 638 572 654 Q550 638 550 616 Z" fill="#f4f1ea" stroke-width="8"/>
+    <circle cx="572" cy="628" r="11" fill="#7fd0c0" stroke-width="7"/>
+  </g>
+</svg>

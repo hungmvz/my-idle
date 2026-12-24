@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Cửu Thiên Tiên Kiếm (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-120" y="-17" width="150" height="34" rx="14" fill="#4a88ac" stroke-width="22"/>
+    <path d="M-96 -15 l16 30 M-60 -15 l16 30 M-24 -15 l16 30" fill="none" stroke="#fff" stroke-width="10"/>
+    <path d="M40 -25 L450 -25 L520 0 L450 25 L40 25 Z" fill="#e6f6ff"/>
+    <path d="M80 0 H420" fill="none" stroke="#7fb8d8" stroke-width="12"/>
+    <path d="M20 -20 C10 -50 40 -74 62 -56 C80 -40 70 -20 58 0 C70 20 80 40 62 56 C40 74 10 50 20 20 Z" fill="#e8c050"/>
+  </g>
+</svg>

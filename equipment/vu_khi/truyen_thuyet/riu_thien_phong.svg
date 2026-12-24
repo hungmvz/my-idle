@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -170 800 340" width="800" height="340">
+  <title>Rìu Khai Sơn (Vũ khí, Truyền Thuyết): rìu hai lưỡi trăng khuyết trắng bạc, khảm vàng vân gió, mũi vàng, tua vàng. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 560; lưỡi bén ở phía +y.</title>
+  <defs>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <path d="M386 10 L464 10 Q476 48 552 52 Q520 122 425 126 Q330 122 298 52 Q374 48 386 10 Z" fill="#f3d27a" stroke="#f3d27a" stroke-width="44" stroke-linejoin="round" opacity="0.7" filter="url(#glow)"/>
+  <path d="M386 -10 L464 -10 Q470 -40 520 -48 Q496 -108 425 -112 Q354 -108 330 -48 Q380 -40 386 -10 Z" fill="#f3d27a" stroke="#f3d27a" stroke-width="44" stroke-linejoin="round" opacity="0.7" filter="url(#glow)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-134 14 L-154 82 L-114 82 Z" fill="#f3d27a" stroke-width="12"/>
+    <rect x="-140" y="-23" width="650" height="46" rx="14" fill="#f2efe6"/>
+    <path d="M500 -22 L566 0 L500 22 Z" fill="#e0b84e" stroke-width="16"/>
+    <path d="M386 10 L464 10 Q476 48 552 52 Q520 122 425 126 Q330 122 298 52 Q374 48 386 10 Z" fill="#eef2f6"/>
+    <path d="M386 -10 L464 -10 Q470 -40 520 -48 Q496 -108 425 -112 Q354 -108 330 -48 Q380 -40 386 -10 Z" fill="#eef2f6"/>
+    <path d="M334 72 Q374 100 425 102 Q476 100 516 72" fill="none" stroke="#d6ad4f" stroke-width="9"/>
+    <path d="M362 -66 Q388 -88 425 -90 Q462 -88 488 -66" fill="none" stroke="#d6ad4f" stroke-width="8"/>
+    <path d="M392 66 q16 -16 33 0 q17 16 33 0" fill="none" stroke="#d6ad4f" stroke-width="6"/>
+    <rect x="378" y="-30" width="94" height="60" rx="16" fill="#e0b84e"/>
+    <circle cx="425" cy="0" r="15" fill="#fff3c4" stroke-width="8"/>
+    <path d="M90 0 L350 0" fill="none" stroke="#c9a14a" stroke-width="7"/>
+    <rect x="-96" y="-27" width="150" height="54" rx="12" fill="#f2efe6"/>
+    <path d="M-76 -27 L-54 27 M-44 -27 L-22 27 M-12 -27 L10 27 M20 -27 L42 27" fill="none" stroke="#c9a14a" stroke-width="7"/>
+    <circle cx="-140" cy="0" r="24" fill="#e0b84e"/>
+  </g>
+</svg>

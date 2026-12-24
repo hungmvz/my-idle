@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -150 790 300" width="790" height="300">
+  <title>Đao Đoạn Vân (Vũ khí, Truyền Thuyết): đao trắng bạc sống uốn mây, khảm vàng, chắn gió xoáy, tua vàng. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 555; lưỡi bén ở phía +y.</title>
+  <defs>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <path d="M76 -28 Q300 -6 430 -46 Q440 -84 480 -76 Q500 -60 562 -64 Q556 36 424 60 Q250 84 76 34 Z" fill="#f3d27a" stroke="#f3d27a" stroke-width="44" stroke-linejoin="round" opacity="0.7" filter="url(#glow)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-128 14 L-148 82 L-108 82 Z" fill="#f3d27a" stroke-width="12"/>
+    <path d="M76 -28 Q300 -6 430 -46 Q440 -84 480 -76 Q500 -60 562 -64 Q556 36 424 60 Q250 84 76 34 Z" fill="#eef2f6"/>
+    <path d="M100 4 Q290 30 440 -6 Q500 -22 524 -42" fill="none" stroke="#d6ad4f" stroke-width="10"/>
+    <path d="M120 32 q20 -16 38 4 q18 18 38 4 M220 44 q20 -16 38 0 q18 14 38 -2 M330 40 q20 -18 38 -4 q18 10 36 -8" fill="none" stroke="#d6ad4f" stroke-width="6"/>
+    <rect x="-104" y="-21" width="152" height="42" rx="12" fill="#f2efe6"/>
+    <path d="M-80 -21 L-62 21 M-48 -21 L-30 21 M-16 -21 L2 21 M16 -21 L34 21" fill="none" stroke="#c9a14a" stroke-width="7"/>
+    <circle cx="-118" cy="0" r="22" fill="#e0b84e"/>
+    <path d="M40 -92 Q96 -82 86 -40 Q72 -20 86 0 Q72 20 86 40 Q96 82 40 92 Q66 40 58 0 Q66 -40 40 -92 Z" fill="#e0b84e"/>
+    <circle cx="66" cy="0" r="14" fill="#fff3c4" stroke-width="8"/>
+  </g>
+</svg>

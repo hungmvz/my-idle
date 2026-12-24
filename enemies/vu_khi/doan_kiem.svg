@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Đoạn Kiếm (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 355.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-120" y="-17" width="150" height="34" rx="14" fill="#5a4030" stroke-width="22"/>
+    <path d="M-96 -15 l16 30 M-60 -15 l16 30 M-24 -15 l16 30" fill="none" stroke="#8a7a5a" stroke-width="10"/>
+    <path d="M40 -30 L330 -30 L300 -8 L360 4 L316 30 L40 30 Z" fill="#9aa2aa"/>
+    <path d="M80 0 H270" fill="none" stroke="#dfe4e9" stroke-width="12"/>
+    <path d="M18 -54 H52 V54 H18 Z" fill="#5d646c"/>
+  </g>
+</svg>

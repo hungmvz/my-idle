@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -170 800 340" width="800" height="340">
+  <title>Thương Kim Ô (Vũ khí, Tiên Phẩm): thương đỏ thẫm mũi ngọn lửa, cổ thương là mặt trời lặn, đuôi tua lửa. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 572; lưỡi bén ở phía +y.</title>
+  <defs>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="15"/></filter>
+  </defs>
+  <path d="M388 -22 Q396 -58 432 -70 Q428 -48 446 -42 Q478 -60 508 -38 L572 0 L508 38 Q478 60 446 42 Q428 48 432 70 Q396 58 388 22 Z" fill="#ff5a3c" stroke="#ff5a3c" stroke-width="44" stroke-linejoin="round" opacity="0.75" filter="url(#glow)"/>
+  <path d="M352 -58 L368 -34 L396 -40 L390 -14 L412 0 L390 14 L396 40 L368 34 L352 58 L336 34 L308 40 L314 14 L292 0 L314 -14 L308 -40 L336 -34 Z" fill="#ff5a3c" stroke="#ff5a3c" stroke-width="44" stroke-linejoin="round" opacity="0.75" filter="url(#glow)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-134 14 L-156 92 L-112 92 Z" fill="#d8443a" stroke-width="12"/>
+    <rect x="-140" y="-23" width="540" height="46" rx="14" fill="#6b1f1a"/>
+    <path d="M90 0 L280 0" fill="none" stroke="#e7b85c" stroke-width="7"/>
+    <path d="M330 -18 Q286 -60 252 -54 Q268 -30 248 -14 Q266 2 246 20 Q268 32 254 56 Q290 58 330 18 Z" fill="#e2552f" stroke-width="14"/>
+    <path d="M388 -22 Q396 -58 432 -70 Q428 -48 446 -42 Q478 -60 508 -38 L572 0 L508 38 Q478 60 446 42 Q428 48 432 70 Q396 58 388 22 Z" fill="#d8443a"/>
+    <path d="M412 8 Q470 16 534 4 L496 28 Q470 42 446 26 Q428 26 418 40 Q408 30 412 8 Z" fill="#ffb25c" stroke="none"/>
+    <path d="M412 -8 Q470 -14 534 -4 L496 -28 Q470 -42 446 -28 Q420 -28 412 -8 Z" fill="#f2786a" stroke="none"/>
+    <path d="M352 -58 L368 -34 L396 -40 L390 -14 L412 0 L390 14 L396 40 L368 34 L352 58 L336 34 L308 40 L314 14 L292 0 L314 -14 L308 -40 L336 -34 Z" fill="#f0a33c" stroke-width="13"/>
+    <circle cx="352" cy="0" r="25" fill="#e7b85c" stroke-width="10"/>
+    <circle cx="352" cy="0" r="11" fill="#d8443a" stroke-width="7"/>
+    <rect x="-96" y="-27" width="150" height="54" rx="12" fill="#6b1f1a"/>
+    <path d="M-76 -27 L-54 27 M-44 -27 L-22 27 M-12 -27 L10 27 M20 -27 L42 27" fill="none" stroke="#e7b85c" stroke-width="7"/>
+    <circle cx="-140" cy="0" r="24" fill="#e7b85c"/>
+  </g>
+</svg>

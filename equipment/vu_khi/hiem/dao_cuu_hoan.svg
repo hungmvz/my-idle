@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -130 790 270" width="790" height="270">
+  <title>Đao Cửu Hoàn (Vũ khí, Hiếm): đại đao thép xanh bản rộng, sống đao xỏ vòng sắt, chắn có nanh và đá xanh. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 550; lưỡi bén ở phía +y.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="170" cy="-62" r="15" fill="#4b5866" stroke-width="9"/>
+    <circle cx="260" cy="-66" r="15" fill="#4b5866" stroke-width="9"/>
+    <circle cx="350" cy="-70" r="15" fill="#4b5866" stroke-width="9"/>
+    <path d="M76 -40 L430 -56 L556 -18 Q500 -6 512 40 Q500 74 420 72 L76 42 Z" fill="#a9c3dd"/>
+    <path d="M90 22 L424 48 Q484 50 494 34 Q496 62 420 60 L90 34 Z" fill="#d6e4f2" stroke="none"/>
+    <path d="M104 -14 L420 -26" fill="none" stroke="#6f8fb0" stroke-width="8"/>
+    <rect x="-104" y="-21" width="152" height="42" rx="12" fill="#2b3a4d"/>
+    <path d="M-80 -21 L-62 21 M-48 -21 L-30 21 M-16 -21 L2 21 M16 -21 L34 21" fill="none" stroke="#161616" stroke-width="7"/>
+    <circle cx="-118" cy="0" r="22" fill="#4b5866"/>
+    <path d="M84 -72 L122 -58 L84 -46 Z M84 74 L122 60 L84 48 Z" fill="#f2ede2" stroke-width="10"/>
+    <rect x="40" y="-76" width="44" height="152" rx="14" fill="#4b5866"/>
+    <circle cx="62" cy="0" r="14" fill="#3f8be0" stroke-width="8"/>
+  </g>
+</svg>

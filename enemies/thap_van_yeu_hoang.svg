@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thập Vạn Yêu Hoàng (Yêu thú, Boss): yêu hoàng cáo chín đuôi lông cam vàng, vương miện, áo choàng giáp vàng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+    <g transform="translate(690 720) rotate(43) scale(0.93)">
+    <path d="M-30 0 C-70 -120 -60 -260 0 -330 C60 -260 70 -120 30 0 Z" fill="#f0a040"/>
+    <path d="M-36 -250 C-26 -290 -14 -310 0 -330 C14 -310 26 -290 36 -250 L14 -270 L0 -240 L-14 -270 Z" fill="#fff3d8" stroke-width="10"/>
+    </g>
+    <g transform="translate(690 720) rotate(29) scale(0.93)">
+    <path d="M-30 0 C-70 -120 -60 -260 0 -330 C60 -260 70 -120 30 0 Z" fill="#f0a040"/>
+    <path d="M-36 -250 C-26 -290 -14 -310 0 -330 C14 -310 26 -290 36 -250 L14 -270 L0 -240 L-14 -270 Z" fill="#fff3d8" stroke-width="10"/>
+    </g>
+    <g transform="translate(690 720) rotate(15) scale(0.93)">
+    <path d="M-30 0 C-70 -120 -60 -260 0 -330 C60 -260 70 -120 30 0 Z" fill="#f0a040"/>
+    <path d="M-36 -250 C-26 -290 -14 -310 0 -330 C14 -310 26 -290 36 -250 L14 -270 L0 -240 L-14 -270 Z" fill="#fff3d8" stroke-width="10"/>
+    </g>
+    <g transform="translate(690 720) rotate(1) scale(0.93)">
+    <path d="M-30 0 C-70 -120 -60 -260 0 -330 C60 -260 70 -120 30 0 Z" fill="#f0a040"/>
+    <path d="M-36 -250 C-26 -290 -14 -310 0 -330 C14 -310 26 -290 36 -250 L14 -270 L0 -240 L-14 -270 Z" fill="#fff3d8" stroke-width="10"/>
+    </g>
+    <rect x="370" y="770" width="140" height="74" rx="34" fill="#c4742a"/>
+    <rect x="560" y="770" width="140" height="74" rx="34" fill="#c4742a"/>
+    <path d="M680 580 C760 600 790 550 800 490" fill="none" stroke="#161616" stroke-width="104"/>
+    <path d="M680 580 C760 600 790 550 800 490" fill="none" stroke="#c4742a" stroke-width="60"/>
+    <path d="M764 462 L750 418 L790 444 Z M796 450 L802 402 L828 442 Z M828 462 L858 426 L854 476 Z" fill="#f4efe4" stroke-width="10"/>
+    <path d="M330 520 C400 480 640 480 700 520 C732 600 740 700 722 800 Q530 850 318 800 C300 700 302 600 330 520 Z" fill="#f0a040"/>
+    <path d="M390 640 Q500 600 600 650 Q630 730 590 804 Q490 822 400 804 Q360 720 390 640 Z" fill="#fff3d8" stroke="none"/>
+    <path d="M336 540 Q520 500 698 546 L716 670 Q520 720 316 672 Z" fill="#e0b84e"/>
+    <path d="M326 606 Q520 640 708 606" fill="none" stroke="#a87a20" stroke-width="14"/>
+    <circle cx="560" cy="560" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="640" cy="572" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="590" cy="660" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <circle cx="670" cy="650" r="10" fill="#dfe4e9" stroke-width="6"/>
+    <path d="M318 716 Q530 762 730 710 L728 756 L690 806 L650 766 L600 822 L550 776 L500 826 L450 776 L400 816 L366 766 L322 790 Z" fill="#8a2c4a" stroke-width="18"/>
+    <path d="M322 734 Q530 780 728 730" fill="none" stroke="#e0b84e" stroke-width="13"/>
+    <path d="M500 660 C430 684 360 684 300 664" fill="none" stroke="#161616" stroke-width="118"/>
+    <path d="M500 660 C430 684 360 684 300 664" fill="none" stroke="#f0a040" stroke-width="74"/>
+    <path d="M256 630 L210 610 L240 654 Z M242 666 L194 666 L236 690 Z M250 702 L210 724 L254 724 Z" fill="#f4efe4" stroke-width="10"/>
+    <path d="M352 618 L362 734" fill="none" stroke="#161616" stroke-width="56"/>
+    <path d="M352 618 L362 734" fill="none" stroke="#e0b84e" stroke-width="30"/>
+    <path d="M290 300 L270 166 L380 226 Z M520 226 L630 160 L610 310 Z" fill="#f0a040"/>
+    <path d="M560 230 L604 200 L594 270 Z" fill="#c4742a" stroke="none"/>
+    <circle cx="450" cy="380" r="170" fill="#f0a040" stroke-width="22"/>
+    <path d="M300 326 Q352 290 390 334 Q446 290 500 340 L490 424 L310 424 Z" fill="#fff3d8" stroke="none"/>
+    <path d="M370 450 C310 432 246 444 230 486 C222 534 270 562 320 556 C370 562 414 538 416 496 C414 470 396 456 370 450 Z" fill="#fff3d8"/>
+    <path d="M246 458 Q276 434 310 452 Q296 486 276 488 Q254 482 246 458 Z" fill="#161616" stroke-width="8"/>
+    <path d="M246 516 Q276 534 308 516 Q342 534 376 510" fill="none" stroke="#161616" stroke-width="10"/>
+    <path d="M258 524 L270 564 L288 528 Z M326 528 L342 566 L358 522 Z" fill="#fff" stroke-width="8"/>
+    <path d="M380 236 L366 160 L420 196 L454 150 L490 196 L546 164 L532 240 Q450 212 380 236 Z" fill="#e8c95c"/>
+    <circle cx="454" cy="200" r="14" fill="#c9372f" stroke-width="9"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="412" y="340" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="318" y="340" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M306 312 L362 332 M406 332 L462 312" fill="none" stroke-width="20"/>
+    <path d="M452 268 q-22 26 0 48 q22 -22 0 -48 Z" fill="#c9372f" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

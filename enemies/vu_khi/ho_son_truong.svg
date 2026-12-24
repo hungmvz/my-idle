@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -130 790 260" width="790" height="260">
+  <title>Hộ Sơn Trượng (vũ khí Boss): thiền trượng vàng, vòng sắt, ngọc trấn sơn. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-18" width="550" height="36" rx="15" fill="#7a4a2a"/>
+    <path d="M-70 -15 l16 30 M-34 -15 l16 30 M2 -15 l16 30" fill="none" stroke="#e0b84e" stroke-width="10"/>
+    <path d="M-206 -26 L-226 0 L-206 26 L-176 26 L-176 -26 Z" fill="#e0b84e" stroke-width="16"/>
+    <path d="M340 -30 C330 -100 440 -120 480 -70 L520 0 L480 70 C440 120 330 100 340 30 C390 50 430 40 440 0 C430 -40 390 -50 340 -30 Z" fill="#e0b84e"/>
+    <circle cx="404" cy="0" r="34" fill="#8fe0d0" stroke-width="16"/>
+    <circle cx="380" cy="-92" r="22" fill="none" stroke-width="28"/><circle cx="380" cy="-92" r="22" fill="none" stroke="#c9ced4" stroke-width="9"/><circle cx="380" cy="92" r="22" fill="none" stroke-width="28"/><circle cx="380" cy="92" r="22" fill="none" stroke="#c9ced4" stroke-width="9"/>
+    <path d="M326 -28 V28" fill="none" stroke-width="42"/><path d="M326 -26 V26" fill="none" stroke="#e0b84e" stroke-width="18"/>
+  </g>
+</svg>

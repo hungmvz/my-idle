@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -170 800 340" width="800" height="340">
+  <title>Kích Huyết Nguyệt (Vũ khí, Tiên Phẩm): kích đỏ thẫm: lưỡi trăng rực lửa, móc lửa sau lưng, mũi thương vân dung nham. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 574; lưỡi bén ở phía +y.</title>
+  <defs>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="15"/></filter>
+  </defs>
+  <path d="M396 -20 Q420 -50 448 -34 Q470 -46 494 -26 L574 0 L494 26 Q470 46 448 34 Q420 50 396 20 Z" fill="#ff5a3c" stroke="#ff5a3c" stroke-width="44" stroke-linejoin="round" opacity="0.75" filter="url(#glow)"/>
+  <path d="M382 26 L424 26 Q436 60 476 52 Q500 50 510 26 Q522 40 544 30 Q548 58 526 72 Q530 88 510 98 Q492 96 484 118 Q466 106 446 122 Q432 106 404 114 Q400 94 362 84 Q390 60 382 26 Z" fill="#ff5a3c" stroke="#ff5a3c" stroke-width="44" stroke-linejoin="round" opacity="0.75" filter="url(#glow)"/>
+  <path d="M386 -24 Q392 -62 352 -70 Q376 -82 372 -108 Q398 -94 424 -114 Q440 -70 424 -24 Z" fill="#ff5a3c" stroke="#ff5a3c" stroke-width="44" stroke-linejoin="round" opacity="0.75" filter="url(#glow)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-134 14 L-156 92 L-112 92 Z" fill="#d8443a" stroke-width="12"/>
+    <rect x="-140" y="-23" width="550" height="46" rx="14" fill="#6b1f1a"/>
+    <path d="M90 0 L320 0" fill="none" stroke="#e7b85c" stroke-width="7"/>
+    <path d="M346 -18 Q302 -60 268 -54 Q284 -30 264 -14 Q282 2 262 20 Q284 32 270 56 Q306 58 346 18 Z" fill="#e2552f" stroke-width="14"/>
+    <path d="M386 -24 Q392 -62 352 -70 Q376 -82 372 -108 Q398 -94 424 -114 Q440 -70 424 -24 Z" fill="#f0a33c" stroke-width="14"/>
+    <path d="M382 26 L424 26 Q436 60 476 52 Q500 50 510 26 Q522 40 544 30 Q548 58 526 72 Q530 88 510 98 Q492 96 484 118 Q466 106 446 122 Q432 106 404 114 Q400 94 362 84 Q390 60 382 26 Z" fill="#d8443a"/>
+    <path d="M394 78 Q440 88 490 76 Q520 62 528 46 Q526 62 510 68 Q510 80 496 84 Q478 86 474 100 Q460 94 444 104 Q432 94 412 98 Q410 84 394 78 Z" fill="#ffb25c" stroke="none"/>
+    <path d="M396 -20 Q420 -50 448 -34 Q470 -46 494 -26 L574 0 L494 26 Q470 46 448 34 Q420 50 396 20 Z" fill="#d8443a"/>
+    <path d="M420 0 L532 0" fill="none" stroke="#ffb25c" stroke-width="9"/>
+    <rect x="356" y="-34" width="62" height="68" rx="10" fill="#f0a33c"/>
+    <circle cx="387" cy="0" r="20" fill="#f0a33c" stroke-width="10"/>
+    <circle cx="387" cy="0" r="9" fill="#d8443a" stroke-width="6"/>
+    <rect x="-96" y="-27" width="150" height="54" rx="12" fill="#6b1f1a"/>
+    <path d="M-76 -27 L-54 27 M-44 -27 L-22 27 M-12 -27 L10 27 M20 -27 L42 27" fill="none" stroke="#e7b85c" stroke-width="7"/>
+    <circle cx="-140" cy="0" r="24" fill="#e7b85c"/>
+  </g>
+</svg>

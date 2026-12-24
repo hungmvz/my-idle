@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Bạch Ngọc Tiên Tướng (Đạo tặc, Tinh nhuệ): người, cùng dáng thân và khung toạ độ với nhân vật chính; tiên tướng giáp bạch ngọc, cánh lông trắng, mũ cánh, đai ngọc. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M410 560 C300 480 200 360 90 330 C110 380 104 410 84 440 C120 450 134 470 130 510 C170 510 186 540 190 580 C230 570 260 590 270 630 C320 640 380 640 410 620 Z" fill="#ffffff"/>
+    <path d="M150 390 C230 430 310 500 380 570 M190 480 C250 510 310 560 370 600" fill="none" stroke="#5fc0a0" stroke-width="15"/>
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#3a3432"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#4a423e"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#e6f2ee"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#a8c4bc" stroke="none"/>
+      <path d="M363 744 Q492 784 619 744 L618 780 Q492 822 362 780 Z" fill="#5fc0a0" stroke-width="14"/>
+    <path d="M410 556 L612 556 Q622 620 616 668 L400 672 Z" fill="#ffffff" stroke-width="16"/>
+    <path d="M404 594 H616 M402 630 H618" fill="none" stroke="#161616" stroke-width="10"/>
+    <circle cx="540" cy="612" r="24" fill="#5fc0a0" stroke-width="12"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#5fc0a0" stroke-width="16"/>
+      <!-- Giáp vai sắt -->
+      <path d="M340 600 Q384 586 430 600 L428 650 Q384 640 346 656 Q336 630 340 600 Z" fill="#a8c4bc"/>
+      <path d="M328 566 Q376 520 436 552 L432 610 Q384 596 336 614 Q322 590 328 566 Z" fill="#ffffff"/>
+      <path d="M556 600 Q600 586 646 606 Q646 640 632 660 Q596 642 562 646 Z" fill="#a8c4bc"/>
+      <path d="M544 560 Q596 518 652 552 Q660 586 646 612 Q598 594 552 604 Z" fill="#ffffff"/>
+      <g fill="#c9ced4" stroke-width="5"><circle cx="356" cy="576" r="7"/><circle cx="408" cy="568" r="7"/><circle cx="572" cy="580" r="7"/><circle cx="626" cy="574" r="7"/></g>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#f5d0b8"/>
+      <g clip-path="url(#dau)">
+    <path d="M540 508 Q584 516 622 500" fill="none" stroke="#161616" stroke-width="12"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+    <path d="M400 300 C330 270 260 200 240 80 C290 120 310 120 330 90 C350 130 370 140 390 120 C410 180 440 230 440 290 Z" fill="#fff"/>
+    <path d="M290 140 C310 200 350 240 390 266 M344 146 C356 190 380 220 410 250" fill="none" stroke="#a8c4bc" stroke-width="12"/>
+    <path d="M256 330 C250 200 350 140 470 140 C590 140 684 204 694 310 Q560 280 420 320 L390 340 L372 500 L320 540 L268 480 Z" fill="#e6f2ee"/>
+    <path d="M262 340 Q440 250 694 300" fill="none" stroke="#161616" stroke-width="40"/>
+    <path d="M262 340 Q440 250 694 300" fill="none" stroke="#5fc0a0" stroke-width="18"/>
+    <path d="M600 206 L624 238 L600 272 L576 238 Z" fill="#e8c050" stroke-width="12"/>
+    <path d="M330 270 q20 -50 70 -74" fill="none" stroke="#fff" stroke-width="12" opacity=".45"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

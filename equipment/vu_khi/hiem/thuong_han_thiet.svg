@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -170 800 340" width="800" height="340">
+  <title>Thương Hàn Thiết (Vũ khí, bộ Tốt đến Sử Thi): thương thép xanh mũi lá, chùm tua xanh đậm, khâu sắt khảm đá xanh. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 568; lưỡi bén ở phía +y.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-140" y="-23" width="540" height="46" rx="14" fill="#3a4a5e"/>
+    <path d="M356 -18 Q312 -60 278 -54 Q294 -30 274 -14 Q292 2 272 20 Q294 32 280 56 Q316 58 356 18 Z" fill="#3a76b8" stroke-width="14"/>
+    <path d="M392 -26 Q424 -66 476 -40 L568 0 L476 40 Q424 66 392 26 Z" fill="#a9c3dd"/>
+    <path d="M404 6 L540 4 L472 28 Q428 48 404 20 Z" fill="#d6e4f2" stroke="none"/>
+    <path d="M404 0 L526 0" fill="none" stroke="#6f8fb0" stroke-width="8"/>
+    <rect x="350" y="-33" width="44" height="66" rx="10" fill="#4b5866"/>
+    <circle cx="372" cy="0" r="12" fill="#3f8be0" stroke-width="8"/>
+    <rect x="-96" y="-27" width="150" height="54" rx="12" fill="#2b3a4d"/>
+    <path d="M-76 -27 L-54 27 M-44 -27 L-22 27 M-12 -27 L10 27 M20 -27 L42 27" fill="none" stroke="#161616" stroke-width="7"/>
+    <circle cx="-140" cy="0" r="24" fill="#4b5866"/>
+  </g>
+</svg>

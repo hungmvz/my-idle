@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -90 700 180" width="700" height="180">
+  <title>Thiết Kiếm (vũ khí kẻ thù): kiếm sắt mẻ lưỡi. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-120" y="-17" width="150" height="34" rx="14" fill="#6b4524"/>
+    <path d="M-96 -15 l16 30 M-60 -15 l16 30 M-24 -15 l16 30" fill="none" stroke="#b9a06a" stroke-width="10"/>
+    <path d="M40 -28 L200 -28 L216 -10 L236 -28 L340 -28 L354 -14 L370 -28 L450 -28 L510 0 L450 28 L40 28 Z" fill="#9aa2aa"/><path d="M70 0 H430" fill="none" stroke="#c9ced4" stroke-width="11"/>
+    <rect x="18" y="-54" width="34" height="108" rx="13" fill="#5d646c"/>
+  </g>
+</svg>

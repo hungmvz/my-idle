@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tiên Hạc (Dã thú, Thường): hạc tiên trắng cổ dài, mào đỏ, lông đuôi đen, chân cao, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="580" cy="838" rx="230" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M560 700 V800 M640 700 V800" fill="none" stroke="#161616" stroke-width="48"/>
+    <path d="M560 700 V800 M640 700 V800" fill="none" stroke="#4a4a52" stroke-width="4"/>
+    <path d="M560 806 L512 832 M560 806 L590 834 M640 806 L596 832 M640 806 L676 834" fill="none" stroke="#161616" stroke-width="24"/>
+    <path d="M700 540 L880 520 L830 580 L890 620 L810 640 L840 700 L700 680 Z" fill="#2f3440"/>
+    <path d="M430 600 C470 500 640 470 740 560 C780 640 720 730 600 730 C500 730 410 690 430 600 Z" fill="#f2f8fc"/>
+    <path d="M540 560 C620 500 740 520 790 600 L740 610 L770 660 L700 656 L690 700 C610 700 540 650 540 560 Z" fill="#dfe8f0"/>
+    <path d="M600 580 L710 620 M610 626 L680 660" fill="none" stroke="#7fb8d8" stroke-width="14"/>
+    <path d="M500 620 C400 560 520 480 460 380" fill="none" stroke="#161616" stroke-width="100"/>
+    <path d="M500 620 C400 560 520 480 460 380" fill="none" stroke="#f2f8fc" stroke-width="56"/>
+    <path d="M470 560 C450 520 490 480 480 430" fill="none" stroke="#2f3440" stroke-width="16"/>
+    <path d="M260 330 L70 372 L262 392 Z" fill="#e0a040"/>
+    <path d="M110 370 H250" fill="none" stroke="#161616" stroke-width="9"/>
+    <circle cx="380" cy="330" r="140" fill="#f2f8fc" stroke-width="22"/>
+    <path d="M290 226 C320 170 440 160 480 230 Q380 250 290 226 Z" fill="#d8382f"/>
+    <path d="M270 320 Q310 280 350 316 Q390 280 440 320 L432 400 L280 400 Z" fill="#dcecf5" stroke="none"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="366" y="308" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="284" y="308" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M272 280 L328 300 M360 300 L416 280" fill="none" stroke-width="16"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hộ Nhật Liên (Dây chuyền, Tiên Phẩm, kiểu Thủ): mặt khiên đỏ viền vàng khắc mặt trời, quầng sáng đỏ. Phần dây sau cổ bị lớp đầu che. Khung 1024 của nhân vật.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <g fill="#ff5a3c" opacity="0.6" filter="url(#glow)"><circle cx="572" cy="630" r="40"/></g>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="18"/>
+    <path d="M520 560 Q540 604 572 604 Q602 600 614 562" fill="none" stroke-width="8" stroke="#e7b85c"/>
+    <path d="M572 594 L608 606 Q612 646 572 672 Q532 646 536 606 Z" fill="#e7b85c" stroke-width="11"/>
+    <path d="M572 607 L596 615 Q596 640 572 657 Q548 640 548 615 Z" fill="#b8332b" stroke-width="8"/>
+    <path d="M572 611 L575 620 L584 616 L580 625 L589 628 L580 631 L584 640 L575 636 L572 645 L569 636 L560 640 L564 631 L555 628 L564 625 L560 616 L569 620 Z" fill="#ffd36b" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -150 790 300" width="790" height="300">
+  <title>Đao U Minh (Vũ khí, Sử Thi): đao cong thép đen ánh tím, sống đao có móc, phù văn phát sáng, chắn cánh dơi. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 560; lưỡi bén ở phía +y.</title>
+  <defs>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <path d="M76 -26 Q260 6 400 -34 L396 -76 L450 -50 Q510 -66 566 -92 Q560 20 440 62 Q260 92 76 36 Z" fill="#a66be0" stroke="#a66be0" stroke-width="44" stroke-linejoin="round" opacity="0.6" filter="url(#glow)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M76 -26 Q260 6 400 -34 L396 -76 L450 -50 Q510 -66 566 -92 Q560 20 440 62 Q260 92 76 36 Z" fill="#3c2f4f"/>
+    <path d="M94 30 Q260 74 432 46 Q510 14 540 -50" fill="none" stroke="#c8a2f5" stroke-width="8"/>
+    <path d="M150 10 l12 16 M200 28 l12 -16 M250 16 l12 16 M300 28 l12 -16 M350 10 l12 16 M400 20 l12 -16" fill="none" stroke="#c8a2f5" stroke-width="6"/>
+    <rect x="-104" y="-21" width="152" height="42" rx="12" fill="#2a2236"/>
+    <path d="M-80 -21 L-62 21 M-48 -21 L-30 21 M-16 -21 L2 21 M16 -21 L34 21" fill="none" stroke="#8a6cc0" stroke-width="7"/>
+    <circle cx="-118" cy="0" r="22" fill="#5b4a75"/>
+    <circle cx="-118" cy="0" r="8" fill="#c8a2f5" stroke-width="1" stroke="none"/>
+    <path d="M40 -90 Q86 -70 74 -34 L86 -22 L86 22 L74 34 Q86 70 40 90 Q62 40 56 0 Q62 -40 40 -90 Z" fill="#5b4a75"/>
+    <circle cx="66" cy="0" r="13" fill="#c8a2f5" stroke-width="8"/>
+  </g>
+</svg>

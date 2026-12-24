@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Vẫn Tinh Hạt (Độc vật, Thường): bọ cạp thiên thạch, mai đá nứt dung nham, đuôi sao rực, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="520" cy="838" rx="330" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M640 700 C780 700 850 620 820 500 C800 410 730 380 660 390" fill="none" stroke="#161616" stroke-width="100"/>
+    <path d="M640 700 C780 700 850 620 820 500 C800 410 730 380 660 390" fill="none" stroke="#483c4a" stroke-width="56"/>
+    <path d="M736 684 l28 46 M806 610 l56 14 M818 500 l50 -20 M764 410 l22 -48" fill="none" stroke="#161616" stroke-width="13"/>
+    <path d="M690 330 C640 320 580 360 540 420 C600 410 640 440 690 450 C730 430 740 360 690 330 Z" fill="#ffe27a"/>
+    <path d="M430 760 L360 830 M520 780 L500 832 M620 780 L650 832 M690 740 L760 826" fill="none" stroke="#161616" stroke-width="58"/>
+    <path d="M430 760 L360 830 M520 780 L500 832 M620 780 L650 832 M690 740 L760 826" fill="none" stroke="#483c4a" stroke-width="14"/>
+    <path d="M300 660 C330 560 480 530 600 550 C720 570 770 650 740 720 C700 800 560 810 440 800 C340 790 280 740 300 660 Z" fill="#6a5a6a"/>
+    <path d="M520 552 Q480 660 530 800 M610 556 Q576 660 630 796 M690 590 Q660 680 700 768" fill="none" stroke="#161616" stroke-width="13"/>
+    <path d="M560 580 L590 640 L560 690 M650 590 L640 660 L690 720 M720 640 L690 670" fill="none" stroke="#ff9a4a" stroke-width="14"/>
+    <path d="M360 720 C290 750 240 740 216 700" fill="none" stroke="#161616" stroke-width="78"/>
+    <path d="M360 720 C290 750 240 740 216 700" fill="none" stroke="#483c4a" stroke-width="34"/>
+    <path d="M150 700 C80 640 90 530 170 490 C176 530 186 552 200 576 C218 540 240 516 280 506 C310 570 290 670 236 710 C206 726 170 720 150 700 Z" fill="#6a5a6a"/>
+    <path d="M132 610 q0 -36 18 -62" fill="none" stroke="#ff9a4a" stroke-width="13"/>
+    <ellipse cx="390" cy="590" rx="156" ry="124" fill="#6a5a6a" stroke-width="22"/>
+    <path d="M278 560 Q330 520 372 566 Q420 520 480 566 L470 650 L290 650 Z" fill="#c9b0b8" stroke="none"/>
+    <path d="M310 672 Q384 700 460 664" fill="none" stroke="#161616" stroke-width="12"/>
+    <path d="M336 680 L346 710 L364 686 Z M408 686 L422 710 L434 676 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="400" y="560" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="302" y="560" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M290 532 L346 552 M394 552 L450 532" fill="none" stroke-width="20"/>
+  </g>
+</svg>

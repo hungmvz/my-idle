@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Bát Giác Kim Giới (Nhẫn, Tiên Phẩm, kiểu Thủ): vòng đỏ sẫm bản dày, mặt ấn tám cạnh vàng khắc mặt trời. Chỉ có icon, không vẽ lên người vì nhân vật không có tay.</title>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <g fill="#ff5a3c" opacity="0.6" filter="url(#glow)"><circle cx="128" cy="76" r="70"/></g>
+  <g stroke="#161616" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M38 152 a90 70 0 1 0 180 0 a90 70 0 1 0 -180 0 Z M82 160 a46 28 0 1 0 92 0 a46 28 0 1 0 -92 0 Z" fill="#b8332b" fill-rule="evenodd"/>
+    <path d="M56 168 Q66 196 98 208" fill="none" stroke-width="8" stroke="#f0a33c"/>
+    <path d="M96 18 H160 L194 48 V100 L160 128 H96 L62 100 V48 Z" fill="#e7b85c"/>
+    <path d="M104 38 H152 L174 58 V92 L152 110 H104 L82 92 V58 Z" fill="#8c231d" stroke-width="10"/>
+    <path d="M128 47 L134 60 L147 55 L142 68 L155 74 L142 80 L147 93 L134 88 L128 101 L122 88 L109 93 L114 80 L101 74 L114 68 L109 55 L122 60 Z" fill="#ffd36b" stroke-width="7"/>
+  </g>
+</svg>

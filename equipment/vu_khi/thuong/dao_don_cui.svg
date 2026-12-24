@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -130 790 270" width="790" height="270">
+  <title>Đao Đốn Củi (Vũ khí, Thường): dao rựa bản rộng đầu vát, lưỡi mẻ, chuôi gỗ quấn dây. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x, tại x = 520; lưỡi bén ở phía +y.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M76 -30 L470 -36 L524 6 Q520 52 470 58 L76 40 Z" fill="#aab6c2"/>
+    <path d="M88 14 L496 24 Q488 44 466 46 L88 29 Z" fill="#dfe6ee" stroke="none"/>
+    <path d="M250 46 l12 -20 l12 21 M390 50 l10 -16 l11 17" fill="none" stroke="#161616" stroke-width="9"/>
+    <path d="M100 -8 L440 -14" fill="none" stroke="#7d8996" stroke-width="8"/>
+    <rect x="-104" y="-21" width="152" height="42" rx="12" fill="#7a5236"/>
+    <path d="M-80 -21 L-62 21 M-48 -21 L-30 21 M-16 -21 L2 21 M16 -21 L34 21" fill="none" stroke="#161616" stroke-width="7"/>
+    <circle cx="-118" cy="0" r="20" fill="#6f7b88"/>
+    <rect x="44" y="-46" width="36" height="96" rx="8" fill="#6f7b88"/>
+  </g>
+</svg>

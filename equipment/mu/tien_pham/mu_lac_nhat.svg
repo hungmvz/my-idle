@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <title>Mũ Lạc Nhật (Mũ, Tiên Phẩm): mũ miện đỏ viền vàng bọc búi tóc, vầng mặt trời phía sau, dải lửa bay, quầng sáng đỏ. Khung 1024 của nhân vật.</title>
+  <title>Nhật Miện (Mũ, Tiên Phẩm): mũ miện đỏ viền vàng bọc búi tóc, vầng mặt trời phía sau, dải lửa bay, quầng sáng đỏ. Khung 1024 của nhân vật.</title>
   <defs>
     <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>

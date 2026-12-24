@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hư Linh Điệp (Độc vật, Thường): bướm linh ngọc trong suốt, cánh bốn mảnh xanh hồng, râu cuộn, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="500" cy="838" rx="190" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cánh dưới -->
+    <path d="M530 560 C640 560 740 620 780 720 C720 730 700 750 690 790 C600 780 520 700 500 620 Z" fill="#f0b8d8"/>
+    <path d="M420 580 C380 660 310 700 230 700 C230 640 220 610 190 590 C250 520 340 500 420 520 Z" fill="#d890bc"/>
+    <!-- Cánh trên -->
+    <path d="M510 520 C540 340 680 210 890 190 C860 260 880 300 920 340 C880 380 870 420 890 480 C790 560 640 600 520 580 Z" fill="#a8ecdc"/>
+    <circle cx="730" cy="380" r="62" fill="#ffffff" stroke-width="16"/><circle cx="730" cy="380" r="26" fill="#4fa898" stroke-width="12"/>
+    <path d="M560 500 C590 420 640 340 700 290 M800 260 L850 240 M826 440 L860 450" fill="none" stroke="#eafcf8" stroke-width="15"/>
+    <circle cx="660" cy="680" r="24" fill="#ffffff" stroke-width="12"/>
+    <!-- Bụng lông -->
+    <path d="M430 500 C540 500 580 600 570 700 C560 750 520 780 490 770 C440 750 400 640 400 560 Z" fill="#fff6e0"/>
+    <path d="M424 610 Q500 630 566 600 M440 670 Q510 690 570 664 M462 726 Q510 740 556 720" fill="none" stroke="#e0c890" stroke-width="14"/>
+    <!-- Cổ lông -->
+    <path d="M310 500 L300 570 L350 556 L370 616 L420 576 L460 626 L490 566 L550 580 L540 480 Z" fill="#ffffff"/>
+    <path d="M370 270 C360 180 300 150 260 180 C236 204 270 230 290 206 M430 270 C450 190 520 150 560 180 C584 206 550 232 532 206" fill="none" stroke="#161616" stroke-width="20"/>
+    <!-- Đầu -->
+    <circle cx="400" cy="410" r="150" fill="#ffe6b8"/>
+    <path d="M280 390 Q330 340 376 386 Q424 340 480 392 L470 470 L290 470 Z" fill="#ffffff" stroke="none"/>
+    <path d="M320 506 Q370 526 420 500" fill="none" stroke-width="12"/><path d="M340 512 L350 540 L368 514 Z M388 512 L402 538 L412 504 Z" fill="#fff" stroke-width="7"/>
+    <!-- Phấn độc -->
+    <g fill="#8fe0d0" stroke-width="8"><circle cx="830" cy="620" r="13"/><circle cx="870" cy="560" r="10"/><circle cx="820" cy="700" r="9"/></g>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="392" y="384" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="300" y="384" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M288 356 L344 376 M386 376 L442 356" fill="none" stroke-width="16"/>
+  </g>
+</svg>

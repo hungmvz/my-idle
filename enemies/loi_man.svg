@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Lôi Man (Độc vật, Thường): lươn sấm thân trơn xanh thẫm, vây chớp vàng dọc lưng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M830 751 L700 751 C580 756 470 790 380 836 C480 850 600 849 830 849 Z" fill="#2f5f8a"/>
+    <path d="M560 640 L600 560 L640 630 L690 550 L720 636 L790 580 L800 680 Z" fill="#ffd84a"/>
+    <path d="M800 800 C890 800 890 700 800 700 L560 700 C400 700 440 600 520 560 C590 520 580 440 480 420" fill="none" stroke="#161616" stroke-width="120" stroke-linecap="butt"/>
+    <path d="M800 800 C890 800 890 700 800 700 L560 700 C400 700 440 600 520 560 C590 520 580 440 480 420" fill="none" stroke="#2f5f8a" stroke-width="76" stroke-linecap="butt"/>
+    <path d="M784 800 H816" fill="none" stroke="#2f5f8a" stroke-width="74" stroke-linecap="butt"/>
+    <path d="M500 826 H790 M470 660 C480 620 540 600 566 560" fill="none" stroke="#ffd84a" stroke-width="18"/>
+    <path d="M600 690 l26 22 l20 -26 l26 24 M690 690 l24 22 l22 -24" fill="none" stroke="#ffd84a" stroke-width="13"/>
+    <g transform="translate(360 390)">
+    <path d="M60 -100 L170 -160 L140 -80 L220 -50 L140 -10 Z" fill="#ffd84a"/>
+    <ellipse cx="0" cy="0" rx="156" ry="122" fill="#2f5f8a"/>
+    <path d="M-124 -40 Q-74 -70 -44 -38 Q0 -68 48 -40 L42 46 L-112 44 Z" fill="#bfe0f2" stroke="none"/>
+    <path d="M-142 42 Q-60 80 56 50 Q34 110 -56 112 Q-126 104 -142 42 Z" fill="#6e2a36" stroke-width="16"/>
+    <path d="M-104 58 L-92 100 L-74 64 Z M-8 62 L8 100 L26 58 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="-14" y="-42" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="-104" y="-42" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M-116 -70 L-60 -50 M-20 -50 L36 -70" fill="none" stroke-width="16"/>
+    </g>
+  </g>
+</svg>
