@@ -2,11 +2,11 @@
   <title>Nhân vật chính, lớp giày vải khi ô Giày để trống. Hai nhóm sau / truoc: trận đấu tách ra để bước (engine/battle_view.js). Khung 1024 dùng chung với mọi lớp nhân vật.</title>
 <g stroke-linejoin="round" stroke-linecap="round">
 <g id="sau">
-<path d="M402 782 H460 Q494 790 494 814 Q494 836 474 836 H412 Q394 836 394 812Z" fill="#303a57" stroke="#15161e" stroke-width="17"/>
+<path d="M402 782 H460 Q494 790 494 814 Q494 836 474 836 H412 Q394 836 394 812Z" fill="#303a57" stroke="#24161c" stroke-width="17"/>
 <path d="M408 827 H480" fill="none" stroke="#efe6d6" stroke-width="9"/>
 </g>
 <g id="truoc">
-<path d="M536 782 H600 Q634 790 634 814 Q634 836 614 836 H546 Q528 836 528 812Z" fill="#3f4c6e" stroke="#15161e" stroke-width="17"/>
+<path d="M536 782 H600 Q634 790 634 814 Q634 836 614 836 H546 Q528 836 528 812Z" fill="#3f4c6e" stroke="#24161c" stroke-width="17"/>
 <path d="M542 827 H620" fill="none" stroke="#efe6d6" stroke-width="9"/>
 </g>
 </g>
