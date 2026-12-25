@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 11, Vạn Độc Trạch: đầm độc sủi bọt, nấm khổng lồ, rắn độc, cây chết -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#2f3324" stroke-width="3.5"/>
+  <path d="M12 160L228 160" fill="none" stroke="#22261a" stroke-width="3"/>
+  <path d="M37.4 148.6L50.6 153.4M38.1 146.7L36.7 150.5M51.3 151.5L49.9 155.3" fill="none" stroke="#55603a" stroke-width="3.2"/>
+  <path d="M93.2 172.8L106.8 169.2M92.7 170.9L93.8 174.7M106.2 167.3L107.3 171.1" fill="none" stroke="#55603a" stroke-width="3.2"/>
+  <path d="M153.1 149.8L166.9 152.2M153.5 147.8L152.8 151.8M167.2 150.2L166.5 154.2" fill="none" stroke="#55603a" stroke-width="3.2"/>
+  <path d="M197.7 174L210.3 168M196.8 172.1L198.5 175.8M209.5 166.2L211.2 169.9" fill="none" stroke="#55603a" stroke-width="3.2"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#4d5534" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#4f6436"/>
+  <ellipse cx="60" cy="98" rx="22" ry="7" fill="#5f7642" stroke="none"/>
+  <ellipse cx="188" cy="122" rx="20" ry="6" fill="#5f7642" stroke="none"/>
+  <ellipse cx="112" cy="126" rx="16" ry="4" fill="#5f7642" stroke="none"/>
+  <path d="M18 82Q40 50 66 62Q92 34 128 56Q168 36 186 58Q208 52 222 82Z" fill="#3f5a3c" stroke-width="3"/>
+  <path d="M58 98Q54.2 75.5 60.5 58Q63 43 54.2 28M59.2 68Q73 60.5 78 43M59.2 53Q45.5 50.5 39.2 35.5M71.8 55.5Q80.5 55.5 86.8 49.2" fill="none" stroke="#161616" stroke-width="8.5"/>
+  <path d="M58 98Q54.2 75.5 60.5 58Q63 43 54.2 28M59.2 68Q73 60.5 78 43M59.2 53Q45.5 50.5 39.2 35.5M71.8 55.5Q80.5 55.5 86.8 49.2" fill="none" stroke="#4a3f3a" stroke-width="4.5"/>
+  <path d="M186 98Q189.6 76.4 183.6 59.6Q181.2 45.2 189.6 30.8M184.8 69.2Q171.6 62 166.8 45.2M184.8 54.8Q198 52.4 204 38M172.8 57.2Q164.4 57.2 158.4 51.2" fill="none" stroke="#161616" stroke-width="8.3"/>
+  <path d="M186 98Q189.6 76.4 183.6 59.6Q181.2 45.2 189.6 30.8M184.8 69.2Q171.6 62 166.8 45.2M184.8 54.8Q198 52.4 204 38M172.8 57.2Q164.4 57.2 158.4 51.2" fill="none" stroke="#4a3f3a" stroke-width="4.3"/>
+  <path d="M40 116Q42 98 84 102Q120 90 160 101Q204 98 206 114Q204 130 166 127Q122 134 88 128Q42 132 40 116Z" fill="#8fc23a" stroke-width="2.5"/>
+  <path d="M66 112L88 112M150 118L176 118M100 124L116 124" fill="none" stroke="#cdf07a" stroke-width="2.2"/>
+  <path d="M113.2 98Q114.9 84.4 113.2 72.5L126.8 72.5Q125.1 84.4 128.5 98Z" fill="#e6dcc4" stroke-width="2.2"/>
+  <path d="M92.8 75.9Q96.2 47 120 47Q143.8 47 147.2 75.9Q120 84.4 92.8 75.9Z" fill="#9a4ab8" stroke-width="2.3"/>
+  <ellipse cx="108.1" cy="65.7" rx="4.4" ry="3.8" fill="#f3e6c8" stroke="none"/>
+  <ellipse cx="123.4" cy="57.2" rx="4.1" ry="3.5" fill="#f3e6c8" stroke="none"/>
+  <ellipse cx="133.6" cy="69.1" rx="3.7" ry="3.2" fill="#f3e6c8" stroke="none"/>
+  <path d="M90.6 103Q91.5 96.2 90.6 90.2L97.4 90.2Q96.5 96.2 98.2 103Z" fill="#e6dcc4" stroke-width="2.2"/>
+  <path d="M80.4 92Q82.1 77.5 94 77.5Q105.9 77.5 107.6 92Q94 96.2 80.4 92Z" fill="#d8503f" stroke-width="2.3"/>
+  <ellipse cx="88" cy="86.8" rx="2.2" ry="1.9" fill="#f3e6c8" stroke="none"/>
+  <ellipse cx="95.7" cy="82.6" rx="2" ry="1.7" fill="#f3e6c8" stroke="none"/>
+  <ellipse cx="100.8" cy="88.5" rx="1.9" ry="1.6" fill="#f3e6c8" stroke="none"/>
+  <path d="M145.2 102Q146.2 94.4 145.2 87.8L152.8 87.8Q151.8 94.4 153.8 102Z" fill="#e6dcc4" stroke-width="2.2"/>
+  <path d="M133.8 89.7Q135.7 73.5 149 73.5Q162.3 73.5 164.2 89.7Q149 94.4 133.8 89.7Z" fill="#5a7ad0" stroke-width="2.3"/>
+  <ellipse cx="142.3" cy="84" rx="2.5" ry="2.1" fill="#f3e6c8" stroke="none"/>
+  <ellipse cx="150.9" cy="79.2" rx="2.3" ry="1.9" fill="#f3e6c8" stroke="none"/>
+  <ellipse cx="156.6" cy="85.8" rx="2.1" ry="1.8" fill="#f3e6c8" stroke="none"/>
+  <ellipse cx="76" cy="120" rx="5" ry="5" fill="#b8e85a" stroke-width="1.8"/>
+  <ellipse cx="74.5" cy="118.2" rx="1.4" ry="1.4" fill="#f4ffd0" stroke="none"/>
+  <ellipse cx="86" cy="114" rx="3" ry="3" fill="#b8e85a" stroke-width="1.8"/>
+  <ellipse cx="85.1" cy="113" rx="0.8" ry="0.8" fill="#f4ffd0" stroke="none"/>
+  <ellipse cx="168" cy="109" rx="4.5" ry="4.5" fill="#b8e85a" stroke-width="1.8"/>
+  <ellipse cx="166.7" cy="107.4" rx="1.3" ry="1.3" fill="#f4ffd0" stroke="none"/>
+  <ellipse cx="138" cy="124" rx="3.5" ry="3.5" fill="#b8e85a" stroke-width="1.8"/>
+  <ellipse cx="136.9" cy="122.8" rx="1" ry="1" fill="#f4ffd0" stroke="none"/>
+  <path d="M176 126Q164 122 168 114Q176 106 184 114Q192 120 188 106Q186 96 194 92" fill="none" stroke="#161616" stroke-width="10"/>
+  <path d="M176 126Q164 122 168 114Q176 106 184 114Q192 120 188 106Q186 96 194 92" fill="none" stroke="#3f8a5a" stroke-width="5.5"/>
+  <path d="M190 92Q190 84 199 84Q208 86 206 93Q200 98 191 96Z" fill="#3f8a5a" stroke-width="2.2"/>
+  <path d="M199 87L199 91" fill="none" stroke="#161616" stroke-width="2.6"/>
+  <path d="M206 93L212 95" fill="none" stroke="#ff5a48" stroke-width="2"/>
+  <path d="M30.2 125Q28.4 114.2 38 113.6Q47.6 114.2 45.8 125L42.8 126.8L42.8 131L33.2 131L33.2 126.8Z" fill="#e6dcc4" stroke-width="2.3"/>
+  <ellipse cx="34.7" cy="122.6" rx="2.2" ry="2.6" fill="#2a1c18" stroke="none"/>
+  <ellipse cx="41.3" cy="122.6" rx="2.2" ry="2.6" fill="#2a1c18" stroke="none"/>
+  <path d="M36.2 128.6L36.2 131M39.8 128.6L39.8 131" fill="none" stroke="#161616" stroke-width="1.5"/>
+  <path d="M204 131Q203 123.5 209.5 122Q217 120 219.5 126.5Q221.5 131 219.5 131.5Z" fill="#5b6450" stroke-width="2.3"/>
+  <path d="M207.5 125Q210 123.5 213.5 124" fill="none" stroke="#7e8a6c" stroke-width="1.5"/>
+  <path d="M64.2 46Q87.6 42.4 96.6 37Q102 29.8 93.9 28Q87.6 28 89.4 33.4M71.4 51.4Q93 51.4 103.8 46.9" fill="none" stroke="#a9d86a" stroke-width="3"/>
+  <path d="M142.4 40Q163.2 36.8 171.2 32Q176 25.6 168.8 24Q163.2 24 164.8 28.8M148.8 44.8Q168 44.8 177.6 40.8" fill="none" stroke="#a9d86a" stroke-width="3"/>
+  <path d="M55 132L58 125L61 132" fill="none" stroke="#7d9a4e" stroke-width="2"/>
+  <path d="M105 132L108 125L111 132" fill="none" stroke="#7d9a4e" stroke-width="2"/>
+  </g>
+</svg>

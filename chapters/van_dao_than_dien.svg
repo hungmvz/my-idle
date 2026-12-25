@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 31, Vạn Đạo Thần Điện: thần điện mái vàng cột đá, thái cực, bậc thềm, bia quẻ phát sáng -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#6a4a24" stroke-width="3.5"/>
+  <path d="M12 149L228 149M12 175L228 175" fill="none" stroke="#50371a" stroke-width="2.5"/>
+  <path d="M28 157L36 157M32 157L32 167M28 167L36 162" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M50 157L50 167L58 167M54 157L58 157L58 163" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M76 156L81 162L76 168L71 162Z" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M94 157L102 157M98 157L98 167M94 167L102 162" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M116 157L116 167L124 167M120 157L124 157L124 163" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M142 156L147 162L142 168L137 162Z" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M160 157L168 157M164 157L164 167M160 167L168 162" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M182 157L182 167L190 167M186 157L190 157L190 163" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <path d="M208 156L213 162L208 168L203 162Z" fill="none" stroke="#ffe28a" stroke-width="2"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#c89a48" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#d8c8a0"/>
+  <ellipse cx="60" cy="98" rx="22" ry="7" fill="#e6d8b6" stroke="none"/>
+  <ellipse cx="188" cy="122" rx="20" ry="6" fill="#e6d8b6" stroke="none"/>
+  <ellipse cx="112" cy="126" rx="16" ry="4" fill="#e6d8b6" stroke="none"/>
+  <path d="M58 96L182 96L182 103L58 103Z" fill="#c8b48a" stroke-width="2.5"/>
+  <path d="M64 90L176 90L176 97L64 97Z" fill="#e0d0a8" stroke-width="2.5"/>
+  <path d="M72 48L168 48L168 90L72 90Z" fill="#8a6a3c" stroke="none"/>
+  <path d="M72 48L168 48L168 57L72 57Z" fill="#6d522c" stroke="none"/>
+  <path d="M72 48L168 48L168 90L72 90Z" fill="none" stroke-width="2.5"/>
+  <path d="M106 90L106 62L134 62L134 90Z" fill="#ffe9a0" stroke-width="2.2"/>
+  <path d="M113 90L113 68L127 68L127 90Z" fill="#fff8dc" stroke="none"/>
+  <path d="M71 46L82 46L82 90L71 90Z" fill="#f4ead0" stroke="none"/>
+  <path d="M78 46L82 46L82 90L78 90Z" fill="#d4c49c" stroke="none"/>
+  <path d="M71 46L82 46L82 90L71 90Z" fill="none" stroke-width="2.2"/>
+  <path d="M74 52L74 84" fill="none" stroke="#d4c49c" stroke-width="1.4"/>
+  <path d="M89 46L100 46L100 90L89 90Z" fill="#f4ead0" stroke="none"/>
+  <path d="M96 46L100 46L100 90L96 90Z" fill="#d4c49c" stroke="none"/>
+  <path d="M89 46L100 46L100 90L89 90Z" fill="none" stroke-width="2.2"/>
+  <path d="M92 52L92 84" fill="none" stroke="#d4c49c" stroke-width="1.4"/>
+  <path d="M141 46L152 46L152 90L141 90Z" fill="#f4ead0" stroke="none"/>
+  <path d="M148 46L152 46L152 90L148 90Z" fill="#d4c49c" stroke="none"/>
+  <path d="M141 46L152 46L152 90L141 90Z" fill="none" stroke-width="2.2"/>
+  <path d="M144 52L144 84" fill="none" stroke="#d4c49c" stroke-width="1.4"/>
+  <path d="M159 46L170 46L170 90L159 90Z" fill="#f4ead0" stroke="none"/>
+  <path d="M166 46L170 46L170 90L166 90Z" fill="#d4c49c" stroke="none"/>
+  <path d="M159 46L170 46L170 90L159 90Z" fill="none" stroke-width="2.2"/>
+  <path d="M162 52L162 84" fill="none" stroke="#d4c49c" stroke-width="1.4"/>
+  <path d="M64 40L176 40L176 49L64 49Z" fill="#c8483c" stroke-width="2.5"/>
+  <path d="M48 36Q71 36.8 84 24L156 24Q169 36.8 192 36L184.8 43L55.2 43Z" fill="#c8942a" stroke="none"/>
+  <path d="M48 37Q71 36.8 84 24L111.4 24L98.4 43L55.2 43Z" fill="#e8b83c" stroke="none"/>
+  <path d="M48 36Q71 36.8 84 24L156 24Q169 36.8 192 36L184.8 43L55.2 43Z" fill="none" stroke-width="2.4"/>
+  <path d="M94 14L146 14L146 25L94 25Z" fill="#f4ead0" stroke-width="2.5"/>
+  <path d="M78 11Q91.4 12.8 99 3L141 3Q148.6 12.8 162 11L157.8 18L82.2 18Z" fill="#c8942a" stroke="none"/>
+  <path d="M78 12Q91.4 12.8 99 3L115 3L107.4 18L82.2 18Z" fill="#e8b83c" stroke="none"/>
+  <path d="M78 11Q91.4 12.8 99 3L141 3Q148.6 12.8 162 11L157.8 18L82.2 18Z" fill="none" stroke-width="2.4"/>
+  <ellipse cx="120" cy="33" rx="8" ry="8" fill="#fff" stroke-width="2.2"/>
+  <path d="M120 25.5Q127.5 26 127.5 33Q127.5 40 120 40.5Q116 36.7 120 33Q124 29.3 120 25.5Z" fill="#161616" stroke="none"/>
+  <ellipse cx="120" cy="29.3" rx="1.2" ry="1.2" fill="#161616" stroke="none"/>
+  <ellipse cx="120" cy="36.7" rx="1.2" ry="1.2" fill="#fff" stroke="none"/>
+  <path d="M88 125.4L152 125.4L152 131L88 131Z" fill="#f4ead0" stroke-width="2"/>
+  <path d="M91 119.8L149 119.8L149 125.4L91 125.4Z" fill="#d4c49c" stroke-width="2"/>
+  <path d="M94 114.2L146 114.2L146 119.8L94 119.8Z" fill="#f4ead0" stroke-width="2"/>
+  <path d="M97 108.6L143 108.6L143 114.2L97 114.2Z" fill="#d4c49c" stroke-width="2"/>
+  <path d="M100 103L140 103L140 108.6L100 108.6Z" fill="#f4ead0" stroke-width="2"/>
+  <path d="M26.5 102L26.5 96.2L49.5 96.2L49.5 102Z" fill="#8a7a5c" stroke-width="2"/>
+  <path d="M28.8 96.2L28.8 65.2L38 57.2L47.2 65.2L47.2 96.2Z" fill="#5a5468" stroke-width="2.4"/>
+  <path d="M33.4 69.8L42.6 69.8M33.4 77.8L36.3 77.8M39.7 77.8L42.6 77.8M33.4 85.9L42.6 85.9" fill="none" stroke="#5ac0e8" stroke-width="2.6"/>
+  <path d="M190.5 102L190.5 96.2L213.5 96.2L213.5 102Z" fill="#8a7a5c" stroke-width="2"/>
+  <path d="M192.8 96.2L192.8 65.2L202 57.2L211.2 65.2L211.2 96.2Z" fill="#5a5468" stroke-width="2.4"/>
+  <path d="M197.4 69.8L206.6 69.8M197.4 77.8L200.3 77.8M203.7 77.8L206.6 77.8M197.4 85.9L206.6 85.9" fill="none" stroke="#f08a4a" stroke-width="2.6"/>
+  <path d="M42.5 130L42.5 124.2L65.5 124.2L65.5 130Z" fill="#8a7a5c" stroke-width="2"/>
+  <path d="M44.8 124.2L44.8 93.2L54 85.2L63.2 93.2L63.2 124.2Z" fill="#5a5468" stroke-width="2.4"/>
+  <path d="M49.4 97.8L52.3 97.8M55.7 97.8L58.6 97.8M49.4 105.8L58.6 105.8M49.4 113.9L52.3 113.9M55.7 113.9L58.6 113.9" fill="none" stroke="#8ad86a" stroke-width="2.6"/>
+  <path d="M174.5 130L174.5 124.2L197.5 124.2L197.5 130Z" fill="#8a7a5c" stroke-width="2"/>
+  <path d="M176.8 124.2L176.8 93.2L186 85.2L195.2 93.2L195.2 124.2Z" fill="#5a5468" stroke-width="2.4"/>
+  <path d="M181.4 97.8L184.3 97.8M187.7 97.8L190.6 97.8M181.4 105.8L190.6 105.8M181.4 113.9L184.3 113.9M187.7 113.9L190.6 113.9" fill="none" stroke="#c88af0" stroke-width="2.6"/>
+  <path d="M71 115L85 115L82 123L81 131L75 131L74 123Z" fill="#e8b83c" stroke-width="2"/>
+  <path d="M74 114.2Q71.7 109.7 75.8 106.1Q76.2 109.2 78 108.8Q77.1 104.3 80.2 101.2Q80.2 106.1 82.5 108.8Q84.3 113.3 81.6 115.5Q78 117.3 74 114.2Z" fill="#f08a2c" stroke-width="2.2"/>
+  <path d="M76.2 114.2Q75.3 111.5 78 109.2Q80.7 112.4 79.8 114.7Q78 116 76.2 114.2Z" fill="#ffd84a" stroke="none"/>
+  <path d="M155 115L169 115L166 123L165 131L159 131L158 123Z" fill="#e8b83c" stroke-width="2"/>
+  <path d="M157.9 114.2Q155.7 109.7 159.8 106.1Q160.2 109.2 162 108.8Q161.1 104.3 164.2 101.2Q164.2 106.1 166.5 108.8Q168.3 113.3 165.6 115.5Q162 117.3 157.9 114.2Z" fill="#f08a2c" stroke-width="2.2"/>
+  <path d="M160.2 114.2Q159.3 111.5 162 109.2Q164.7 112.4 163.8 114.7Q162 116 160.2 114.2Z" fill="#ffd84a" stroke="none"/>
+  </g>
+</svg>
