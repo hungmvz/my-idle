@@ -1,15 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
   <title>Đạp Vân Ngoa (Giày, Truyền Thuyết): ủng trắng viền vàng, cánh gió ở gót, ngọc xanh. Khung 1024 của nhân vật.</title>
   <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <g id="sau">
     <path d="M392 720 L454 720 L456 784 L480 788 C504 796 504 840 476 840 L412 840 C384 840 384 806 390 790 Z" fill="#dfe5ea"/>
     <path d="M390 720 H456 V744 H390 Z" fill="#e0b84e" stroke-width="12"/>
     <path d="M456 788 C502 794 504 840 476 840 L450 840 Z" fill="#e0b84e" stroke-width="14"/>
     <path transform="translate(396 790) scale(1.4) translate(-396 -790)" d="M396 790 C362 792 336 772 328 744 C344 752 352 752 360 748 C350 738 346 726 346 712 C364 732 380 740 396 746 Z" fill="#f4f1ea" stroke-width="10"/>
     <circle cx="424" cy="800" r="11" fill="#7fd0c0" stroke-width="8"/>
+    </g>
+    <g id="truoc">
     <path d="M526 720 L588 720 L590 784 L620 788 C644 796 644 840 616 840 L546 840 C518 840 518 806 524 790 Z" fill="#f4f1ea"/>
     <path d="M524 720 H590 V744 H524 Z" fill="#e0b84e" stroke-width="12"/>
     <path d="M596 788 C642 794 644 840 616 840 L590 840 Z" fill="#e0b84e" stroke-width="14"/>
     <path transform="translate(530 790) scale(1.4) translate(-530 -790)" d="M530 790 C496 792 470 772 462 744 C478 752 486 752 494 748 C484 738 480 726 480 712 C498 732 514 740 530 746 Z" fill="#f4f1ea" stroke-width="10"/>
     <circle cx="558" cy="800" r="11" fill="#7fd0c0" stroke-width="8"/>
+    </g>
   </g>
 </svg>
