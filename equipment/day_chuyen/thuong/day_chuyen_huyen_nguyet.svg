@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Dây Chuyền Huyền Nguyệt, phẩm Thường. Khung 1024 của nhân vật. Nửa dây trên bị lớp đầu che.</title>
+<defs><linearGradient id="vai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc8dc"/><stop offset="1" stop-color="#8f86a8"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(500 498) scale(.56)">
+<path d="M128 162 C62 154 30 96 46 46 Q66 6 128 6 Q184 6 196 46 C204 96 192 154 128 162 Z" fill="none" stroke="#423d54" stroke-width="17"/>
+<path d="M128 162 C62 154 30 96 46 46 Q66 6 128 6 Q184 6 196 46 C204 96 192 154 128 162 Z" fill="none" stroke="#8b849d" stroke-width="6"/>
+<g transform="translate(128 186) scale(0.8)">
+<path d="M0 -38 C10 -18 32 -2 32 20 A32 32 0 0 1 -32 20 C-32 -2 -10 -18 0 -38 Z" fill="url(#vai)" stroke="#423d54" stroke-width="9"/>
+<path d="M-20 22 A21 21 0 0 0 14 36 Q-10 36 -20 22 Z" fill="#c9c1da" opacity=".6"/>
+<path d="M-14 0 Q-10 -10 -4 -16 Q-4 -2 -14 12 Q-18 6 -14 0 Z" fill="#fff" opacity=".9"/>
+<path d="M-13 -34 Q0 -22 13 -34 L8 -52 H-8 Z" fill="#b9b3c6" stroke="#423d54" stroke-width="7"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Ngọc Bội Thanh Phong, phẩm Thường. Đeo ở đai lưng. Khung 1024 của nhân vật.</title>
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="hieu_ung"></g>
+<g transform="translate(352 700) scale(0.2734375)"><path d="M256 112 C226 88 226 34 256 22 C286 34 286 88 256 112" fill="none" stroke="#3a484c" stroke-width="20"/>
+<path d="M256 112 C226 88 226 34 256 22 C286 34 286 88 256 112" fill="none" stroke="#e6ebe9" stroke-width="9"/>
+<path d="M256 300 V360" fill="none" stroke="#3a484c" stroke-width="14"/>
+<g transform="translate(256 356) scale(0.9)"><path d="M-20 0 H20 C30 40 40 84 44 118 L30 110 L20 126 L8 112 L-2 128 L-12 112 L-24 124 L-32 110 L-44 116 C-40 84 -30 40 -20 0 Z" fill="#e6ebe9" stroke="#3a484c" stroke-width="11.1"/>
+<path d="M-12 24 C-16 56 -20 80 -26 102 M0 24 V104 M12 24 C16 56 20 80 26 102" fill="none" stroke="#bcc7c5" stroke-width="7"/>
+<path d="M-24 -4 H24 V20 H-24 Z" fill="#b3bcc1" stroke="#3a484c" stroke-width="10"/>
+</g>
+<path d="M256 122 C292 92 346 108 350 152 C396 142 424 188 402 226 C422 268 382 306 340 292 C322 326 278 328 256 306 C234 328 190 326 172 292 C130 306 90 268 110 226 C88 188 116 142 162 152 C166 108 220 92 256 122 Z" fill="#3a484c" stroke="#3a484c" stroke-width="42"/>
+<path d="M256 122 C292 92 346 108 350 152 C396 142 424 188 402 226 C422 268 382 306 340 292 C322 326 278 328 256 306 C234 328 190 326 172 292 C130 306 90 268 110 226 C88 188 116 142 162 152 C166 108 220 92 256 122 Z" fill="#b3bcc1" stroke="#b3bcc1" stroke-width="22"/>
+<clipPath id="c1"><path d="M256 122 C292 92 346 108 350 152 C396 142 424 188 402 226 C422 268 382 306 340 292 C322 326 278 328 256 306 C234 328 190 326 172 292 C130 306 90 268 110 226 C88 188 116 142 162 152 C166 108 220 92 256 122 Z"/></clipPath><path d="M256 122 C292 92 346 108 350 152 C396 142 424 188 402 226 C422 268 382 306 340 292 C322 326 278 328 256 306 C234 328 190 326 172 292 C130 306 90 268 110 226 C88 188 116 142 162 152 C166 108 220 92 256 122 Z" fill="#b4cbbf"/>
+<g clip-path="url(#c1)"><path d="M80 250 Q256 330 432 240 V340 H80 Z" fill="#8aa899" opacity=".55"/>
+<path d="M126 196 C122 172 144 160 168 168 M182 140 C192 124 218 120 236 134" fill="none" stroke="#ffffff" stroke-width="11" opacity=".9"/>
+<g transform="translate(261 237) rotate(0) scale(2.9 2.9)"><path d="M-36 12 C-22 14 -10 10 -10 0 C-10 -9 -23 -9 -22 -1 M-10 0 C-10 -24 24 -24 23 -2 C22 8 8 8 8 -1 M23 -2 C36 -8 44 4 36 12 H-6" fill="none" stroke="#d3e1d9" stroke-width="4"/>
+</g>
+<g transform="translate(258 232) rotate(0) scale(2.9 2.9)"><path d="M-36 12 C-22 14 -10 10 -10 0 C-10 -9 -23 -9 -22 -1 M-10 0 C-10 -24 24 -24 23 -2 C22 8 8 8 8 -1 M23 -2 C36 -8 44 4 36 12 H-6" fill="none" stroke="#8aa899" stroke-width="4.2"/>
+</g>
+</g>
+<path d="M256 122 C292 92 346 108 350 152 C396 142 424 188 402 226 C422 268 382 306 340 292 C322 326 278 328 256 306 C234 328 190 326 172 292 C130 306 90 268 110 226 C88 188 116 142 162 152 C166 108 220 92 256 122 Z" fill="none" stroke="#3a484c" stroke-width="9"/>
+</g>
+</g>
+</svg>

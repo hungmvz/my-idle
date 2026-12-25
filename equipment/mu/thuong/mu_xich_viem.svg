@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Mũ Xích Viêm, phẩm Thường. Khung 1024 của nhân vật.</title>
+<defs><clipPath id="b"><path d="M250 384 C232 214 316 98 452 98 C598 98 688 190 694 318 C644 300 600 298 556 306 C476 320 400 340 366 404 C330 412 286 408 250 384 Z"/></clipPath><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#bb9692"/><stop offset="0.5" stop-color="#9a7270"/><stop offset="1.0" stop-color="#75565a"/></linearGradient><linearGradient id="kk" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#6e6163"/><stop offset="1.0" stop-color="#544a4c"/></linearGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="20"/></filter><clipPath id="tr"><path d="M0 -200 H1024 V318 H694 C644 300 600 298 556 306 C476 320 400 340 366 404 L250 384 L0 640 Z"/></clipPath></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g clip-path="url(#tr)"></g><path d="M253 422 Q239 460 256 486 L326 476 Q312 448 330 418 Z" fill="url(#kk)" stroke="#4a3c3e" stroke-width="14" />
+<path d="M259 474 L316 465" fill="none" stroke="#c3b5a0" stroke-width="6" />
+<path d="M250 372 Q232 410 246 436 L322 430 Q310 400 330 372 Z" fill="#9a7270" stroke="#4a3c3e" stroke-width="14" />
+<path d="M250 424 L312 419" fill="none" stroke="#c3b5a0" stroke-width="6" />
+<path d="M250 384 C232 214 316 98 452 98 C598 98 688 190 694 318 C644 300 600 298 556 306 C476 320 400 340 366 404 C330 412 286 408 250 384 Z" fill="url(#kk)" />
+<g clip-path="url(#b)"><path d="M700 236 C640 170 540 128 440 140 C330 156 280 250 276 400 L200 400 V60 H700 Z" fill="url(#r)" />
+<path d="M700 236 C640 170 540 128 440 140 C330 156 280 250 276 400" fill="none" stroke="#c3b5a0" stroke-width="11" />
+<path d="M320 160 C370 116 440 108 500 118 C430 122 370 140 330 180 Z" fill="#ffffff" opacity=".28"/>
+</g><path d="M250 384 C232 214 316 98 452 98 C598 98 688 190 694 318 C644 300 600 298 556 306 C476 320 400 340 366 404 C330 412 286 408 250 384 Z" fill="none" stroke="#4a3c3e" stroke-width="17" />
+<path d="M700 318 C640 296 596 296 550 306 C470 322 398 344 364 410" fill="none" stroke="#4a3c3e" stroke-width="50" />
+<path d="M700 318 C640 296 596 296 550 306 C470 322 398 344 364 410" fill="none" stroke="#c3b5a0" stroke-width="28" />
+<path d="M696 325 C640 305 596 305 552 315 C478 331 410 352 374 408" fill="none" stroke="#978873" stroke-width="8" />
+<circle cx="356" cy="372" r="26" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="12"/><circle cx="356" cy="372" r="8" fill="#978873"/><path d="M604 262 L632 296 L604 332 L576 296 Z" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="12" />
+<path d="M604 280 L617 296 L604 313 L591 296 Z" fill="#b98a86" stroke="#4a3c3e" stroke-width="5" />
+</g>
+</svg>

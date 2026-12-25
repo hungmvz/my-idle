@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Vòng Tay Xích Viêm, phẩm Thường. Chỉ có icon.</title>
+<defs><radialGradient id="ch" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#dcb2a6"/><stop offset="1" stop-color="#8d6361"/></radialGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<circle cx="128" cy="118" r="74" fill="none" stroke="#4a3c3e" stroke-width="46"/><circle cx="128" cy="118" r="74" fill="none" stroke="#6e6163" stroke-width="28"/><path d="M72.2 166.5 L65.8 158.1 L60.7 148.8 L57.0 138.9 L54.8 128.6 L54.0 118.0 L54.8 107.4 L57.0 97.1 L60.7 87.2 L65.8 77.9 L72.2 69.5" fill="none" stroke="#9a7270" stroke-width="28" stroke-linecap="butt"/>
+<path d="M65.1 169.0 L58.7 160.0 L53.7 150.2 L50.0 139.8 L47.7 129.0 L47.0 118.0 L47.7 107.0 L50.0 96.2 L53.7 85.8 L58.7 76.0 L65.1 67.0" fill="none" stroke="#bb9692" stroke-width="5" stroke-linecap="butt"/>
+<path d="M79.5 62.2 L87.9 55.8 L97.2 50.7 L107.1 47.0 L117.4 44.8 L128.0 44.0 L138.6 44.8 L148.9 47.0 L158.8 50.7 L168.1 55.8 L176.5 62.2" fill="none" stroke="#9a7270" stroke-width="28" stroke-linecap="butt"/>
+<path d="M77.0 55.1 L86.0 48.7 L95.8 43.7 L106.2 40.0 L117.0 37.7 L128.0 37.0 L139.0 37.7 L149.8 40.0 L160.2 43.7 L170.0 48.7 L179.0 55.1" fill="none" stroke="#bb9692" stroke-width="5" stroke-linecap="butt"/>
+<path d="M183.8 69.5 L190.2 77.9 L195.3 87.2 L199.0 97.1 L201.2 107.4 L202.0 118.0 L201.2 128.6 L199.0 138.9 L195.3 148.8 L190.2 158.1 L183.8 166.5" fill="none" stroke="#9a7270" stroke-width="28" stroke-linecap="butt"/>
+<path d="M190.9 67.0 L197.3 76.0 L202.3 85.8 L206.0 96.2 L208.3 107.0 L209.0 118.0 L208.3 129.0 L206.0 139.8 L202.3 150.2 L197.3 160.0 L190.9 169.0" fill="none" stroke="#bb9692" stroke-width="5" stroke-linecap="butt"/>
+<path d="M176.5 173.8 L168.1 180.2 L158.8 185.3 L148.9 189.0 L138.6 191.2 L128.0 192.0 L117.4 191.2 L107.1 189.0 L97.2 185.3 L87.9 180.2 L79.5 173.8" fill="none" stroke="#9a7270" stroke-width="28" stroke-linecap="butt"/>
+<path d="M179.0 180.9 L170.0 187.3 L160.2 192.3 L149.8 196.0 L139.0 198.3 L128.0 199.0 L117.0 198.3 L106.2 196.0 L95.8 192.3 L86.0 187.3 L77.0 180.9" fill="none" stroke="#bb9692" stroke-width="5" stroke-linecap="butt"/>
+<g transform="translate(128 118) rotate(225.0) scale(1 1)"><path d="M-7 -93 H7 V-55 H-7 Z" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="7" />
+<path d="M1 -88 H5 V-60 H1 Z" fill="#978873" />
+</g><g transform="translate(128 118) rotate(315.0) scale(1 1)"><path d="M-7 -93 H7 V-55 H-7 Z" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="7" />
+<path d="M1 -88 H5 V-60 H1 Z" fill="#978873" />
+</g><g transform="translate(128 118) rotate(405.0) scale(1 1)"><path d="M-7 -93 H7 V-55 H-7 Z" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="7" />
+<path d="M1 -88 H5 V-60 H1 Z" fill="#978873" />
+</g><g transform="translate(128 118) rotate(495.0) scale(1 1)"><path d="M-7 -93 H7 V-55 H-7 Z" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="7" />
+<path d="M1 -88 H5 V-60 H1 Z" fill="#978873" />
+</g><circle cx="128" cy="192" r="25" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="9"/><circle cx="128" cy="192" r="13" fill="url(#ch)" stroke="#4a3c3e" stroke-width="6"/><circle cx="124" cy="188" r="4" fill="#ecd6d0"/></g>
+</svg>

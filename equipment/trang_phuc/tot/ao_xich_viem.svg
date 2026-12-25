@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Áo Xích Viêm, phẩm Tốt. Khung 1024 của nhân vật.</title>
+<defs><clipPath id="b"><path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z"/></clipPath><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#d8654c"/><stop offset="0.5" stop-color="#b03c2f"/><stop offset="1.0" stop-color="#b03c2f"/></linearGradient><linearGradient id="kk" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#4d3135"/><stop offset="1.0" stop-color="#36211f"/></linearGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="url(#r)" />
+<g clip-path="url(#b)"><path d="M340 500 H424 C410 610 408 700 420 820 H340 Z" fill="#7f251f" />
+<path d="M478 690 H570 L582 830 H464 Z" fill="url(#kk)" />
+<path d="M478 700 L464 812 M570 700 L582 806" fill="none" stroke="#d9ab58" stroke-width="6" />
+<path d="M356 808.368896484375 L356 772 Q361 765 381 749 Q379 768 394 781 Q399 772 419 757 Q417 776 432 787 Q437 777 457 761 Q455 780 470 790 Q475 778 495 763 Q493 782 508 790 Q513 777 533 762 Q531 780 546 787 Q551 772 571 757 Q569 776 584 781 Q589 765 610 750 Q608 768 624 772 L624 808.368896484375 Z" fill="#d9ab58" />
+<path d="M359 817.1937866210938 L359 783 Q364 780 384 770 Q382 782 397 792 Q402 787 422 777 Q420 789 435 797 Q440 792 460 782 Q458 794 473 800 Q478 793 498 783 Q496 795 511 800 Q516 791 536 781 Q534 793 549 797 Q554 787 574 777 Q572 789 587 791 Q592 779 613 769 Q611 781 627 781 L627 815.5253295898438 Z" fill="#b8622c" />
+<path d="M362 780 Q492 822 618 780" fill="none" stroke="#d9ab58" stroke-width="12" />
+</g><path d="M378 536 H610 Q620 596 606 636 Q564 654 524 672 Q452 658 380 636 Q366 596 378 536 Z" fill="url(#kk)" stroke="#4a1a17" stroke-width="14" />
+<path d="M390 626 Q454 646 524 659 Q564 642 597 626" fill="none" stroke="#d9ab58" stroke-width="8" />
+<path d="M500 560 L548 560 L540 640 L524 654 L508 640 Z" fill="#d9ab58" stroke="#4a1a17" stroke-width="8" />
+<path d="M524 566 H542 L535 636 L524 646 Z" fill="#a87430" />
+<path d="M362 668 Q492 692 618 668 L620 712 Q492 736 360 712 Z" fill="#7f251f" stroke="#4a1a17" stroke-width="13" />
+<path d="M372 681 Q492 703 610 681" fill="none" stroke="#d9ab58" stroke-width="5" />
+<path d="M371 706 Q492 728 611 706" fill="none" stroke="#d9ab58" stroke-width="5" />
+<circle cx="566" cy="697" r="21" fill="#d9ab58" stroke="#4a1a17" stroke-width="9"/><circle cx="566" cy="697" r="11" fill="#e0603f" stroke="#4a1a17" stroke-width="5"/><path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none" stroke="#4a1a17" stroke-width="16" />
+<g transform="translate(376 566) rotate(0) scale(-1 1)"><g transform="scale(-1 1)"></g><path d="M-34 0 Q20 -8 56 24 Q62 50 52 72 Q14 56 -34 66 Z" fill="#b03c2f" stroke="#4a1a17" stroke-width="12" />
+<path d="M-26 54 Q14 46 44 58" fill="none" stroke="#d9ab58" stroke-width="6" />
+<path d="M-36 -34 Q22 -46 58 -4 Q64 20 56 38 Q16 22 -36 34 Z" fill="url(#kk)" stroke="#4a1a17" stroke-width="12" />
+<path d="M-28 21 Q14 11 46 24" fill="none" stroke="#d9ab58" stroke-width="7" />
+<path d="M6 -38 Q36 -40 62 -54 Q66 -24 58 -2 Q36 -26 6 -38 Z" fill="#d9ab58" stroke="#4a1a17" stroke-width="9" />
+</g><g transform="translate(608 566) rotate(0) scale(0.92 0.92)"><g transform="scale(-1 1)"></g><path d="M-34 0 Q20 -8 56 24 Q62 50 52 72 Q14 56 -34 66 Z" fill="#b03c2f" stroke="#4a1a17" stroke-width="12" />
+<path d="M-26 54 Q14 46 44 58" fill="none" stroke="#d9ab58" stroke-width="6" />
+<path d="M-36 -34 Q22 -46 58 -4 Q64 20 56 38 Q16 22 -36 34 Z" fill="url(#kk)" stroke="#4a1a17" stroke-width="12" />
+<path d="M-28 21 Q14 11 46 24" fill="none" stroke="#d9ab58" stroke-width="7" />
+<path d="M6 -38 Q36 -40 62 -54 Q66 -24 58 -2 Q36 -26 6 -38 Z" fill="#d9ab58" stroke="#4a1a17" stroke-width="9" />
+</g></g>
+</svg>

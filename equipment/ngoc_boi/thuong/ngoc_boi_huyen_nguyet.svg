@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Ngọc Bội Huyền Nguyệt, phẩm Thường. Khung 1024 của nhân vật.</title>
+<defs><linearGradient id="vai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#716988"/><stop offset="1" stop-color="#4a455f"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(446 710) scale(.45)">
+<path d="M128 4 V60" fill="none" stroke="#423d54" stroke-width="17"/>
+<path d="M128 4 V60" fill="none" stroke="#756b92" stroke-width="7"/>
+<circle cx="128" cy="32" r="12" fill="#b9b3c6" stroke="#423d54" stroke-width="7" />
+<path d="M128 160 V200" fill="none" stroke="#423d54" stroke-width="17"/>
+<path d="M128 160 V200" fill="none" stroke="#756b92" stroke-width="7"/>
+<path d="M117.55 204 H138.45 L147 244 Q128 256 109 244 Z" fill="#5f5a78" stroke="#423d54" stroke-width="9"/>
+<path d="M123.25 218 L120.02 238 M132.75 218 L135.98 238" fill="none" stroke="#8d85a3" stroke-width="4"/>
+<path d="M112 196 H144 V210 H112 Z" fill="#b9b3c6" stroke="#423d54" stroke-width="7"/>
+<circle cx="128" cy="184" r="10" fill="#9086ac" stroke="#423d54" stroke-width="7" />
+<circle cx="128" cy="112" r="51" fill="#b9b3c6" stroke="#423d54" stroke-width="9" />
+<path d="M83 124 A45 45 0 0 0 164 139" fill="none" stroke="#8b849d" stroke-width="6"/>
+<circle cx="128" cy="112" r="39" fill="url(#vai)" stroke="#423d54" stroke-width="6" />
+<path d="M99 104 A30 30 0 0 1 118 83" fill="none" stroke="#bdb6cc" stroke-width="5" opacity=".8"/>
+<g transform="translate(126 115) rotate(-35)">
+<path d="M-19.4 -14.5 A24.2 24.2 0 1 0 19.4 -14.5 A19.6 19.6 0 1 1 -19.4 -14.5 Z" fill="#d2c39c" stroke="#423d54" stroke-width="6"/>
+<path d="M-13.3 15.0 A20.3 20.3 0 0 0 17.9 7.7" fill="none" stroke="#a39470" stroke-width="3.6300000000000003"/>
+<path d="M-21.3 -1.2 A21.1 21.1 0 0 0 -15.0 14.0" fill="none" stroke="#ece2c6" stroke-width="2.9040000000000004"/>
+</g>
+<path d="M136 96 Q137.4 103.6 142.8 105 Q137.4 106.4 136 114 Q134.6 106.4 129.2 105 Q134.6 103.6 136 96 Z" fill="#dcd8e6"/>
+</g>
+</g>
+</svg>

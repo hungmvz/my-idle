@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Giày Huyền Nguyệt, phẩm Tốt. Khung 1024 của nhân vật.</title>
+<defs><clipPath id="than"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z"/></clipPath></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="sau"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#30306c" stroke="#332b66" stroke-width="18"/>
+<g clip-path="url(#than)"><path d="M370 650 H408 C414 720 402 780 398 850 H360 Z" fill="#30306c"/>
+<path d="M452 850 C452 806 480 786 540 768 V850 Z" fill="#8a78c8"/>
+<path d="M452 838 C452 806 480 790 530 776" fill="none" stroke="#cdc6e4" stroke-width="6"/>
+<path d="M414 748 C424 770 424 792 414 814 M432 744 C444 768 444 790 436 812" fill="none" stroke="#c6b9ee" stroke-width="5"/>
+<path d="M380 830 H540" fill="none" stroke="#332b66" stroke-width="28"/>
+<path d="M380 833 H540" fill="none" stroke="#cdc6e4" stroke-width="14"/>
+</g><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="none" stroke="#332b66" stroke-width="18"/>
+<g transform="translate(426 726) rotate(-40)">
+<path d="M-12.0 -9.0 A15.0 15.0 0 1 0 12.0 -9.0 A12.2 12.2 0 1 1 -12.0 -9.0 Z" fill="#ecd59c"/>
+</g>
+<path d="M378 654 H472 V682 H378 Z" fill="#cdc6e4" stroke="#332b66" stroke-width="12"/>
+<path d="M388 672 H462" fill="none" stroke="#978bc0" stroke-width="5"/>
+</g>
+<g id="truoc" transform="translate(134 0)"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#3f4088" stroke="#332b66" stroke-width="18"/>
+<g clip-path="url(#than)"><path d="M370 650 H408 C414 720 402 780 398 850 H360 Z" fill="#30306c"/>
+<path d="M452 850 C452 806 480 786 540 768 V850 Z" fill="#8a78c8"/>
+<path d="M452 838 C452 806 480 790 530 776" fill="none" stroke="#cdc6e4" stroke-width="6"/>
+<path d="M414 748 C424 770 424 792 414 814 M432 744 C444 768 444 790 436 812" fill="none" stroke="#c6b9ee" stroke-width="5"/>
+<path d="M380 830 H540" fill="none" stroke="#332b66" stroke-width="28"/>
+<path d="M380 833 H540" fill="none" stroke="#cdc6e4" stroke-width="14"/>
+</g><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="none" stroke="#332b66" stroke-width="18"/>
+<g transform="translate(426 726) rotate(-40)">
+<path d="M-12.0 -9.0 A15.0 15.0 0 1 0 12.0 -9.0 A12.2 12.2 0 1 1 -12.0 -9.0 Z" fill="#ecd59c"/>
+</g>
+<path d="M378 654 H472 V682 H378 Z" fill="#cdc6e4" stroke="#332b66" stroke-width="12"/>
+<path d="M388 672 H462" fill="none" stroke="#978bc0" stroke-width="5"/>
+</g>
+</g>
+</svg>

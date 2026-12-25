@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Dây Chuyền Huyền Nguyệt, phẩm Truyền thuyết. Khung 1024 của nhân vật. Nửa dây trên bị lớp đầu che.</title>
+<defs><filter id="g9" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter><filter id="g16" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16"/></filter><linearGradient id="vai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfc8ff"/><stop offset="1" stop-color="#8a4dff"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(500 498) scale(.56)">
+<g filter="url(#g16)" opacity="0.85"><path d="M82 204 a46 46 0 1 0 92 0 a46 46 0 1 0 -92 0 Z" fill="#ffc23d" stroke="#ffc23d" stroke-width="14"/>
+</g>
+<path d="M128 162 C62 154 30 96 46 46 Q66 6 128 6 Q184 6 196 46 C204 96 192 154 128 162 Z" fill="none" stroke="#251a60" stroke-width="17"/>
+<path d="M128 162 C62 154 30 96 46 46 Q66 6 128 6 Q184 6 196 46 C204 96 192 154 128 162 Z" fill="none" stroke="#ffcf57" stroke-width="6"/>
+<path d="M128 162 C62 154 30 96 46 46 Q66 6 128 6 Q184 6 196 46 C204 96 192 154 128 162 Z" fill="none" stroke="#fff1ba" stroke-width="3" stroke-dasharray="1 13"/>
+<circle cx="58" cy="118" r="8" fill="#8a4dff" stroke="#251a60" stroke-width="6" />
+<circle cx="190" cy="118" r="8" fill="#8a4dff" stroke="#251a60" stroke-width="6" />
+<path d="M88 137 Q90.1 147.9 97.8 150 Q90.1 152.1 88 163 Q85.9 152.1 78.2 150 Q85.9 147.9 88 137 Z" fill="#fff" stroke="#251a60" stroke-width="5"/>
+<path d="M168 137 Q170.1 147.9 177.8 150 Q170.1 152.1 168 163 Q165.9 152.1 158.2 150 Q165.9 147.9 168 137 Z" fill="#fff" stroke="#251a60" stroke-width="5"/>
+<g transform="translate(108 190) rotate(-118) scale(0.6)">
+<path d="M0 6 C-26 -20 -24 -66 8 -104 C24 -66 22 -22 0 6 Z" fill="#7a4df0" stroke="#251a60" stroke-width="13.3"/>
+<path d="M0 -12 C-12 -36 -8 -62 6 -84 C8 -56 8 -34 0 -12 Z" fill="#d6c0ff"/>
+</g>
+<g transform="translate(148 190) rotate(118) scale(0.6)">
+<path d="M0 6 C-26 -20 -24 -66 8 -104 C24 -66 22 -22 0 6 Z" fill="#7a4df0" stroke="#251a60" stroke-width="13.3"/>
+<path d="M0 -12 C-12 -36 -8 -62 6 -84 C8 -56 8 -34 0 -12 Z" fill="#d6c0ff"/>
+</g>
+<g transform="translate(108 190) rotate(-88) scale(0.74)">
+<path d="M0 6 C-26 -20 -24 -66 8 -104 C24 -66 22 -22 0 6 Z" fill="#d6c0ff" stroke="#251a60" stroke-width="10.8"/>
+<path d="M0 -12 C-12 -36 -8 -62 6 -84 C8 -56 8 -34 0 -12 Z" fill="#e4d6ff"/>
+</g>
+<g transform="translate(148 190) rotate(88) scale(0.74)">
+<path d="M0 6 C-26 -20 -24 -66 8 -104 C24 -66 22 -22 0 6 Z" fill="#d6c0ff" stroke="#251a60" stroke-width="10.8"/>
+<path d="M0 -12 C-12 -36 -8 -62 6 -84 C8 -56 8 -34 0 -12 Z" fill="#e4d6ff"/>
+</g>
+<g transform="translate(108 190) rotate(-58) scale(0.62)">
+<path d="M0 6 C-26 -20 -24 -66 8 -104 C24 -66 22 -22 0 6 Z" fill="#ffcf57" stroke="#251a60" stroke-width="12.9"/>
+<path d="M0 -12 C-12 -36 -8 -62 6 -84 C8 -56 8 -34 0 -12 Z" fill="#fff1ba"/>
+</g>
+<g transform="translate(148 190) rotate(58) scale(0.62)">
+<path d="M0 6 C-26 -20 -24 -66 8 -104 C24 -66 22 -22 0 6 Z" fill="#ffcf57" stroke="#251a60" stroke-width="12.9"/>
+<path d="M0 -12 C-12 -36 -8 -62 6 -84 C8 -56 8 -34 0 -12 Z" fill="#fff1ba"/>
+</g>
+<g transform="translate(128 186) scale(1.02)">
+<g transform="translate(0 20) rotate(0)">
+<path d="M-48.0 -36.0 A60.0 60.0 0 1 0 48.0 -36.0 A48.6 48.6 0 1 1 -48.0 -36.0 Z" fill="#ffcf57" stroke="#251a60" stroke-width="9"/>
+<path d="M-33.0 37.2 A50.4 50.4 0 0 0 44.4 19.2" fill="none" stroke="#d58f2a" stroke-width="9.0"/>
+<path d="M-52.8 -3.0 A52.2 52.2 0 0 0 -37.2 34.8" fill="none" stroke="#fff1ba" stroke-width="7.199999999999999"/>
+</g>
+<g filter="url(#g9)" opacity="0.8"><path d="M0 -38 C10 -18 32 -2 32 20 A32 32 0 0 1 -32 20 C-32 -2 -10 -18 0 -38 Z" fill="#eadfff" stroke="#eadfff" stroke-width="6"/>
+</g>
+<path d="M0 -38 C10 -18 32 -2 32 20 A32 32 0 0 1 -32 20 C-32 -2 -10 -18 0 -38 Z" fill="url(#vai)" stroke="#251a60" stroke-width="9"/>
+<path d="M-20 22 A21 21 0 0 0 14 36 Q-10 36 -20 22 Z" fill="#eadfff" opacity=".6"/>
+<path d="M-14 0 Q-10 -10 -4 -16 Q-4 -2 -14 12 Q-18 6 -14 0 Z" fill="#fff" opacity=".9"/>
+<g transform="translate(3 18) rotate(-35)">
+<path d="M-10.4 -7.8 A13.0 13.0 0 1 0 10.4 -7.8 A10.5 10.5 0 1 1 -10.4 -7.8 Z" fill="#fff"/>
+</g>
+<path d="M-13 -34 Q0 -22 13 -34 L8 -52 H-8 Z" fill="#ffcf57" stroke="#251a60" stroke-width="7"/>
+<path d="M-9 82 L0 68 L9 82 L0 96 Z" fill="#8a4dff" stroke="#251a60" stroke-width="5"/>
+<path d="M-4.0 81.3 L0 73.3 L4.0 81.3 Z" fill="#eadfff"/>
+</g>
+<path d="M42 154 Q43.9 164.1 51.0 166 Q43.9 167.9 42 178 Q40.1 167.9 33.0 166 Q40.1 164.1 42 154 Z" fill="#fff4c2" stroke="#d58f2a" stroke-width="3"/>
+<path d="M218 165 Q219.8 174.2 226.2 176 Q219.8 177.8 218 187 Q216.2 177.8 209.8 176 Q216.2 174.2 218 165 Z" fill="#fff4c2" stroke="#d58f2a" stroke-width="3"/>
+<path d="M206 242 Q207.6 250.4 213.5 252 Q207.6 253.6 206 262 Q204.4 253.6 198.5 252 Q204.4 250.4 206 242 Z" fill="#fff4c2" stroke="#d58f2a" stroke-width="3"/>
+</g>
+</g>
+</svg>

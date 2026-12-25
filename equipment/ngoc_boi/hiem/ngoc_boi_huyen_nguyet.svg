@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Ngọc Bội Huyền Nguyệt, phẩm Hiếm. Khung 1024 của nhân vật.</title>
+<defs><linearGradient id="vai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d63d8"/><stop offset="1" stop-color="#5b45ae"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(446 710) scale(.45)">
+<path d="M128 4 V60" fill="none" stroke="#2a2064" stroke-width="17"/>
+<path d="M128 4 V60" fill="none" stroke="#5b45ae" stroke-width="7"/>
+<path d="M128 14 L146 32 L128 50 L110 32 Z" fill="#5b45ae" stroke="#2a2064" stroke-width="7"/>
+<circle cx="128" cy="32" r="6" fill="#dcd6f2" />
+<path d="M98 152 Q80 176 86 200" fill="none" stroke="#2a2064" stroke-width="13"/>
+<path d="M98 152 Q80 176 86 200" fill="none" stroke="#5b45ae" stroke-width="5"/>
+<path d="M79.95 206 H92.05 L97 254 Q86 266 75 254 Z" fill="#2f3384" stroke="#2a2064" stroke-width="9"/>
+<path d="M83.25 220 L81.38 248 M88.75 220 L90.62 248" fill="none" stroke="#7d63d8" stroke-width="4"/>
+<circle cx="86" cy="202" r="9" fill="#8258ea" stroke="#2a2064" stroke-width="6" />
+<path d="M158 152 Q176 176 170 200" fill="none" stroke="#2a2064" stroke-width="13"/>
+<path d="M158 152 Q176 176 170 200" fill="none" stroke="#5b45ae" stroke-width="5"/>
+<path d="M163.95 206 H176.05 L181 254 Q170 266 159 254 Z" fill="#2f3384" stroke="#2a2064" stroke-width="9"/>
+<path d="M167.25 220 L165.38 248 M172.75 220 L174.62 248" fill="none" stroke="#7d63d8" stroke-width="4"/>
+<circle cx="170" cy="202" r="9" fill="#8258ea" stroke="#2a2064" stroke-width="6" />
+<path d="M128 160 V200" fill="none" stroke="#2a2064" stroke-width="17"/>
+<path d="M128 160 V200" fill="none" stroke="#5b45ae" stroke-width="7"/>
+<path d="M117.55 204 H138.45 L147 278 Q128 290 109 278 Z" fill="#2f3384" stroke="#2a2064" stroke-width="9"/>
+<path d="M123.25 218 L120.02 272 M132.75 218 L135.98 272" fill="none" stroke="#7d63d8" stroke-width="4"/>
+<path d="M112 196 H144 V210 H112 Z" fill="#dcd6f2" stroke="#2a2064" stroke-width="7"/>
+<circle cx="128" cy="184" r="10" fill="#8258ea" stroke="#2a2064" stroke-width="7" />
+<g transform="translate(63 112) rotate(-90)">
+<path d="M-21.6 -16.2 A27.0 27.0 0 1 0 21.6 -16.2 A21.9 21.9 0 1 1 -21.6 -16.2 Z" fill="#dcd6f2" stroke="#2a2064" stroke-width="9"/>
+<path d="M-14.9 16.7 A22.7 22.7 0 0 0 20.0 8.6" fill="none" stroke="#9d90d0" stroke-width="4.05"/>
+</g>
+<g transform="translate(193 112) rotate(90)">
+<path d="M-21.6 -16.2 A27.0 27.0 0 1 0 21.6 -16.2 A21.9 21.9 0 1 1 -21.6 -16.2 Z" fill="#dcd6f2" stroke="#2a2064" stroke-width="9"/>
+<path d="M-14.9 16.7 A22.7 22.7 0 0 0 20.0 8.6" fill="none" stroke="#9d90d0" stroke-width="4.05"/>
+</g>
+<circle cx="128" cy="112" r="59" fill="#dcd6f2" stroke="#2a2064" stroke-width="9" />
+<path d="M75 124 A53 53 0 0 0 172 139" fill="none" stroke="#9d90d0" stroke-width="6"/>
+<circle cx="128" cy="112" r="47" fill="url(#vai)" stroke="#2a2064" stroke-width="6" />
+<path d="M91 104 A38 38 0 0 1 118 75" fill="none" stroke="#cdbdfa" stroke-width="5" opacity=".8"/>
+<g transform="translate(126 115) rotate(-35)">
+<path d="M-22.9 -17.2 A28.6 28.6 0 1 0 22.9 -17.2 A23.2 23.2 0 1 1 -22.9 -17.2 Z" fill="#fbe6b0" stroke="#2a2064" stroke-width="6"/>
+<path d="M-15.7 17.7 A24.0 24.0 0 0 0 21.2 9.2" fill="none" stroke="#e3bd74" stroke-width="4.29"/>
+<path d="M-25.2 -1.4 A24.9 24.9 0 0 0 -17.7 16.6" fill="none" stroke="#fffdf0" stroke-width="3.432"/>
+</g>
+<path d="M136 91 Q138.2 102.8 146.5 105 Q138.2 107.2 136 119 Q133.8 107.2 125.5 105 Q133.8 102.8 136 91 Z" fill="#ffffff"/>
+<path d="M106 58 Q128 34 150 58 Q128 70 106 58 Z" fill="#dcd6f2" stroke="#2a2064" stroke-width="8"/>
+</g>
+</g>
+</svg>

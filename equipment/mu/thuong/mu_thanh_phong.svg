@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Mũ Thanh Phong, phẩm Thường. Khung 1024 của nhân vật; hiệu ứng cắt khỏi vùng mặt.</title>
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="hieu_ung"></g>
+<path d="M286 308 C232 330 206 392 204 470 L228 456 L250 474 C250 410 264 362 304 334 Z" fill="#e6ebe9" stroke="#3a484c" stroke-width="14"/>
+<path d="M284 330 C250 356 234 400 230 440" fill="none" stroke="#bcc7c5" stroke-width="10"/>
+<clipPath id="c1"><path d="M264 312 C248 226 262 140 304 88 C322 62 350 52 384 56 L556 82 C592 88 610 106 622 136 L678 270 Q462 236 264 312 Z"/></clipPath><path d="M264 312 C248 226 262 140 304 88 C322 62 350 52 384 56 L556 82 C592 88 610 106 622 136 L678 270 Q462 236 264 312 Z" fill="#b3c9c7"/>
+<g clip-path="url(#c1)"><path d="M264 320 C246 226 262 140 304 88 L352 96 C322 150 312 220 324 320 Z" fill="#90aaa8" opacity=".75"/>
+<path d="M622 136 L684 276 L640 270 L584 140 Z" fill="#cddcda"/>
+<path d="M470 116 C458 160 456 210 462 262" fill="none" stroke="#3a484c" stroke-width="9"/>
+<path d="M486 124 C476 164 474 208 479 250" fill="none" stroke="#cddcda" stroke-width="10"/>
+</g>
+<path d="M264 312 C248 226 262 140 304 88 C322 62 350 52 384 56 L556 82 C592 88 610 106 622 136 L678 270 Q462 236 264 312 Z" fill="none" stroke="#3a484c" stroke-width="20"/>
+<clipPath id="c2"><path d="M296 106 C312 62 344 42 384 46 L560 72 C602 78 622 102 634 146 C616 158 600 158 588 146 C500 124 400 114 318 128 C304 126 296 118 296 106 Z"/></clipPath><path d="M296 106 C312 62 344 42 384 46 L560 72 C602 78 622 102 634 146 C616 158 600 158 588 146 C500 124 400 114 318 128 C304 126 296 118 296 106 Z" fill="#cddcda"/>
+<g clip-path="url(#c2)"><path d="M296 106 C300 128 330 122 370 120 C460 118 540 130 588 146 L600 170 L290 150 Z" fill="#90aaa8" opacity=".55"/>
+<path d="M364 46 C348 66 342 90 344 122 M424 50 C410 72 406 94 408 118 M486 58 C476 78 474 100 476 124 M546 68 C540 86 540 108 544 136" fill="none" stroke="#3a484c" stroke-width="7"/>
+</g>
+<path d="M296 106 C312 62 344 42 384 46 L560 72 C602 78 622 102 634 146 C616 158 600 158 588 146 C500 124 400 114 318 128 C304 126 296 118 296 106 Z" fill="none" stroke="#3a484c" stroke-width="15"/>
+<clipPath id="c3"><path d="M256 306 Q462 226 684 262 Q694 284 686 306 Q470 278 262 352 Q250 330 256 306 Z"/></clipPath><path d="M256 306 Q462 226 684 262 Q694 284 686 306 Q470 278 262 352 Q250 330 256 306 Z" fill="#cddcda"/>
+<g clip-path="url(#c3)"><path d="M252 336 Q470 262 690 292 L690 320 H250 Z" fill="#90aaa8" opacity=".8"/>
+</g>
+<path d="M256 306 Q462 226 684 262 Q694 284 686 306 Q470 278 262 352 Q250 330 256 306 Z" fill="none" stroke="#3a484c" stroke-width="16"/>
+<circle cx="580" cy="270" r="23" fill="#b3bcc1" stroke="#3a484c" stroke-width="11"/>
+<circle cx="580" cy="270" r="13" fill="#8fb4c4" stroke="#3a484c" stroke-width="6"/>
+<path d="M569.9 272.6 A10.4 10.4 0 0 0 590.1 272.6 Q580 279.8 569.9 272.6 Z" fill="#648897" opacity=".75"/>
+<ellipse cx="576.1" cy="265.3" rx="3.6" ry="2.3" fill="#c6dbe3" transform="rotate(-35 576.1 265.3)"/>
+</g>
+</svg>

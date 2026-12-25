@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Nhân vật chính, lớp tóc sau lưng khi đội mũ (đuôi tóc thả dưới vành mũ), nằm dưới thân. Khung 1024 dùng chung với mọi lớp nhân vật.</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M320 380 C230 390 192 440 178 510 C168 560 134 588 92 602 C130 618 164 614 190 600 C184 642 166 670 138 694 C196 692 240 662 258 618 C264 642 262 664 254 686 C312 646 336 570 336 500Z" fill="#232b4a" stroke="#1d2135" stroke-width="16"/>
+<path d="M310 410 C250 424 222 470 214 530 C208 570 192 592 176 606 C226 596 252 556 262 510 C270 470 290 440 320 430Z M318 470 C288 500 282 560 268 610 C300 580 320 540 324 490Z" fill="#36426a"/>
+<path d="M252 452 C234 484 232 520 224 548" fill="none" stroke="#7488bd" stroke-width="9"/>
+</g>
+</svg>

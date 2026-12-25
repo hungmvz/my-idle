@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Ngọc Bội Xích Viêm, phẩm Sử thi. Khung 1024 của nhân vật.</title>
+<defs><radialGradient id="ch" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#d02c22"/><stop offset="1" stop-color="#8c1919"/></radialGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(504 762) rotate(0) scale(0.46 0.46)"><circle r="70" fill="#ff8a2a" opacity=".85" filter="url(#gl)"/><path d="M0 -112 V-62" fill="none" stroke="#4b120f" stroke-width="17" />
+<path d="M0 -112 V-62" fill="none" stroke="#d02c22" stroke-width="8" />
+<path d="M-24 -84 L0 -102 L24 -84 L0 -66 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="8" />
+<path d="M-13 84 H13 L30 168 L15 160 L4 176 L-8 160 L-26 170 Z" fill="#d02c22" stroke="#4b120f" stroke-width="9" />
+<path d="M-5 96 L-10 146 M5 96 L10 146" fill="none" stroke="#f3603f" stroke-width="5" />
+<path d="M-17 70 H17 V92 H-17 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="8" />
+<path d="M-46 58 Q-58 76 -52 92" fill="none" stroke="#4b120f" stroke-width="13" />
+<path d="M-46 58 Q-58 76 -52 92" fill="none" stroke="#d02c22" stroke-width="5" />
+<path d="M-60 92 H-44 L-38 140 L-52 132 L-66 142 Z" fill="#d02c22" stroke="#4b120f" stroke-width="8" />
+<circle cx="-52" cy="92" r="9" fill="#f4bd48" stroke="#4b120f" stroke-width="6"/><g transform="translate(0 0) scale(-1 1)"><path d="M-46 58 Q-58 76 -52 92" fill="none" stroke="#4b120f" stroke-width="13" />
+<path d="M-46 58 Q-58 76 -52 92" fill="none" stroke="#d02c22" stroke-width="5" />
+<path d="M-60 92 H-44 L-38 140 L-52 132 L-66 142 Z" fill="#d02c22" stroke="#4b120f" stroke-width="8" />
+<circle cx="-52" cy="92" r="9" fill="#f4bd48" stroke="#4b120f" stroke-width="6"/></g><g transform="translate(0 0) rotate(0) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><g transform="translate(0 0) rotate(45) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><g transform="translate(0 0) rotate(90) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><g transform="translate(0 0) rotate(135) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><g transform="translate(0 0) rotate(180) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><g transform="translate(0 0) rotate(225) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><g transform="translate(0 0) rotate(270) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><g transform="translate(0 0) rotate(315) scale(1 1)"><path d="M-20 -54 Q-16 -76 6 -88 Q4 -70 20 -54 Z" fill="#f4bd48" stroke="#4b120f" stroke-width="9" />
+</g><circle cx="0" cy="0" r="60" fill="#f4bd48" stroke="#4b120f" stroke-width="10"/><circle cx="0" cy="0" r="44" fill="url(#ch)" stroke="#4b120f" stroke-width="7"/><path d="M-46 24 A52 52 0 0 0 40 34" fill="none" stroke="#c07f26" stroke-width="7" />
+<g transform="translate(0 0) rotate(0) scale(1 1)"><path d="M0 -6 Q-22 -16 -12 -38 Q-4 -30 4 -30 Q16 -26 14 -6 Q8 -14 0 -6 Z" fill="#f4bd48" />
+</g><g transform="translate(0 0) rotate(120) scale(1 1)"><path d="M0 -6 Q-22 -16 -12 -38 Q-4 -30 4 -30 Q16 -26 14 -6 Q8 -14 0 -6 Z" fill="#f4bd48" />
+</g><g transform="translate(0 0) rotate(240) scale(1 1)"><path d="M0 -6 Q-22 -16 -12 -38 Q-4 -30 4 -30 Q16 -26 14 -6 Q8 -14 0 -6 Z" fill="#f4bd48" />
+</g><circle cx="0" cy="0" r="11" fill="#ff4d2a" stroke="#4b120f" stroke-width="5"/><circle cx="-3" cy="-3" r="3.5" fill="#ffe0d6"/></g></g>
+</svg>

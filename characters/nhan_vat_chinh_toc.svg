@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Nhân vật chính, lớp tóc sau lưng (đuôi ngựa, dải lụa) khi không đội mũ, nằm dưới thân. Khung 1024 dùng chung với mọi lớp nhân vật.</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M424 160 C404 66 306 30 228 76 C146 124 114 222 132 320 C142 390 126 452 76 502 C116 508 150 496 172 478 C168 532 144 584 98 628 C158 624 204 596 228 558 C234 592 228 622 212 650 C274 614 304 550 294 480 C286 420 270 380 276 320 C284 250 340 200 424 196Z" fill="#232b4a" stroke="#1d2135" stroke-width="16"/>
+<path d="M390 112 C300 76 214 114 190 204 C168 290 200 364 186 440 C182 474 170 506 152 534 C210 504 238 450 232 380 C226 300 248 190 390 142Z M300 222 C250 280 246 360 260 430 C268 480 262 520 248 560 C290 520 290 460 278 410 C266 350 270 280 300 222Z" fill="#36426a"/>
+<path d="M318 104 C256 112 214 164 204 236 M196 330 C204 372 204 402 200 430" fill="none" stroke="#7488bd" stroke-width="9"/>
+<path d="M386 150 C300 170 270 250 190 236 C150 230 130 250 104 284" fill="none" stroke="#1d2135" stroke-width="27"/>
+<path d="M386 150 C300 170 270 250 190 236 C150 230 130 250 104 284" fill="none" stroke="#8fc4ea" stroke-width="13"/>
+<path d="M320 180 C240 210 250 310 196 336 C156 354 160 400 118 424" fill="none" stroke="#1d2135" stroke-width="27"/>
+<path d="M320 180 C240 210 250 310 196 336 C156 354 160 400 118 424" fill="none" stroke="#8fc4ea" stroke-width="13"/>
+</g>
+</svg>

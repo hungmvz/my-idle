@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Mũ Xích Viêm, phẩm Tốt. Khung 1024 của nhân vật.</title>
+<defs><clipPath id="b"><path d="M250 384 C232 214 316 98 452 98 C598 98 688 190 694 318 C644 300 600 298 556 306 C476 320 400 340 366 404 C330 412 286 408 250 384 Z"/></clipPath><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#d8654c"/><stop offset="0.5" stop-color="#b03c2f"/><stop offset="1.0" stop-color="#7f251f"/></linearGradient><linearGradient id="kk" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#4d3135"/><stop offset="1.0" stop-color="#36211f"/></linearGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="20"/></filter><clipPath id="tr"><path d="M0 -200 H1024 V318 H694 C644 300 600 298 556 306 C476 320 400 340 366 404 L250 384 L0 640 Z"/></clipPath></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g clip-path="url(#tr)"></g><path d="M430 112 C400 60 340 52 290 74 C316 84 320 96 316 112 C350 100 380 110 400 130 Z" fill="#b03c2f" stroke="#4a1a17" stroke-width="14" />
+<path d="M418 108 C392 76 350 68 316 76 C352 84 380 98 402 122 Z" fill="#d8654c" />
+<path d="M256 472 Q246 510 266 536 L330 522 Q314 496 330 464 Z" fill="#b03c2f" stroke="#4a1a17" stroke-width="14" />
+<path d="M268 524 L320 511" fill="none" stroke="#d9ab58" stroke-width="6" />
+<path d="M253 422 Q239 460 256 486 L326 476 Q312 448 330 418 Z" fill="url(#kk)" stroke="#4a1a17" stroke-width="14" />
+<path d="M259 474 L316 465" fill="none" stroke="#d9ab58" stroke-width="6" />
+<path d="M250 372 Q232 410 246 436 L322 430 Q310 400 330 372 Z" fill="#b03c2f" stroke="#4a1a17" stroke-width="14" />
+<path d="M250 424 L312 419" fill="none" stroke="#d9ab58" stroke-width="6" />
+<path d="M250 384 C232 214 316 98 452 98 C598 98 688 190 694 318 C644 300 600 298 556 306 C476 320 400 340 366 404 C330 412 286 408 250 384 Z" fill="url(#kk)" />
+<g clip-path="url(#b)"><path d="M700 236 C640 170 540 128 440 140 C330 156 280 250 276 400 L200 400 V60 H700 Z" fill="url(#r)" />
+<path d="M700 236 C640 170 540 128 440 140 C330 156 280 250 276 400" fill="none" stroke="#d9ab58" stroke-width="11" />
+<path d="M320 160 C370 116 440 108 500 118 C430 122 370 140 330 180 Z" fill="#ffffff" opacity=".28"/>
+</g><path d="M250 384 C232 214 316 98 452 98 C598 98 688 190 694 318 C644 300 600 298 556 306 C476 320 400 340 366 404 C330 412 286 408 250 384 Z" fill="none" stroke="#4a1a17" stroke-width="17" />
+<path d="M700 318 C640 296 596 296 550 306 C470 322 398 344 364 410" fill="none" stroke="#4a1a17" stroke-width="50" />
+<path d="M700 318 C640 296 596 296 550 306 C470 322 398 344 364 410" fill="none" stroke="#d9ab58" stroke-width="28" />
+<path d="M696 325 C640 305 596 305 552 315 C478 331 410 352 374 408" fill="none" stroke="#a87430" stroke-width="8" />
+<g transform="translate(356 372) rotate(0) scale(0.62 0.62)"><g transform="translate(-14 4) rotate(-14) scale(1 1)"></g><path d="M22 20 C-26 30 -70 6 -128 -10 C-108 -26 -92 -30 -78 -30 C-104 -56 -116 -84 -120 -118 C-84 -96 -62 -82 -46 -66 C-48 -92 -42 -112 -28 -132 C-10 -96 16 -62 28 -26 Z" fill="#d9ab58" stroke="#4a1a17" stroke-width="17.741935483870968" />
+<path d="M6 8 C-28 6 -56 -6 -84 -14 C-66 -18 -52 -16 -42 -14 C-66 -36 -84 -58 -94 -84 C-66 -66 -44 -48 -28 -32 C-30 -56 -28 -74 -22 -92 C-10 -62 6 -36 10 -14 Z" fill="#f3d79a" />
+<circle cx="4" cy="0" r="30" fill="#d9ab58" stroke="#4a1a17" stroke-width="17.741935483870968"/><circle cx="4" cy="0" r="16" fill="#e0603f" stroke="#4a1a17" stroke-width="9.67741935483871"/><circle cx="-1" cy="-5" r="5" fill="#ffd0b0"/></g><g transform="translate(606 298) rotate(0) scale(0.8 0.8)"><path d="M0 -58 C16 -36 38 -26 38 2 C36 26 18 34 0 46 C-18 34 -36 26 -38 2 C-38 -26 -16 -36 0 -58 Z" fill="#d9ab58" stroke="#4a1a17" stroke-width="15.0" />
+<path d="M0 -34 C16 -16 28 -8 26 8 C22 24 10 30 0 36 C-10 30 -22 24 -26 8 C-28 -8 -16 -16 0 -34 Z" fill="#e0603f" stroke="#4a1a17" stroke-width="6" />
+<path d="M-12 6 Q-10 -8 0 -18 Q-2 0 -4 14 Z" fill="#ffd0b0" />
+</g></g>
+</svg>

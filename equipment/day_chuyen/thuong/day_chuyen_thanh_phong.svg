@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Dây Chuyền Thanh Phong, phẩm Thường. Đeo lên người thì đầu che phần dây sau cổ. Khung 1024 của nhân vật.</title>
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="hieu_ung"><g transform="translate(412 464) scale(0.40625)"><g filter="url(#glow)" opacity="0.35"><path d="M208 386 a48 48 0 1 0 96 0 a48 48 0 1 0 -96 0 Z" fill="#8fb4c4" stroke="#8fb4c4" stroke-width="30"/>
+</g>
+</g>
+</g>
+<g transform="translate(412 464) scale(0.40625)"><path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#3a484c" stroke-width="22"/>
+<path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#b3bcc1" stroke-width="10"/>
+<path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#87929a" stroke-width="10" stroke-dasharray="1 19"/>
+<path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#d8dee1" stroke-width="4" stroke-dasharray="7 13" stroke-dashoffset="-6"/>
+<path d="M238 308 H274 L268 346 H244 Z" fill="#b3bcc1" stroke="#3a484c" stroke-width="11"/>
+<circle cx="256" cy="310" r="15" fill="#b3bcc1" stroke="#3a484c" stroke-width="10"/>
+<radialGradient id="ch" cx=".4" cy=".34" r=".75"><stop offset="0" stop-color="#c6dbe3"/><stop offset=".5" stop-color="#8fb4c4"/><stop offset="1" stop-color="#648897"/></radialGradient><circle cx="256" cy="386" r="48" fill="url(#ch)" stroke="#3a484c" stroke-width="13"/>
+<path d="M226.24 403.28 A34.56 34.56 0 0 0 288.64 395.6" fill="none" stroke="#c6dbe3" stroke-width="7" opacity=".8"/>
+<ellipse cx="239.7" cy="365.8" rx="12.5" ry="7.7" fill="#ffffff" transform="rotate(-35 239.68 365.84)"/>
+</g>
+</g>
+</svg>

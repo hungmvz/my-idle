@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Giày Thanh Phong, phẩm Tốt. Khung 1024 của nhân vật.</title>
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="hieu_ung"></g>
+<g id="sau"><g transform="translate(388 0)"><clipPath id="c1"><path d="M8 712 H76 L78 772 C98 778 116 782 126 762 C146 776 146 836 106 836 H16 C-10 836 -8 806 2 786 Z"/></clipPath><path d="M8 712 H76 L78 772 C98 778 116 782 126 762 C146 776 146 836 106 836 H16 C-10 836 -8 806 2 786 Z" fill="#4a9a8d"/>
+<g clip-path="url(#c1)"><path d="M-10 700 H22 C18 750 12 790 20 840 H-12 Z" fill="#4a9a8d" opacity=".6"/>
+<path d="M84 786 C104 794 120 794 132 782" fill="none" stroke="#6fc2b3" stroke-width="9"/>
+<path d="M18 806 C44 818 66 802 60 786 C54 774 38 780 42 791 M60 800 C78 808 92 804 104 798" fill="none" stroke="#f1f7f5" stroke-width="7"/>
+<path d="M-14 826 H150 V846 H-14 Z" fill="#f1f7f5"/>
+<path d="M-14 822 H150" fill="none" stroke="#28505a" stroke-width="6"/>
+</g>
+<path d="M8 712 H76 L78 772 C98 778 116 782 126 762 C146 776 146 836 106 836 H16 C-10 836 -8 806 2 786 Z" fill="none" stroke="#28505a" stroke-width="13"/>
+<clipPath id="c2"><path d="M0 694 Q42 706 84 694 Q92 712 86 730 Q42 744 -2 730 Q-8 712 0 694 Z"/></clipPath><path d="M0 694 Q42 706 84 694 Q92 712 86 730 Q42 744 -2 730 Q-8 712 0 694 Z" fill="#f1f7f5"/>
+<g clip-path="url(#c2)"><path d="M-6 722 Q42 734 92 722 V750 H-6 Z" fill="#bfd6d3"/>
+<path d="M-4 708 Q42 720 90 708" fill="none" stroke="#c3ced7" stroke-width="6"/>
+</g>
+<path d="M0 694 Q42 706 84 694 Q92 712 86 730 Q42 744 -2 730 Q-8 712 0 694 Z" fill="none" stroke="#28505a" stroke-width="12"/>
+</g>
+</g>
+<g id="truoc"><g transform="translate(522 0)"><clipPath id="c3"><path d="M8 712 H76 L78 772 C98 778 116 782 126 762 C146 776 146 836 106 836 H16 C-10 836 -8 806 2 786 Z"/></clipPath><path d="M8 712 H76 L78 772 C98 778 116 782 126 762 C146 776 146 836 106 836 H16 C-10 836 -8 806 2 786 Z" fill="#6fc2b3"/>
+<g clip-path="url(#c3)"><path d="M-10 700 H22 C18 750 12 790 20 840 H-12 Z" fill="#4a9a8d" opacity=".6"/>
+<path d="M84 786 C104 794 120 794 132 782" fill="none" stroke="#a2dfd3" stroke-width="9"/>
+<path d="M18 806 C44 818 66 802 60 786 C54 774 38 780 42 791 M60 800 C78 808 92 804 104 798" fill="none" stroke="#f1f7f5" stroke-width="7"/>
+<path d="M-14 826 H150 V846 H-14 Z" fill="#f1f7f5"/>
+<path d="M-14 822 H150" fill="none" stroke="#28505a" stroke-width="6"/>
+</g>
+<path d="M8 712 H76 L78 772 C98 778 116 782 126 762 C146 776 146 836 106 836 H16 C-10 836 -8 806 2 786 Z" fill="none" stroke="#28505a" stroke-width="13"/>
+<clipPath id="c4"><path d="M0 694 Q42 706 84 694 Q92 712 86 730 Q42 744 -2 730 Q-8 712 0 694 Z"/></clipPath><path d="M0 694 Q42 706 84 694 Q92 712 86 730 Q42 744 -2 730 Q-8 712 0 694 Z" fill="#f1f7f5"/>
+<g clip-path="url(#c4)"><path d="M-6 722 Q42 734 92 722 V750 H-6 Z" fill="#bfd6d3"/>
+<path d="M-4 708 Q42 720 90 708" fill="none" stroke="#c3ced7" stroke-width="6"/>
+</g>
+<path d="M0 694 Q42 706 84 694 Q92 712 86 730 Q42 744 -2 730 Q-8 712 0 694 Z" fill="none" stroke="#28505a" stroke-width="12"/>
+</g>
+</g>
+</g>
+</svg>

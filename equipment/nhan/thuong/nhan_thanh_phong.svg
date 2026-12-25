@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Nhẫn Thanh Phong, phẩm Thường. Chỉ có icon, nhân vật không có tay.</title>
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="hieu_ung"></g>
+<path fill-rule="evenodd" d="M104 312 a152 146 0 1 0 304 0 a152 146 0 1 0 -304 0 Z M148 304 a108 100 0 1 0 216 0 a108 100 0 1 0 -216 0 Z" fill="#b3bcc1"/><clipPath id="vanh"><path clip-rule="evenodd" d="M104 312 a152 146 0 1 0 304 0 a152 146 0 1 0 -304 0 Z M148 304 a108 100 0 1 0 216 0 a108 100 0 1 0 -216 0 Z"/></clipPath><g clip-path="url(#vanh)"><path d="M104 330 a152 146 0 0 0 304 0 V480 H104 Z" fill="#87929a" opacity=".0"/>
+<path d="M360 210 C420 270 420 380 330 436 C390 360 390 280 340 220 Z" fill="#87929a" opacity=".8"/>
+<path d="M148 304 a108 100 0 0 0 216 0 l12 0 a120 114 0 0 1 -240 0 Z" fill="#87929a"/>
+<path d="M128 272 C116 330 138 388 184 420" fill="none" stroke="#d8dee1" stroke-width="15"/>
+</g>
+<path d="M104 312 a152 146 0 1 0 304 0 a152 146 0 1 0 -304 0 Z" fill="none" stroke="#3a484c" stroke-width="15"/>
+<path d="M148 304 a108 100 0 1 0 216 0 a108 100 0 1 0 -216 0 Z" fill="none" stroke="#3a484c" stroke-width="13"/>
+<circle cx="256" cy="152" r="64" fill="#b3bcc1" stroke="#3a484c" stroke-width="14"/>
+<radialGradient id="ch" cx=".4" cy=".34" r=".75"><stop offset="0" stop-color="#aac8b6"/><stop offset=".5" stop-color="#77a08a"/><stop offset="1" stop-color="#4f7661"/></radialGradient><circle cx="256" cy="152" r="43" fill="url(#ch)" stroke="#3a484c" stroke-width="11"/>
+<path d="M280.1 152 L268 172.9 L244 172.9 L231.9 152 L244 131.1 L268 131.1 Z" fill="#aac8b6" opacity=".55"/>
+<path d="M280.1 152 L293.3 152 M268 172.9 L274.7 184.3 M244 172.9 L237.3 184.3 M231.9 152 L218.7 152 M244 131.1 L237.3 119.7 M268 131.1 L274.7 119.7 " fill="none" stroke="#aac8b6" stroke-width="4" opacity=".7"/>
+<ellipse cx="241.4" cy="133.1" rx="11.6" ry="6.5" fill="#ffffff" transform="rotate(-35 241.4 133.1)"/>
+</g>
+</svg>

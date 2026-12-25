@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Ngọc Bội Xích Viêm, phẩm Tốt. Khung 1024 của nhân vật.</title>
+<defs><radialGradient id="ch" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#b03c2f"/><stop offset="1" stop-color="#7f251f"/></radialGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(504 762) rotate(0) scale(0.46 0.46)"><path d="M0 -112 V-62" fill="none" stroke="#4a1a17" stroke-width="17" />
+<path d="M0 -112 V-62" fill="none" stroke="#b03c2f" stroke-width="8" />
+<path d="M-24 -84 L0 -102 L24 -84 L0 -66 Z" fill="#d9ab58" stroke="#4a1a17" stroke-width="8" />
+<path d="M-13 84 H13 L30 168 L15 160 L4 176 L-8 160 L-26 170 Z" fill="#b03c2f" stroke="#4a1a17" stroke-width="9" />
+<path d="M-5 96 L-10 146 M5 96 L10 146" fill="none" stroke="#d8654c" stroke-width="5" />
+<path d="M-17 70 H17 V92 H-17 Z" fill="#d9ab58" stroke="#4a1a17" stroke-width="8" />
+<circle cx="0" cy="0" r="60" fill="#d9ab58" stroke="#4a1a17" stroke-width="11"/><circle cx="0" cy="0" r="44" fill="url(#ch)" stroke="#4a1a17" stroke-width="7"/><path d="M-46 24 A52 52 0 0 0 40 34" fill="none" stroke="#a87430" stroke-width="7" />
+<g transform="translate(0 0) rotate(0) scale(1 1)"><path d="M0 -6 Q-22 -16 -12 -38 Q-4 -30 4 -30 Q16 -26 14 -6 Q8 -14 0 -6 Z" fill="#ffb070" />
+</g><g transform="translate(0 0) rotate(120) scale(1 1)"><path d="M0 -6 Q-22 -16 -12 -38 Q-4 -30 4 -30 Q16 -26 14 -6 Q8 -14 0 -6 Z" fill="#ffb070" />
+</g><g transform="translate(0 0) rotate(240) scale(1 1)"><path d="M0 -6 Q-22 -16 -12 -38 Q-4 -30 4 -30 Q16 -26 14 -6 Q8 -14 0 -6 Z" fill="#ffb070" />
+</g><circle cx="0" cy="0" r="11" fill="#7f251f" stroke="#4a1a17" stroke-width="5"/></g></g>
+</svg>

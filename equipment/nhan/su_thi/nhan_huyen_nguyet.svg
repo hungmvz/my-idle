@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Nhẫn Huyền Nguyệt, phẩm Sử thi. Khung 256, chỉ có icon.</title>
+<defs><filter id="g5" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter><filter id="g9" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter><filter id="g16" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g filter="url(#g16)" opacity="0.8"><path d="M84 88 a44 44 0 1 0 88 0 a44 44 0 1 0 -88 0 Z" fill="#8a5cff" stroke="#8a5cff" stroke-width="20"/>
+</g>
+<path d="M56 166 a72 66 0 1 0 144 0 a72 66 0 1 0 -144 0 Z M80 164 a48 42 0 1 0 96 0 a48 42 0 1 0 -96 0 Z" fill="#e2dcf8" stroke="#251a5c" stroke-width="11" fill-rule="evenodd"/>
+<path d="M68 168 A60 54 0 0 0 188 168" fill="none" stroke="#a294dc" stroke-width="13"/>
+<path d="M66 152 A62 58 0 0 1 84 122" fill="none" stroke="#ffffff" stroke-width="6"/>
+<g transform="translate(82 194) scale(0.72)">
+<path d="M-6 -7 H6 M-6 0 H-2 M2 0 H6 M-6 7 H6" fill="none" stroke="#251a5c" stroke-width="4"/>
+</g>
+<g transform="translate(104 212) scale(0.72)">
+<path d="M-6 -4 L0 -8 L6 -4 M-6 3 L0 -1 L6 3 M0 7 V8" fill="none" stroke="#251a5c" stroke-width="4"/>
+</g>
+<g transform="translate(128 219) scale(0.72)">
+<path d="M-6 -6 Q0 -10 6 -6 M0 -7 V8 M-6 2 Q0 6 6 2" fill="none" stroke="#251a5c" stroke-width="4"/>
+</g>
+<g transform="translate(152 212) scale(0.72)">
+<path d="M0 -8 L7 0 L0 8 L-7 0 Z M0 -1 V1" fill="none" stroke="#251a5c" stroke-width="4"/>
+</g>
+<g transform="translate(174 194) scale(0.72)">
+<path d="M-6 -7 H-2 M2 -7 H6 M-6 0 H6 M-6 7 H-2 M2 7 H6" fill="none" stroke="#251a5c" stroke-width="4"/>
+</g>
+<g filter="url(#g5)" opacity=".8"><g transform="translate(82 194) scale(0.72)">
+<path d="M-6 -7 H6 M-6 0 H-2 M2 0 H6 M-6 7 H6" fill="none" stroke="#eadfff" stroke-width="6"/>
+</g>
+<g transform="translate(104 212) scale(0.72)">
+<path d="M-6 -4 L0 -8 L6 -4 M-6 3 L0 -1 L6 3 M0 7 V8" fill="none" stroke="#eadfff" stroke-width="6"/>
+</g>
+<g transform="translate(128 219) scale(0.72)">
+<path d="M-6 -6 Q0 -10 6 -6 M0 -7 V8 M-6 2 Q0 6 6 2" fill="none" stroke="#eadfff" stroke-width="6"/>
+</g>
+<g transform="translate(152 212) scale(0.72)">
+<path d="M0 -8 L7 0 L0 8 L-7 0 Z M0 -1 V1" fill="none" stroke="#eadfff" stroke-width="6"/>
+</g>
+<g transform="translate(174 194) scale(0.72)">
+<path d="M-6 -7 H-2 M2 -7 H6 M-6 0 H6 M-6 7 H-2 M2 7 H6" fill="none" stroke="#eadfff" stroke-width="6"/>
+</g>
+</g><g transform="translate(82 194) scale(0.72)">
+<path d="M-6 -7 H6 M-6 0 H-2 M2 0 H6 M-6 7 H6" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+<g transform="translate(104 212) scale(0.72)">
+<path d="M-6 -4 L0 -8 L6 -4 M-6 3 L0 -1 L6 3 M0 7 V8" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+<g transform="translate(128 219) scale(0.72)">
+<path d="M-6 -6 Q0 -10 6 -6 M0 -7 V8 M-6 2 Q0 6 6 2" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+<g transform="translate(152 212) scale(0.72)">
+<path d="M0 -8 L7 0 L0 8 L-7 0 Z M0 -1 V1" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+<g transform="translate(174 194) scale(0.72)">
+<path d="M-6 -7 H-2 M2 -7 H6 M-6 0 H6 M-6 7 H-2 M2 7 H6" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+<path d="M92 122 Q128 104 164 122 L156 138 Q128 126 100 138 Z" fill="#e2dcf8" stroke="#251a5c" stroke-width="9"/>
+<path d="M62 130 L72 116 L82 130 L72 144 Z" fill="#9a5bff" stroke="#251a5c" stroke-width="6"/>
+<path d="M67.5 129.3 L72 121.3 L76.5 129.3 Z" fill="#eadfff"/>
+<path d="M174 130 L184 116 L194 130 L184 144 Z" fill="#9a5bff" stroke="#251a5c" stroke-width="6"/>
+<path d="M179.5 129.3 L184 121.3 L188.5 129.3 Z" fill="#eadfff"/>
+<g filter="url(#g9)" opacity="0.6"><path d="M84 88 a44 44 0 1 0 88 0 a44 44 0 1 0 -88 0 Z" fill="#eadfff"/>
+</g>
+<g transform="translate(128 88) rotate(-18)">
+<path d="M-41.6 -31.2 A52.0 52.0 0 1 0 41.6 -31.2 A42.1 42.1 0 1 1 -41.6 -31.2 Z" fill="#e2dcf8" stroke="#251a5c" stroke-width="16"/>
+</g>
+<g transform="translate(128 88) rotate(-18)">
+<path d="M-40.8 -30.6 A51.0 51.0 0 1 0 40.8 -30.6 A41.3 41.3 0 1 1 -40.8 -30.6 Z" fill="#e2dcf8"/>
+</g>
+<g transform="translate(128 89) rotate(-18)">
+<path d="M-33.6 -25.2 A42.0 42.0 0 1 0 33.6 -25.2 A34.0 34.0 0 1 1 -33.6 -25.2 Z" fill="#9a5bff" stroke="#251a5c" stroke-width="5"/>
+<path d="M-23.1 26.0 A35.3 35.3 0 0 0 31.1 13.4" fill="none" stroke="#5632b4" stroke-width="6.3"/>
+<path d="M-37.0 -2.1 A36.5 36.5 0 0 0 -26.0 24.4" fill="none" stroke="#eadfff" stroke-width="5.04"/>
+</g>
+<path d="M132 50 Q135.8 70.2 150.0 74 Q135.8 77.8 132 98 Q128.2 77.8 114.0 74 Q128.2 70.2 132 50 Z" fill="#fff" stroke="#251a5c" stroke-width="6"/>
+<path d="M34 39 Q36.1 49.9 43.8 52 Q36.1 54.1 34 65 Q31.9 54.1 24.2 52 Q31.9 49.9 34 39 Z" fill="#e4d9ff" stroke="#a294dc" stroke-width="3"/>
+<path d="M222 32 Q224.2 43.8 232.5 46 Q224.2 48.2 222 60 Q219.8 48.2 211.5 46 Q219.8 43.8 222 32 Z" fill="#e4d9ff" stroke="#a294dc" stroke-width="3"/>
+<path d="M216 140 Q217.6 148.4 223.5 150 Q217.6 151.6 216 160 Q214.4 151.6 208.5 150 Q214.4 148.4 216 140 Z" fill="#e4d9ff" stroke="#a294dc" stroke-width="3"/>
+</g>
+</svg>

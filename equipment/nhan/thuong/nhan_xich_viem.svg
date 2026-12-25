@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Nhẫn Xích Viêm, phẩm Thường. Chỉ có icon.</title>
+<defs><linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#e2d8c6"/><stop offset="1.0" stop-color="#978873"/></linearGradient><radialGradient id="ch" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#dcb2a6"/><stop offset="1" stop-color="#8d6361"/></radialGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path fill-rule="evenodd" fill="url(#v)" stroke="#4a3c3e" stroke-width="10" d="M52 164 a76 62 0 1 0 152 0 a76 62 0 1 0 -152 0 Z M82 168 a46 34 0 1 0 92 0 a46 34 0 1 0 -92 0 Z"/><path d="M62 176 Q72 206 104 216" fill="none" stroke="#e2d8c6" stroke-width="6" />
+<path d="M194 176 Q184 206 152 216" fill="none" stroke="#978873" stroke-width="6" />
+<circle cx="128" cy="96" r="34" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="10"/><circle cx="128" cy="96" r="20" fill="url(#ch)" stroke="#4a3c3e" stroke-width="7"/><circle cx="121" cy="89" r="5" fill="#ecd6d0"/></g>
+</svg>

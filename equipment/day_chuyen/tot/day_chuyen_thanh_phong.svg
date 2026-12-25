@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Dây Chuyền Thanh Phong, phẩm Tốt. Đeo lên người thì đầu che phần dây sau cổ. Khung 1024 của nhân vật.</title>
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="hieu_ung"><g transform="translate(412 464) scale(0.40625)"><g filter="url(#glow)" opacity="0.5"><path d="M204 386 a52 52 0 1 0 104 0 a52 52 0 1 0 -104 0 Z" fill="#7cc6e6" stroke="#7cc6e6" stroke-width="33"/>
+</g>
+</g>
+</g>
+<g transform="translate(412 464) scale(0.40625)"><path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#28505a" stroke-width="22"/>
+<path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#c3ced7" stroke-width="10"/>
+<path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#8fa0ae" stroke-width="10" stroke-dasharray="1 19"/>
+<path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#eaf0f4" stroke-width="4" stroke-dasharray="7 13" stroke-dashoffset="-6"/>
+<path d="M256 308 C219.6 314 182 360.0 186 392 C190 422.4 230.0 454 256 456 L256 432 C219.6 432 204 386 256 334 Z" fill="#c3ced7" stroke="#28505a" stroke-width="11"/>
+<g transform="matrix(-1 0 0 1 512 0)"><path d="M256 308 C219.6 314 182 360.0 186 392 C190 422.4 230.0 454 256 456 L256 432 C219.6 432 204 386 256 334 Z" fill="#c3ced7" stroke="#28505a" stroke-width="11"/>
+</g>
+<path d="M238 308 H274 L268 342 H244 Z" fill="#c3ced7" stroke="#28505a" stroke-width="11"/>
+<circle cx="256" cy="310" r="15" fill="#c3ced7" stroke="#28505a" stroke-width="10"/>
+<radialGradient id="ch" cx=".4" cy=".34" r=".75"><stop offset="0" stop-color="#c9ebf8"/><stop offset=".5" stop-color="#7cc6e6"/><stop offset="1" stop-color="#4590b4"/></radialGradient><circle cx="256" cy="386" r="52" fill="url(#ch)" stroke="#28505a" stroke-width="13"/>
+<path d="M223.76 404.72 A37.44 37.44 0 0 0 291.36 396.4" fill="none" stroke="#c9ebf8" stroke-width="7" opacity=".8"/>
+<ellipse cx="238.3" cy="364.2" rx="13.5" ry="8.3" fill="#ffffff" transform="rotate(-35 238.32 364.16)"/>
+</g>
+</g>
+</svg>

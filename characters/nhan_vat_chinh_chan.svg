@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <title>Nhân vật chính, lớp bàn chân trần, nằm trên lớp bóng. Khung 1024 dùng chung với mọi lớp nhân vật.</title>
-
-  <!-- Mũi chân hướng sang phải; chân sau tối hơn một chút. Hai nhóm sau / truoc: trận đấu tách ra để bước (engine/battle_view.js) -->
-  <g stroke="#161616" stroke-width="22" stroke-linejoin="round">
-    <g id="sau"><rect x="394" y="780" width="100" height="56" rx="26" fill="#d99a7c"/></g>
-    <g id="truoc"><rect x="528" y="780" width="106" height="56" rx="26" fill="#eeac8c"/></g>
-  </g>
+  <title>Nhân vật chính, lớp giày vải khi ô Giày để trống. Hai nhóm sau / truoc: trận đấu tách ra để bước (engine/battle_view.js). Khung 1024 dùng chung với mọi lớp nhân vật.</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="sau">
+<path d="M402 782 H460 Q494 790 494 814 Q494 836 474 836 H412 Q394 836 394 812Z" fill="#303a57" stroke="#1d2135" stroke-width="17"/>
+<path d="M408 827 H480" fill="none" stroke="#efe6d6" stroke-width="9"/>
+</g>
+<g id="truoc">
+<path d="M536 782 H600 Q634 790 634 814 Q634 836 614 836 H546 Q528 836 528 812Z" fill="#3f4c6e" stroke="#1d2135" stroke-width="17"/>
+<path d="M542 827 H620" fill="none" stroke="#efe6d6" stroke-width="9"/>
+</g>
+</g>
 </svg>
