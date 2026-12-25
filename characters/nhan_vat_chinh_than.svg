@@ -25,7 +25,7 @@
       <circle cx="414" cy="672" r="6" fill="#cfdbe8"/>
 <circle cx="456" cy="678" r="6" fill="#cfdbe8"/>
 </g>
-<path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none" stroke="#1d2135" stroke-width="18"/>
+<path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none" stroke="#15161e" stroke-width="18"/>
 <path d="M508 654 h62 v46 h-62Z" fill="#cfdbe8" stroke="#1d2135" stroke-width="12"/>
 <path d="M524 668 h30 v18 h-30Z" fill="#3f9be0" stroke="#1d2135" stroke-width="7"/>
 </g>
