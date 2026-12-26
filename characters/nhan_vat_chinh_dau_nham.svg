@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <title>Nhân vật chính, lớp đầu nhắm mắt khi không đội mũ, hiện lúc nhân vật ngã. Khung 1024 dùng chung với mọi lớp nhân vật.</title>
+  <title>Nhân vật chính, lớp đầu nhắm mắt, hiện lúc nhân vật ngã. Khung 1024 dùng chung với mọi lớp nhân vật.</title>
 <defs>
 <clipPath id="bf">
 <path d="M322 370 C322 260 380 166 470 166 A204 204 0 0 1 674 370 C673 394 666 410 663 424 C671 448 670 474 653 500 C640 522 624 542 605 556 C586 571 560 579 533 572 C479 557 423 531 382 484 C362 466 346 440 336 414 C325 400 322 386 322 370Z"/>
@@ -152,12 +152,5 @@
 <path d="M623 270 C632 271 639 270 644 267 C637 256 630 257 623 270Z" fill="#785a61"/>
 </g>
 <path d="M598 314 C604 288 622 262 646 248 C660 268 666 298 658 328 C652 356 640 378 620 394 C648 392 668 378 679 356 C684 384 698 404 721 414 C711 392 709 372 712 350 C731 356 752 352 770 337 C742 331 728 308 720 282 C712 232 700 190 682 172 C672 162 660 162 650 171 C622 194 602 246 598 306Z" fill="none" stroke="#24161c" stroke-width="11"/>
-<g transform="translate(-4 -4) rotate(-46 396 134)">
-<path d="M322 132 L476 132" fill="none" stroke="#1d2135" stroke-width="24"/>
-<path d="M322 132 L476 132" fill="none" stroke="#cfdbe8" stroke-width="10"/>
-<path d="M352 158 L344 104 L372 118 L396 78 L420 118 L448 104 L440 158 Q396 170 352 158Z" fill="#cfdbe8" stroke="#1d2135" stroke-width="13"/>
-<path d="M356 152 L352 132 Q396 146 440 132 L436 152 Q396 162 356 152Z" fill="#93a9c2"/>
-<circle cx="396" cy="126" r="13" fill="#3f9be0" stroke="#1d2135" stroke-width="8"/>
-</g>
 </g>
 </svg>
