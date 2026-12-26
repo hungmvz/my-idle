@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
 <title>Dây Chuyền Thanh Phong, phẩm Truyền thuyết. Đeo lên người thì đầu che phần dây sau cổ. Khung 1024 của nhân vật.</title>
 <defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter></defs>
-<g stroke-linejoin="round" stroke-linecap="round">
+<g stroke-linejoin="round" stroke-linecap="round" transform="translate(38 0)">
 <g id="hieu_ung"><g transform="translate(412 464) scale(0.40625)"><g filter="url(#glow)" opacity="0.9"><path d="M196 376 a60 60 0 1 0 120 0 a60 60 0 1 0 -120 0 Z" fill="#ffc23d" stroke="#ffc23d" stroke-width="54"/>
 </g>
 <g filter="url(#glow)" opacity=".55"><path d="M256 318 C176 304 104 220 112 124 C118 62 184 34 256 34 C328 34 394 62 400 124 C408 220 336 304 256 318" fill="none" stroke="#ffc23d" stroke-width="16"/>

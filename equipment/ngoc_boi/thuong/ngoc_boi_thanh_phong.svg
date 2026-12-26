@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
 <title>Ngọc Bội Thanh Phong, phẩm Thường. Đeo ở đai lưng. Khung 1024 của nhân vật.</title>
 <defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter></defs>
-<g stroke-linejoin="round" stroke-linecap="round">
+<g stroke-linejoin="round" stroke-linecap="round" transform="translate(62 0)">
 <g id="hieu_ung"></g>
 <g transform="translate(352 700) scale(0.2734375)"><path d="M256 112 C226 88 226 34 256 22 C286 34 286 88 256 112" fill="none" stroke="#3a484c" stroke-width="20"/>
 <path d="M256 112 C226 88 226 34 256 22 C286 34 286 88 256 112" fill="none" stroke="#e6ebe9" stroke-width="9"/>
