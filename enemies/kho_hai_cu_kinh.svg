@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Khổ Hải Cự Kình (Yêu thú, Tinh nhuệ): Chapter 101. Sinh bằng specs/mockup/ve_100_chapter/ke_thu.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M740 620 C800 600 820 540 800 480 C850 470 880 500 890 540 C910 500 950 480 990 500 C980 580 930 640 850 660 L760 730 Z" fill="#325585" /><path d="M150 600 C150 430 290 340 470 344 C660 350 800 470 810 640 C780 770 640 820 470 820 C280 820 150 750 150 600 Z" fill="#4676b9" /><path d="M160 650 C330 700 560 710 720 640 C690 770 580 820 470 820 C290 820 176 760 160 650 Z" fill="#afc1d9" stroke="none"/><path d="M270 720 V776 M350 736 V800 M430 742 V808 M510 738 V804" fill="none" stroke="#325585" stroke-width="12"/><path d="M150 600 C150 430 290 340 470 344 C660 350 800 470 810 640 C780 770 640 820 470 820 C280 820 150 750 150 600 Z" fill="none" /><path d="M560 690 C620 690 690 740 700 810 C640 830 570 800 530 740 Z" fill="#325585" /><path d="M160 646 Q230 690 330 676" fill="none" stroke="#161616" stroke-width="13"/><path d="M470 330 C470 270 430 240 380 236 M470 300 C480 250 520 226 566 236" fill="none" stroke="#161616" stroke-width="59"/><path d="M470 330 C470 270 430 240 380 236 M470 300 C480 250 520 226 566 236" fill="none" stroke="#54bfd4" stroke-width="15"/><rect x="316" y="520" width="38" height="72" rx="19" fill="#161616" stroke="none"/><rect x="226" y="520" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M214 492 l56 20 M310 512 l56 -20" fill="none" stroke-width="20"/><path d="M560 430 q30 -14 58 6 M610 500 q30 -12 54 10" fill="none" stroke="#afc1d9" stroke-width="13"/>
+  </g>
+</svg>
