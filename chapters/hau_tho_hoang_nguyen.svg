@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 52, Hậu Thổ Hoang Nguyên. Sinh bằng specs/mockup/ve_100_chapter/sa_ban.mjs -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#7a5230" stroke-width="3.5"/>
+  <ellipse cx="36" cy="154" rx="6" ry="3" fill="#9c7040" stroke="none"/><ellipse cx="84" cy="168" rx="6" ry="3" fill="#9c7040" stroke="none"/><ellipse cx="140" cy="155" rx="6" ry="3" fill="#9c7040" stroke="none"/><ellipse cx="196" cy="169" rx="6" ry="3" fill="#9c7040" stroke="none"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#c49a5a" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#e4c78a"/>
+  <g><g transform="translate(50 88)"><path d="M-42 0 L-13.44 -34.56 L0 -48 L16.8 -28.799999999999997 L42 0 Z" fill="#c08a4a" /><path d="M0 -48 L16.8 -28.799999999999997 L42 0 H6.72 L-1.68 -24 Z" fill="#9e6f37" stroke="none"/><path d="M-42 0 L-13.44 -34.56 L0 -48 L16.8 -28.799999999999997 L42 0" fill="none" /></g>
+  <g transform="translate(192 88)"><path d="M-40 0 L-12.8 -30.24 L0 -42 L16 -25.2 L40 0 Z" fill="#c08a4a" /><path d="M0 -42 L16 -25.2 L40 0 H6.4 L-1.6 -21 Z" fill="#9e6f37" stroke="none"/><path d="M-40 0 L-12.8 -30.24 L0 -42 L16 -25.2 L40 0" fill="none" /></g>
+  <g transform="translate(120 98) scale(1.25)"><path d="M-30 0 V-14 Q-26 -26 -14 -28 H14 Q26 -26 30 -14 V0 Z" fill="#b8905a" /><path d="M-16 -28 L-18 -52 L-8 -62 H8 L18 -52 L16 -28 Z" fill="#b8905a" /><path d="M4 -62 H8 L18 -52 L16 -28 H8 Z" fill="#997442" stroke="none"/><path d="M-16 -28 L-18 -52 L-8 -62 H8 L18 -52 L16 -28 Z" fill="none" /><circle cx="-7" cy="-45" r="3" fill="#8fd06a" stroke="none"/><circle cx="6" cy="-45" r="3" fill="#8fd06a" stroke="none"/><path d="M-7 -36 H7" fill="none" stroke="#161616" stroke-width="2.4"/></g></g>
+  <g transform="translate(60 126) scale(0.9)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#a8825a" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#6b4c2c" stroke-width="2"/></g>
+  <g transform="translate(180 126) scale(0.9)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#a8825a" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#6b4c2c" stroke-width="2"/></g>
+  <g transform="translate(90 128) scale(0.8)"><path d="M-12 0 L-9 -9 L1 -13 L10 -8 L13 0 Z" fill="#a8825a" stroke-width="2.2"/></g>
+  <g transform="translate(150 129) scale(0.9)"><path d="M-12 0 L-9 -9 L1 -13 L10 -8 L13 0 Z" fill="#a8825a" stroke-width="2.2"/></g>
+  <g transform="translate(204 128) scale(0.8)"><path d="M0 0 V-16" fill="none" stroke="#161616" stroke-width="4"/><path d="M0 0 V-16" fill="none" stroke="#4f8f4a" stroke-width="1.8"/><ellipse cx="0" cy="-6" rx="4" ry="6" fill="#6fae4a" stroke-width="1.8" transform="translate(0 -20) rotate(0)"/><ellipse cx="0" cy="-6" rx="4" ry="6" fill="#6fae4a" stroke-width="1.8" transform="translate(0 -20) rotate(72)"/><ellipse cx="0" cy="-6" rx="4" ry="6" fill="#6fae4a" stroke-width="1.8" transform="translate(0 -20) rotate(144)"/><ellipse cx="0" cy="-6" rx="4" ry="6" fill="#6fae4a" stroke-width="1.8" transform="translate(0 -20) rotate(216)"/><ellipse cx="0" cy="-6" rx="4" ry="6" fill="#6fae4a" stroke-width="1.8" transform="translate(0 -20) rotate(288)"/><circle cx="0" cy="-20" r="2.8" fill="#ffe27a" stroke-width="1.4"/></g>
+  </g>
+</svg>

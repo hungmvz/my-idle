@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Xích Vũ Hỏa Xà (Độc vật, Thường): Chapter 57. Sinh bằng specs/mockup/ve_100_chapter/ke_thu.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="260" ry="40" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M690 770 C760 770 800 760 846 724 C838 772 792 812 700 818 Z" fill="#a85b4f"/>
+    <ellipse cx="520" cy="775" rx="210" ry="62" fill="#a85b4f"/>
+    <path d="M340 790 Q520 846 700 790" fill="none" stroke="#e3cd8a" stroke-width="16"/>
+    <path d="M620 700 C690 600 610 520 470 500" fill="none" stroke-width="140"/>
+    <path d="M620 700 C690 600 610 520 470 500" fill="none" stroke="#a85b4f" stroke-width="96"/>
+    <ellipse cx="540" cy="705" rx="165" ry="55" fill="#a85b4f"/>
+    <path d="M396 716 Q540 762 684 716" fill="none" stroke="#e3cd8a" stroke-width="14"/>
+    <g fill="#a8945a" stroke-width="7">
+      <circle cx="400" cy="768" r="14"/><circle cx="560" cy="790" r="13"/><circle cx="660" cy="770" r="12"/>
+      <circle cx="470" cy="690" r="13"/><circle cx="610" cy="692" r="12"/>
+      <circle cx="640" cy="600" r="13"/><circle cx="580" cy="530" r="12"/>
+    </g>
+    <ellipse cx="400" cy="440" rx="165" ry="125" fill="#a85b4f"/>
+    <path d="M396 352 L420 376 L396 400 L372 376 Z" fill="#a8945a" stroke-width="8"/>
+    <path d="M250 500 L190 506 M190 506 L160 488 M190 506 L164 528" fill="none" stroke-width="22"/>
+    <path d="M250 500 L190 506 M190 506 L160 488 M190 506 L164 528" fill="none" stroke="#d2ac3b" stroke-width="9"/>
+    <path d="M244 498 Q300 520 352 506" fill="none" stroke-width="10"/>
+    <rect x="334" y="400" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <rect x="258" y="400" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <path d="M248 378 L300 394 M330 394 L382 378" fill="none" stroke-width="16"/>
+  <g transform="translate(400 359) scale(0.9593023255813954)"><path d="M-80 30 C-110 -30 -70 -60 -76 -110 C-40 -90 -36 -60 -30 -50 C-20 -90 0 -120 10 -150 C40 -110 36 -70 40 -50 C56 -60 66 -80 70 -100 C100 -50 100 0 80 30 Q0 0 -80 30 Z" fill="#f0642c" /><path d="M-40 18 C-50 -10 -20 -30 -4 -70 C20 -40 46 -10 36 16 Q0 4 -40 18 Z" fill="#ffd84a" stroke="none"/></g>
+</g>
+</svg>

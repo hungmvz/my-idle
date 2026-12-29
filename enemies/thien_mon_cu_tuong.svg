@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thiên Môn Cự Tượng (Yêu thú, Tinh nhuệ): Chapter 44. Sinh bằng specs/mockup/ve_100_chapter/ke_thu.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M800 560 C850 590 850 660 836 700" fill="none" stroke="#161616" stroke-width="40"/><rect x="430" y="700" width="100" height="136" rx="30" fill="#9d885e"/><rect x="690" y="700" width="100" height="136" rx="30" fill="#9d885e"/><ellipse cx="620" cy="600" rx="212" ry="160" fill="#c2b59a"/><rect x="490" y="706" width="110" height="132" rx="34" fill="#c2b59a"/><rect x="730" y="706" width="106" height="132" rx="34" fill="#c2b59a"/><path d="M470 480 Q640 420 800 490 L812 610 Q640 560 480 620 Z" fill="#d45454" /><path d="M480 560 Q640 510 806 566" fill="none" stroke="#e8c95c" stroke-width="14"/><path d="M470 280 C600 220 700 320 660 460 C630 560 540 580 470 520 Z" fill="#9d885e" /><circle cx="380" cy="410" r="176" fill="#c2b59a" /><path d="M222 380 Q290 340 330 384 Q390 340 432 392 L424 470 L236 472 Z" fill="#f3f1ed" stroke="none"/><path d="M270 500 C210 540 220 660 200 720 C190 760 150 760 130 730" fill="none" stroke="#161616" stroke-width="104"/><path d="M270 500 C210 540 220 660 200 720 C190 760 150 760 130 730" fill="none" stroke="#c2b59a" stroke-width="60"/><path d="M330 540 C300 600 250 620 190 600 C250 590 270 560 280 520 Z" fill="#fff8e8" /><path d="M206 610 l54 14 M196 660 l50 10" fill="none" stroke="#9d885e" stroke-width="12"/><rect x="352" y="380" width="38" height="72" rx="19" fill="#161616" stroke="none"/><rect x="262" y="380" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M250 352 l56 20 M346 372 l56 -20" fill="none" stroke-width="20"/>
+  <g transform="translate(380 258) scale(1.0232558139534884)"><path d="M-86 26 L-96 -52 L-48 -18 L0 -76 L48 -18 L96 -52 L86 26 Q0 -2 -86 26 Z" fill="#e8c95c" /><circle cx="0" cy="-8" r="13" fill="#c9372f" stroke-width="9"/></g>
+</g>
+</svg>

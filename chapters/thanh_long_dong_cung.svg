@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 56, Thanh Long Đông Cung. Sinh bằng specs/mockup/ve_100_chapter/sa_ban.mjs -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#1f5a50" stroke-width="3.5"/>
+  <path d="M14 156 q9 -6 18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t16 0 M14 168 q9 -6 18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t16 0" fill="none" stroke="#5fc0a0" stroke-width="2"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#4fa08a" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#8fd0b0"/>
+  <g><g transform="translate(40 86)"><path d="M-32 0 L-10.24 -34.56 L0 -48 L12.8 -28.799999999999997 L32 0 Z" fill="#3f8a7a" /><path d="M0 -48 L12.8 -28.799999999999997 L32 0 H5.12 L-1.28 -24 Z" fill="#326e62" stroke="none"/><path d="M-32 0 L-10.24 -34.56 L0 -48 L12.8 -28.799999999999997 L32 0" fill="none" /></g>
+  <g transform="translate(204 86)"><path d="M-32 0 L-10.24 -34.56 L0 -48 L12.8 -28.799999999999997 L32 0 Z" fill="#3f8a7a" /><path d="M0 -48 L12.8 -28.799999999999997 L32 0 H5.12 L-1.28 -24 Z" fill="#326e62" stroke="none"/><path d="M-32 0 L-10.24 -34.56 L0 -48 L12.8 -28.799999999999997 L32 0" fill="none" /></g>
+  <g transform="translate(120 84) scale(0.95)"><path d="M-30 0 V-48 H-21 V0 Z M21 0 V-48 H30 V0 Z" fill="#e8c050" /><path d="M-38 -34 H38 V-42 H-38 Z" fill="#e8c050" /><path d="M-46 -48 Q-34 -52 -30 -62 H30 Q34 -52 46 -48 Q0 -55 -46 -48 Z" fill="#2f9c86" /><path d="M-11 -42 H11 V-52 H-11 Z" fill="#184e43" stroke-width="2"/></g>
+  <g transform="translate(120 102) scale(1.25)"><path d="M-46 -4 C-40 -40 -8 -30 0 -14 C8 4 40 0 40 -26 C40 -48 22 -56 8 -54" fill="none" stroke="#161616" stroke-width="21"/><path d="M-46 -4 C-40 -40 -8 -30 0 -14 C8 4 40 0 40 -26 C40 -48 22 -56 8 -54" fill="none" stroke="#2f9c86" stroke-width="14.5"/><path d="M12 -66 L22 -78 L22 -66 L34 -72 L28 -60 Z" fill="#8fe0b0" stroke-width="2.2"/><path d="M22 -64 C8 -70 -4 -64 -20 -56 C-26 -52 -20 -44 -12 -44 C2 -42 18 -42 22 -48 Z" fill="#2f9c86" /><circle cx="4" cy="-58" r="2.6" fill="#fff" stroke-width="1.4"/><path d="M-18 -49 H-2 M-16 -44 q-8 4 -6 12" fill="none" stroke="#161616" stroke-width="1.8"/></g></g>
+  <g transform="translate(66 124) scale(0.7)"><ellipse cx="0" cy="0" rx="44" ry="10.559999999999999" fill="#5fb8d8" /><path d="M-22 -1 h15.399999999999999 M4.4 3 h17.6" fill="none" stroke="#b7dfed" stroke-width="1.8"/></g>
+  <g transform="translate(34 126) scale(0.7)"><path d="M-3 0 L-2 -18 H3 L4 0 Z" fill="#7a5230" /><path d="M-16 -18 C-24 -28 -14 -42 -4 -40 C4 -48 20 -40 17 -30 C24 -22 14 -14 6 -17 C-2 -12 -12 -13 -16 -18 Z" fill="#5fc09a" /><path d="M-10 -30 q5 -5 10 -2" fill="none" stroke="#9dd8c1" stroke-width="2"/></g>
+  <g transform="translate(176 127) scale(0.7)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#8d97a2" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#e8c050" stroke-width="2"/></g>
+  <g transform="translate(206 126) scale(0.8)"><path d="M-3 0 L-2 -18 H3 L4 0 Z" fill="#7a5230" /><path d="M-16 -18 C-24 -28 -14 -42 -4 -40 C4 -48 20 -40 17 -30 C24 -22 14 -14 6 -17 C-2 -12 -12 -13 -16 -18 Z" fill="#5fc09a" /><path d="M-10 -30 q5 -5 10 -2" fill="none" stroke="#9dd8c1" stroke-width="2"/></g>
+  </g>
+</svg>

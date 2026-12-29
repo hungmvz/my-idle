@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Vũ khí của Phong Đô Đại Đế</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-16" width="560" height="32" rx="14" fill="#266056" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#bd7aff" stroke-width="10"/>
+    <path d="M430 0 m-74 0 a74 74 0 1 0 148 0 a74 74 0 1 0 -148 0" fill="none" stroke="#161616" stroke-width="58"/>
+    <path d="M430 0 m-74 0 a74 74 0 1 0 148 0 a74 74 0 1 0 -148 0" fill="none" stroke="#bd7aff" stroke-width="16"/>
+    <circle cx="430" cy="0" r="30" fill="#8fe0d3" stroke-width="16"/>
+    <path d="M430 -122 L438 -100 L460 -92 L438 -84 L430 -62 L422 -84 L400 -92 L422 -100 Z" fill="#bd7aff" stroke-width="9"/>
+    <path d="M430 62 L438 84 L460 92 L438 100 L430 122 L422 100 L400 92 L422 84 Z" fill="#bd7aff" stroke-width="9"/>
+  </g>
+</svg>

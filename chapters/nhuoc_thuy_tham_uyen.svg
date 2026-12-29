@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 50, Nhược Thủy Thâm Uyên. Sinh bằng specs/mockup/ve_100_chapter/sa_ban.mjs -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#12304f" stroke-width="3.5"/>
+  <path d="M14 156 q9 -6 18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t16 0 M14 168 q9 -6 18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t16 0" fill="none" stroke="#4f9cc4" stroke-width="2"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#26567f" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#2f6f9c"/>
+  <g><g transform="translate(46 90) scale(1.2)"><path d="M-34 0 C-34 -30 -14 -44 8 -38 C20 -34 20 -20 10 -20 C4 -24 -4 -20 -2 -10 C0 -2 14 0 34 0 Z" fill="#2f78a8" /><path d="M-24 -4 C-24 -22 -10 -32 4 -31" fill="none" stroke="#e6f6fd" stroke-width="3"/></g>
+  <g transform="translate(200 90)"><path d="M-34 0 C-34 -30 -14 -44 8 -38 C20 -34 20 -20 10 -20 C4 -24 -4 -20 -2 -10 C0 -2 14 0 34 0 Z" fill="#2f78a8" /><path d="M-24 -4 C-24 -22 -10 -32 4 -31" fill="none" stroke="#e6f6fd" stroke-width="3"/></g>
+  <g transform="translate(120 92) scale(1.1)"><path d="M-34 0 V-26 H34 V0 Z" fill="#a8d8e8" /><path d="M-28.5 0 V-26 H-23.5 V0 Z" fill="#26406a" stroke-width="1.8"/><path d="M-15.5 0 V-26 H-10.5 V0 Z" fill="#26406a" stroke-width="1.8"/><path d="M10.5 0 V-26 H15.5 V0 Z" fill="#26406a" stroke-width="1.8"/><path d="M23.5 0 V-26 H28.5 V0 Z" fill="#26406a" stroke-width="1.8"/><path d="M-7 0 V-17 Q0 -23 7 -17 V0 Z" fill="#0f1a2a" /><path d="M-46 -24 Q-36 -30 -28 -42 H28 Q36 -30 46 -24 Q0 -30 -46 -24 Z" fill="#26406a" /><path d="M-18 -40 V-51 H18 V-40 Z" fill="#a8d8e8" /><path d="M-30 -49 Q-22 -54 -15 -66 H15 Q22 -54 30 -49 Q0 -54 -30 -49 Z" fill="#26406a" /><path d="M-15 -66 L-12 -71 H12 L15 -66 Z" fill="#e8c050" stroke-width="2"/></g></g>
+  <g transform="translate(120 116) scale(1.15)"><ellipse cx="0" cy="0" rx="60" ry="17" fill="#3f94c4" /><ellipse cx="0" cy="1" rx="44" ry="12" fill="#2e6f95" stroke-width="2"/><ellipse cx="0" cy="2" rx="27" ry="7.5" fill="#1e4a63" stroke-width="2"/><ellipse cx="0" cy="3" rx="11" ry="3" fill="#161616" stroke="none"/><path d="M-50 -4 Q-20 -14 20 -11 M-30 8 Q10 13 36 4" fill="none" stroke="#b6d6e9" stroke-width="2"/></g>
+  <g transform="translate(36 126) scale(0.7)"><path d="M-13 0 L-17 -14 L-11 -22 L-4 -12 L-4 0 Z M5 0 L6 -13 L13 -21 L18 -11 L14 0 Z" fill="#7fd8f0" stroke-width="2.2"/><path d="M-7 0 L-8 -28 L0 -40 L8 -28 L7 0 Z" fill="#7fd8f0" /><path d="M-5 -2 L-6 -27 L0 -36 L-1 -2 Z" fill="#e8f8fc" stroke="none"/></g>
+  <g transform="translate(206 126) scale(0.7)"><path d="M-13 0 L-17 -14 L-11 -22 L-4 -12 L-4 0 Z M5 0 L6 -13 L13 -21 L18 -11 L14 0 Z" fill="#7fd8f0" stroke-width="2.2"/><path d="M-7 0 L-8 -28 L0 -40 L8 -28 L7 0 Z" fill="#7fd8f0" /><path d="M-5 -2 L-6 -27 L0 -36 L-1 -2 Z" fill="#e8f8fc" stroke="none"/></g>
+  </g>
+</svg>

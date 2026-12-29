@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Quỷ Thành Dã Cẩu (Dã thú, Thường): Chapter 63. Sinh bằng specs/mockup/ve_100_chapter/ke_thu.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="545" cy="838" rx="250" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M716 640 C800 640 838 570 800 500" fill="none" stroke-width="66"/>
+    <path d="M716 640 C800 640 838 570 800 500" fill="none" stroke="#596d77" stroke-width="24"/>
+    <rect x="446" y="690" width="54" height="144" rx="26" fill="#43525a"/>
+    <rect x="650" y="690" width="54" height="144" rx="26" fill="#43525a"/>
+    <path d="M420 600 C470 550 670 550 740 600 C776 640 764 720 716 730 C660 700 610 690 560 704 C510 740 440 740 416 700 C396 660 400 624 420 600 Z" fill="#596d77"/>
+    <path d="M560 604 Q580 640 566 676 M608 602 Q628 636 616 668 M654 606 Q670 636 662 664" fill="none" stroke="#43525a" stroke-width="12"/>
+    <rect x="496" y="700" width="60" height="138" rx="28" fill="#596d77"/>
+    <rect x="696" y="700" width="60" height="138" rx="28" fill="#596d77"/>
+    <circle cx="390" cy="440" r="165" fill="#596d77"/>
+    <path d="M330 350 C390 330 440 380 430 450 C420 510 350 516 324 470 C304 430 300 370 330 350 Z" fill="#43525a" stroke="none"/>
+    <path d="M296 330 C250 300 206 330 204 396 C236 408 270 396 300 366 Z" fill="#43525a"/>
+    <path d="M440 300 C510 280 572 340 574 440 L546 424 L532 462 C486 440 446 380 440 300 Z" fill="#43525a"/>
+    <path d="M318 518 C258 500 192 500 162 528 C140 552 156 594 202 604 C254 614 312 604 348 580 Z" fill="#8da5b5"/>
+    <path d="M150 528 C150 506 190 502 200 522 C206 540 178 552 160 544 Z" fill="#161616" stroke-width="10"/>
+    <path d="M198 572 Q250 594 304 566" fill="none" stroke-width="10"/>
+    <path d="M216 578 L226 604 L240 582 Z M266 582 L278 606 L290 576 Z" fill="#fff" stroke-width="8"/>
+    <rect x="336" y="416" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="248" y="416" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M236 390 L292 410 M328 410 L384 390" fill="none" stroke-width="16"/>
+  <g transform="translate(390 299) scale(0.9593023255813954)"><g transform="translate(-14 20) rotate(-6)"><path d="M-34 0 H34 V128 H-34 Z" fill="#f4d25a" stroke-width="14"/><path d="M-14 26 H14 M0 26 V98 M-16 60 H16 M-12 98 L12 82" fill="none" stroke="#c9372f" stroke-width="9"/></g></g>
+</g>
+</svg>

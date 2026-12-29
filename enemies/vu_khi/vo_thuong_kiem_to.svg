@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Vũ khí của Vô Thượng Kiếm Tổ</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-120" y="-17" width="150" height="34" rx="14" fill="#2f486a" stroke-width="22"/>
+    <path d="M-96 -15 l16 30 M-60 -15 l16 30 M-24 -15 l16 30" fill="none" stroke="#508fe8" stroke-width="10"/>
+    <path d="M40 -25 L450 -25 L520 0 L450 25 L40 25 Z" fill="#dfebf8"/>
+    <path d="M80 0 H420" fill="none" stroke="#5f89c0" stroke-width="12"/>
+    <path d="M10 -90 L66 -56 L56 0 L66 56 L10 90 L24 0 Z" fill="#508fe8"/>
+    <path d="M-150 -26 L-120 0 L-150 26 L-180 0 Z" fill="#5f89c0" stroke-width="14"/>
+  </g>
+</svg>

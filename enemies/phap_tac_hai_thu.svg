@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Pháp Tắc Hải Thú (Yêu thú, Tinh nhuệ): Chapter 94. Sinh bằng specs/mockup/ve_100_chapter/ke_thu.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M640 720 C780 740 850 690 870 590 C930 680 910 830 680 830 Z" fill="#893ab0"/>
+    <path d="M590 280 L690 290 L660 360 L750 400 L700 460 L780 520 L716 570 L780 640 L690 680 Z" fill="#743a7a"/>
+    <rect x="370" y="770" width="140" height="72" rx="32" fill="#6d288f"/><rect x="560" y="770" width="140" height="72" rx="32" fill="#6d288f"/>
+    <path d="M370 500 C450 450 620 450 680 520 C730 610 736 710 716 796 Q540 844 350 796 C330 690 336 590 370 500 Z" fill="#893ab0"/>
+    <path d="M380 690 Q500 660 600 690 Q610 760 590 806 Q490 820 384 804 Z" fill="#daa8ec" stroke="none"/><path d="M384 730 H604 M384 770 H600" fill="none" stroke="#b378c9" stroke-width="12"/>
+    <path d="M362 540 Q520 500 690 546 L706 670 Q520 720 348 672 Z" fill="#7b838c"/><path d="M362 606 Q530 640 700 606" fill="none" stroke="#5d646c" stroke-width="14"/>
+    <g fill="#e9e6df" stroke-width="6"><circle cx="560" cy="560" r="10"/><circle cx="640" cy="572" r="10"/><circle cx="580" cy="660" r="10"/><circle cx="660" cy="650" r="10"/></g>
+    <path d="M500 640 C430 670 370 680 310 670" fill="none" stroke-width="108"/><path d="M500 640 C430 670 370 680 310 670" fill="none" stroke="#893ab0" stroke-width="64"/>
+    <path d="M270 640 L224 626 L256 664 Z M258 670 L212 676 L252 696 Z M270 700 L236 724 L280 720 Z" fill="#efe4f4" stroke-width="10"/>
+    <path d="M150 510 C200 570 340 590 470 560 L470 480 Z" fill="#6d288f"/>
+    <path d="M160 504 L460 500 L440 540 Q280 560 160 504 Z" fill="#6e5d2a" stroke="none"/>
+    <path d="M420 240 C540 210 640 290 630 400 C626 500 540 540 460 520 C360 490 250 500 140 500 C90 490 84 410 140 396 C220 390 270 370 300 310 C330 260 370 246 420 240 Z" fill="#893ab0"/>
+    <path d="M170 500 L184 536 L204 500 Z M240 498 L256 536 L276 496 Z M314 498 L330 538 L350 500 Z M390 508 L404 546 L426 514 Z" fill="#fff" stroke-width="9"/>
+    <circle cx="136" cy="426" r="9" fill="#161616" stroke="none"/><circle cx="172" cy="418" r="9" fill="#161616" stroke="none"/>
+    <path d="M318 320 Q356 280 392 320 Q440 276 490 326 L480 410 L324 408 Z" fill="#daa8ec" stroke="none"/>
+    <path d="M540 300 l24 20 M560 360 l26 10 M550 420 l28 -2" fill="none" stroke="#5e207d" stroke-width="15"/>
+    <rect x="424" y="324" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="336" y="324" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M324 296 L380 316 M418 316 L474 296" fill="none" stroke-width="20"/>
+  <g transform="translate(450 279) scale(0.9593023255813954)"><path d="M-74 30 L-90 -40 L-58 -84 L-30 -30 L-30 16 Z" fill="#ffe27a" /><path d="M30 16 L34 -36 L66 -80 L90 -30 L72 30 Z" fill="#ffe27a" /><path d="M-36 14 L-34 -70 L0 -126 L34 -70 L36 14 Z" fill="#ffe27a" /><path d="M-10 0 V-70" fill="none" stroke="#fff" stroke-width="11"/></g>
+</g>
+</svg>
