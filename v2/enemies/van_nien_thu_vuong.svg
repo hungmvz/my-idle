@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Vạn Niên Thụ Vương (Yêu thú, Tinh nhuệ): thụ vương vạn năm, thân gỗ xù xì, tán lá dày, râu rễ, vòng sắt cổ quấn thân, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M330 300 C230 300 220 190 320 180 C330 100 450 80 500 130 C560 70 690 90 700 170 C800 170 830 290 740 330 C700 400 380 400 330 300 Z" fill="#5f8f3e"/>
+    <path d="M320 220 q30 -30 66 -10 M470 170 q36 -30 70 0 M640 210 q36 -20 60 10" fill="none" stroke="#8fc060" stroke-width="15"/>
+    <path d="M680 560 C780 540 820 480 830 410" fill="none" stroke="#161616" stroke-width="98"/>
+    <path d="M680 560 C780 540 820 480 830 410" fill="none" stroke="#8f6232" stroke-width="54"/>
+    <path d="M800 430 L780 370 L830 400 L850 340 L870 400 L910 380 L870 450 Z" fill="#5f8f3e" stroke-width="18"/>
+    <path d="M350 330 C420 300 600 300 660 340 C640 480 680 640 760 836 L640 800 L580 838 L500 800 L420 838 L370 800 L270 836 C330 660 370 480 350 330 Z" fill="#8f6a42"/>
+    <path d="M600 380 C590 500 620 620 660 720 M540 620 C540 680 560 740 570 780 M400 640 C390 700 380 740 360 780" fill="none" stroke="#6b4c2c" stroke-width="15"/>
+    <path d="M350 640 Q500 690 690 636" fill="none" stroke="#161616" stroke-width="66"/>
+    <path d="M350 640 Q500 690 690 636" fill="none" stroke="#7b838c" stroke-width="22"/>
+    <path d="M370 420 Q410 370 446 410 Q490 370 540 420 L530 500 L380 500 Z" fill="#d9b98a" stroke="none"/>
+    <path d="M380 530 Q450 510 530 530 L520 560 L490 548 L480 580 L450 552 L420 580 L410 550 L386 560 Z" fill="#4a3220" stroke-width="14"/>
+    <path d="M460 700 C390 720 320 700 270 660" fill="none" stroke="#161616" stroke-width="100"/>
+    <path d="M460 700 C390 720 320 700 270 660" fill="none" stroke="#8f6232" stroke-width="56"/>
+    <path d="M240 640 L170 600 L200 650 L150 660 L200 690 L170 730 L260 700 Z" fill="#8f6232" stroke-width="18"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="466" y="410" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="388" y="410" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M376 382 L432 402 M460 402 L516 382" fill="none" stroke-width="20"/>
+  </g>
+</svg>

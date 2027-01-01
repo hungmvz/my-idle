@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -150 780 270" width="780" height="270">
+  <title>Cổ Qua (vũ khí kẻ thù): qua đồng cổ rỉ xanh. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-15" width="600" height="30" rx="13" fill="#6b5040"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#8a2c2c" stroke-width="10"/>
+    <path d="M380 -28 L440 -40 L520 0 L440 40 L380 28 Z" fill="#6fae98"/>
+    <path d="M310 -20 C316 -70 300 -100 270 -126 C330 -120 380 -80 386 -20 Z M320 20 L318 76 L384 76 L380 20 Z" fill="#6fae98"/>
+    <path d="M400 0 H470" fill="none" stroke="#b8e0d0" stroke-width="10"/>
+    <path d="M330 -24 V24 M364 -24 V24" fill="none" stroke="#c9a452" stroke-width="14"/>
+  </g>
+</svg>

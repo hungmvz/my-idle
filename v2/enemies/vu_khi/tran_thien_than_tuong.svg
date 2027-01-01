@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -130 790 260" width="790" height="260">
+  <title>Vũ khí của Trấn Thiên Thần Tướng</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-18" width="560" height="36" rx="15" fill="#f5efee"/>
+    <path d="M-70 -15 l16 30 M-34 -15 l16 30 M2 -15 l16 30" fill="none" stroke="#e0bc4e" stroke-width="10"/>
+    <path d="M-196 -30 L-222 0 L-196 30 L-166 0 Z" fill="#e0bc4e" stroke-width="16"/>
+    <path d="M330 -20 C290 -40 250 -80 250 -110 C280 -96 296 -100 306 -110 C326 -86 350 -84 366 -92 C376 -60 372 -40 366 -20 Z M330 20 C290 40 250 80 250 110 C280 96 296 100 306 110 C326 86 350 84 366 92 C376 60 372 40 366 20 Z" fill="#e0bc4e"/>
+    <path d="M360 -26 L430 -50 L530 0 L430 50 L360 26 Z" fill="#ea9e8f"/><path d="M390 0 H480" fill="none" stroke="#fff" stroke-width="12"/>
+    <circle cx="346" cy="0" r="22" fill="#b0553a" stroke-width="16"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thụ Yêu (Yêu thú, Tinh nhuệ): cây tùng già thành tinh, tán lá sẫm, tay cành vươn tới, chân là rễ, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="310" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cành phía sau -->
+    <path d="M690 560 C780 560 820 500 850 420 M800 520 L880 510" fill="none" stroke-width="66"/>
+    <path d="M690 560 C780 560 820 500 850 420 M800 520 L880 510" fill="none" stroke="#5b4130" stroke-width="24"/>
+    <circle cx="862" cy="396" r="46" fill="#3f6b47"/>
+    <!-- Thân, rễ -->
+    <path d="M370 400 L690 400 C690 560 700 680 740 760 L830 800 C840 836 800 842 760 836 L640 816 L600 840 L520 818 L450 842 L400 816 L290 838 C240 842 230 806 262 790 L330 750 C362 660 370 540 370 400 Z" fill="#7a573d"/>
+    <path d="M640 460 C640 580 650 680 690 770 M600 720 L612 800 M440 730 L424 800" fill="none" stroke="#5b4130" stroke-width="16"/>
+    <!-- Hốc miệng -->
+    <path d="M380 640 Q470 600 560 640 L536 700 L508 676 L480 712 L450 678 L420 706 Z" fill="#2b1d16" stroke-width="14"/>
+    <!-- Tay cành phía gần -->
+    <path d="M440 600 C370 560 300 580 236 620 M300 588 L236 540 M300 590 L250 684" fill="none" stroke-width="66"/>
+    <path d="M440 600 C370 560 300 580 236 620 M300 588 L236 540 M300 590 L250 684" fill="none" stroke="#7a573d" stroke-width="24"/>
+    <!-- Tán lá -->
+    <path d="M330 440 C240 440 210 340 290 300 C260 210 370 150 440 190 C480 100 620 100 650 190 C740 160 820 240 780 320 C840 380 790 460 710 440 C660 480 600 470 570 440 C520 480 460 474 430 440 C400 470 360 466 330 440 Z" fill="#3f6b47"/>
+    <path d="M350 290 q30 -40 70 -20 M520 210 q36 -40 76 -10 M650 330 q36 -34 74 -6 M470 340 q30 -34 64 -10" fill="none" stroke="#5d9160" stroke-width="16"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="484" y="500" width="42" height="78" rx="21" fill="#161616" stroke="none"/>
+    <rect x="392" y="500" width="42" height="78" rx="21" fill="#161616" stroke="none"/>
+    <path d="M378 476 L440 494 M478 494 L544 474" fill="none" stroke-width="20"/>
+  </g>
+</svg>

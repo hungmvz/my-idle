@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -130 720 250" width="720" height="250">
+  <title>Rìu Sơn Phỉ (vũ khí kẻ thù): rìu đá cán gỗ. Điểm cầm = gốc toạ độ (0, 0) ở cán; đầu rìu hướng +x, tại x = 490.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-150" y="-18" width="620" height="36" rx="16" fill="#8a6238"/>
+    <path d="M-60 -18 L-44 18 M-26 -18 L-10 18 M8 -18 L24 18" fill="none" stroke="#efe6d0" stroke-width="9"/>
+    <path d="M340 -40 L450 -46 L460 30 C490 60 490 84 470 104 Q390 112 318 92 C330 60 344 20 340 -40 Z" fill="#9b9a96"/>
+    <path d="M330 78 Q390 96 462 90 L456 66 Q390 72 336 56 Z" fill="#d3d5d6" stroke="none"/>
+    <path d="M362 -52 L380 40 M416 -52 L430 40" fill="none" stroke="#b89b62" stroke-width="13"/>
+  </g>
+</svg>

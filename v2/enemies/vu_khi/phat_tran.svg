@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Phất Trần (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-13" width="520" height="26" rx="12" fill="#8a5a30" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#4a88ac" stroke-width="10"/>
+    <path d="M310 -22 C380 -60 460 -70 520 -40 C500 -20 520 0 510 20 C490 30 500 60 460 80 C420 70 360 50 310 22 Z" fill="#ffffff"/>
+    <path d="M340 -6 C400 -20 450 -26 490 -20 M340 8 C390 16 440 26 470 44" fill="none" stroke="#c3cdd6" stroke-width="10"/>
+    <rect x="296" y="-28" width="34" height="56" rx="10" fill="#e8c050" stroke-width="22"/>
+  </g>
+</svg>

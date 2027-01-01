@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Côn Luân Tiên Kiếm (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-120" y="-17" width="150" height="34" rx="14" fill="#2f6a58" stroke-width="22"/>
+    <path d="M-96 -15 l16 30 M-60 -15 l16 30 M-24 -15 l16 30" fill="none" stroke="#e8c050" stroke-width="10"/>
+    <path d="M40 -25 L450 -25 L520 0 L450 25 L40 25 Z" fill="#dff8ee"/>
+    <path d="M80 0 H420" fill="none" stroke="#5fc0a0" stroke-width="12"/>
+    <path d="M10 -90 L66 -56 L56 0 L66 56 L10 90 L24 0 Z" fill="#e8c050"/>
+    <path d="M-150 -26 L-120 0 L-150 26 L-180 0 Z" fill="#5fc0a0" stroke-width="14"/>
+  </g>
+</svg>

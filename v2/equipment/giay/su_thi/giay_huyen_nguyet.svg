@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Giày Huyền Nguyệt, phẩm Sử thi. Khung 1024 của nhân vật.</title>
+<defs><filter id="g16" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16"/></filter><clipPath id="than"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z"/></clipPath></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="quang"><g filter="url(#g16)" opacity="0.8"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#8a5cff" stroke="#8a5cff" stroke-width="18"/>
+</g>
+<g transform="translate(134 0)">
+<g filter="url(#g16)" opacity="0.8"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#8a5cff" stroke="#8a5cff" stroke-width="18"/>
+</g>
+</g>
+</g>
+<g id="sau"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#1c1c58" stroke="#251a5c" stroke-width="18"/>
+<g clip-path="url(#than)"><path d="M370 650 H408 C414 720 402 780 398 850 H360 Z" fill="#1c1c58"/>
+<path d="M452 850 C452 806 480 786 540 768 V850 Z" fill="#7c52e6"/>
+<path d="M452 838 C452 806 480 790 530 776" fill="none" stroke="#e2dcf8" stroke-width="6"/>
+<path d="M414 748 C424 770 424 792 414 814 M432 744 C444 768 444 790 436 812" fill="none" stroke="#d3c0ff" stroke-width="5"/>
+<path d="M380 830 H540" fill="none" stroke="#251a5c" stroke-width="28"/>
+<path d="M380 833 H540" fill="none" stroke="#e2dcf8" stroke-width="14"/>
+</g><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="none" stroke="#251a5c" stroke-width="18"/>
+<g transform="translate(426 726) rotate(-40)">
+<path d="M-15.2 -11.4 A19.0 19.0 0 1 0 15.2 -11.4 A15.4 15.4 0 1 1 -15.2 -11.4 Z" fill="#fbe6b0" stroke="#251a5c" stroke-width="5"/>
+</g>
+<path d="M432 711 Q433.4 718.6 438.8 720 Q433.4 721.4 432 729 Q430.6 721.4 425.2 720 Q430.6 718.6 432 711 Z" fill="#fff"/>
+<path d="M410 749 Q411.1 754.9 415.2 756 Q411.1 757.1 410 763 Q408.9 757.1 404.8 756 Q408.9 754.9 410 749 Z" fill="#fff"/>
+<path d="M440 756 Q441.0 761.0 444.5 762 Q441.0 763.0 440 768 Q439.0 763.0 435.5 762 Q439.0 761.0 440 756 Z" fill="#fff"/>
+<path d="M374 646 Q424 660 476 646 L472 684 Q448 688 426 706 Q402 688 378 684 Z" fill="#e2dcf8" stroke="#251a5c" stroke-width="12"/>
+<path d="M388 660 Q424 670 462 660 L460 674 Q440 678 426 690 Q410 678 390 674 Z" fill="#7c52e6"/>
+<path d="M415 674 L425 660 L435 674 L425 688 Z" fill="#9a5bff" stroke="#251a5c" stroke-width="5"/>
+<path d="M420.5 673.3 L425 665.3 L429.5 673.3 Z" fill="#eadfff"/>
+</g>
+<g id="truoc" transform="translate(134 0)"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#2a2c7c" stroke="#251a5c" stroke-width="18"/>
+<g clip-path="url(#than)"><path d="M370 650 H408 C414 720 402 780 398 850 H360 Z" fill="#1c1c58"/>
+<path d="M452 850 C452 806 480 786 540 768 V850 Z" fill="#7c52e6"/>
+<path d="M452 838 C452 806 480 790 530 776" fill="none" stroke="#e2dcf8" stroke-width="6"/>
+<path d="M414 748 C424 770 424 792 414 814 M432 744 C444 768 444 790 436 812" fill="none" stroke="#d3c0ff" stroke-width="5"/>
+<path d="M380 830 H540" fill="none" stroke="#251a5c" stroke-width="28"/>
+<path d="M380 833 H540" fill="none" stroke="#e2dcf8" stroke-width="14"/>
+</g><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="none" stroke="#251a5c" stroke-width="18"/>
+<g transform="translate(426 726) rotate(-40)">
+<path d="M-15.2 -11.4 A19.0 19.0 0 1 0 15.2 -11.4 A15.4 15.4 0 1 1 -15.2 -11.4 Z" fill="#fbe6b0" stroke="#251a5c" stroke-width="5"/>
+</g>
+<path d="M432 711 Q433.4 718.6 438.8 720 Q433.4 721.4 432 729 Q430.6 721.4 425.2 720 Q430.6 718.6 432 711 Z" fill="#fff"/>
+<path d="M410 749 Q411.1 754.9 415.2 756 Q411.1 757.1 410 763 Q408.9 757.1 404.8 756 Q408.9 754.9 410 749 Z" fill="#fff"/>
+<path d="M440 756 Q441.0 761.0 444.5 762 Q441.0 763.0 440 768 Q439.0 763.0 435.5 762 Q439.0 761.0 440 756 Z" fill="#fff"/>
+<path d="M374 646 Q424 660 476 646 L472 684 Q448 688 426 706 Q402 688 378 684 Z" fill="#e2dcf8" stroke="#251a5c" stroke-width="12"/>
+<path d="M388 660 Q424 670 462 660 L460 674 Q440 678 426 690 Q410 678 390 674 Z" fill="#7c52e6"/>
+<path d="M415 674 L425 660 L435 674 L425 688 Z" fill="#9a5bff" stroke="#251a5c" stroke-width="5"/>
+<path d="M420.5 673.3 L425 665.3 L429.5 673.3 Z" fill="#eadfff"/>
+</g>
+</g>
+</svg>

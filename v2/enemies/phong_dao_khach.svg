@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Phong Đạo Khách (Đạo tặc, Thường): người, cùng dáng thân và khung toạ độ với nhân vật chính; đao khách nón lá, khăn che mặt, khăn quàng xanh bay theo gió. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Khăn quàng bay -->
+      <path d="M400 560 C320 520 250 560 160 520 C180 570 170 590 150 620 C230 640 300 620 400 620 Z" fill="#3f9fa0"/>
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#4a3a30"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#5a483c"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#8b8470"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#6c6656" stroke="none"/>
+      <path d="M363 744 Q492 784 619 744 L618 780 Q492 822 362 780 Z" fill="#5a5546" stroke-width="14"/>
+      <!-- Cổ áo vắt chéo -->
+      <path d="M604 524 L500 668 L448 668 L560 520 Z" fill="#5a5546" stroke-width="14"/>
+      <path d="M612 560 L540 668 L616 666 Z" fill="#d9d2c0" stroke-width="12"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#3f9fa0" stroke-width="16"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#e8b08c"/>
+      <g clip-path="url(#dau)">
+        <path d="M720 120 L690 330 L380 330 L320 500 L180 500 L180 100 Z" fill="#2b2a30" stroke-width="14"/>
+        <!-- Khăn che mặt -->
+        <path d="M250 520 Q480 466 700 506 L700 640 L260 640 Z" fill="#3f9fa0" stroke-width="16"/>
+        <path d="M420 520 Q520 500 620 520" fill="none" stroke="#2c7576" stroke-width="13"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Nón lá -->
+      <path d="M160 340 L450 90 Q474 74 500 90 L790 320 Q640 352 480 342 Q300 346 160 340 Z" fill="#d9b35e"/>
+      <path d="M470 100 L320 330 M480 100 L480 330 M490 100 L640 326 M330 206 Q480 226 630 200 M250 274 Q480 300 710 266" fill="none" stroke="#a37c34" stroke-width="11"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 372 L546 386 M606 386 L666 372" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

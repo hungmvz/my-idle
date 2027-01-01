@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 956" preserveAspectRatio="xMidYMid slice">
+  <!-- Ảnh tĩnh iOS hiện lúc khởi động app (nguồn của <rộng>x<cao>.png, cỡ pixel thật của từng iPhone; khai báo ở index.html).
+       Hình phủ kín khung, màn ngắn (iPhone SE) cắt bớt trên dưới: nội dung chính nằm trong y 90..866.
+       Xuất PNG: mở file này qua server (npm run dev), chụp bằng headless Chrome theo từng cỡ và tỷ lệ điểm ảnh. -->
+  <defs>
+    <style>@font-face { font-family: "Baloo 2"; font-weight: 400 800; src: url(../fonts/baloo2-latin.woff2) format("woff2"); }</style>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16122e"/><stop offset=".45" stop-color="#2a2452"/><stop offset=".85" stop-color="#c46e5a"/></linearGradient>
+  </defs>
+  <rect width="440" height="956" fill="url(#s)"/>
+  <g fill="#cfd8ea" opacity=".6"><circle cx="132" cy="165" r="1"/><circle cx="381" cy="212" r="1.3"/><circle cx="91" cy="56" r="1"/><circle cx="22" cy="215" r="1.8"/><circle cx="160" cy="419" r="1"/><circle cx="125" cy="276" r="1.8"/><circle cx="196" cy="151" r="1"/><circle cx="66" cy="144" r="1"/><circle cx="25" cy="434" r="1.8"/><circle cx="425" cy="143" r="1.3"/><circle cx="111" cy="94" r="1.3"/><circle cx="160" cy="331" r="1.8"/><circle cx="202" cy="54" r="1.8"/><circle cx="184" cy="353" r="1.3"/><circle cx="271" cy="137" r="1"/><circle cx="138" cy="252" r="1.3"/><circle cx="57" cy="493" r="1.8"/><circle cx="165" cy="13" r="1.3"/><circle cx="305" cy="370" r="1.3"/><circle cx="403" cy="270" r="1"/><circle cx="223" cy="226" r="1.8"/><circle cx="159" cy="230" r="1.3"/><circle cx="94" cy="129" r="1.3"/><circle cx="144" cy="426" r="1"/><circle cx="53" cy="33" r="1.3"/><circle cx="332" cy="520" r="1.3"/><circle cx="277" cy="283" r="1.8"/><circle cx="253" cy="368" r="1.3"/><circle cx="86" cy="520" r="1.8"/><circle cx="112" cy="44" r="1.3"/><circle cx="115" cy="335" r="1.8"/><circle cx="237" cy="151" r="1"/><circle cx="194" cy="233" r="1.8"/><circle cx="313" cy="174" r="1.8"/></g>
+  <path fill="#4a3a5e" d="M0 700L62 610L118 668L190 580L262 672L336 596L440 700V956H0Z"/>
+  <path fill="#3a2f4f" d="M0 760L80 690L150 744L236 676L318 750L388 696L440 744V956H0Z"/>
+  <path transform="translate(-50 420) scale(0.8)" fill="#5d5488" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <path transform="translate(350 350) scale(0.8)" fill="#5d5488" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <!-- cụm logo: trăng, nhân vật, tên game -->
+  <g transform="translate(97 180) scale(.56)">
+  <circle cx="220" cy="440" r="168" fill="#f6c27a"/>
+  <circle cx="220" cy="440" r="150" fill="#ffdc9a"/>
+  <g transform="translate(236 606) scale(.6)"><image href="../icons/kiem_bay.svg" x="-520" y="-260" width="880" height="520"/></g>
+  <g transform="translate(-10 212) scale(.47)">
+    <ellipse cx="514" cy="834" rx="170" ry="20" fill="#23457c" opacity=".35"/>
+    <image href="../characters/nhan_vat_chinh_toc.svg" width="1024" height="1024"/>
+    <image href="../characters/nhan_vat_chinh_chan.svg" width="1024" height="1024"/>
+    <image href="../equipment/trang_phuc/hiem/ao_thanh_phong.svg" width="1024" height="1024"/>
+    <image href="../characters/nhan_vat_chinh_dau.svg" width="1024" height="1024"/>
+    <image href="../equipment/mu/hiem/tram_thanh_phong.svg" width="1024" height="1024"/>
+  </g>
+  <text x="220" y="196" text-anchor="middle" font-family="'Baloo 2'" font-weight="800" font-size="68" fill="#ffd772" stroke="#1a1326" stroke-width="12" stroke-linejoin="round" paint-order="stroke">Idle RPG</text>
+  </g>
+  <path transform="translate(-60 700) scale(1.5)" fill="#6f64a0" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <path transform="translate(270 680) scale(1.7)" fill="#6f64a0" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <rect y="780" width="440" height="176" fill="#6f64a0"/>
+  <path transform="translate(-90 800) scale(1.5)" fill="#a79bd0" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <path transform="translate(110 790) scale(1.5)" fill="#a79bd0" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <path transform="translate(310 804) scale(1.6)" fill="#a79bd0" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <rect y="870" width="440" height="86" fill="#a79bd0"/>
+</svg>

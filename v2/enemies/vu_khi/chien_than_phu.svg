@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Chiến Thần Phủ (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-17" width="690" height="34" rx="14" fill="#5a3024" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#e8c050" stroke-width="10"/>
+    <path d="M310 20 C300 70 270 100 230 116 C320 140 440 140 510 90 C480 74 450 50 446 20 Z" fill="#c9372f"/>
+    <path d="M310 -20 C300 -70 270 -100 230 -116 C320 -140 440 -140 510 -90 C480 -74 450 -50 446 -20 Z" fill="#c9372f"/>
+    <path d="M270 112 C350 122 420 118 474 92" fill="none" stroke="#f06a5a" stroke-width="12"/>
+    <rect x="306" y="-32" width="144" height="64" rx="14" fill="#e8c050" stroke-width="22"/>
+  </g>
+</svg>

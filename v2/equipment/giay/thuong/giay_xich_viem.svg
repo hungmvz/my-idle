@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Giày Xích Viêm, phẩm Thường. Khung 1024 của nhân vật.</title>
+<defs><linearGradient id="kk" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#6e6163"/><stop offset="1.0" stop-color="#544a4c"/></linearGradient><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#bb9692"/><stop offset="1.0" stop-color="#9a7270"/></linearGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="sau"><path d="M390 706 L456 706 L458 772 Q486 778 508 800 Q520 812 508 826 Q500 842 476 842 L412 842 C384 842 384 806 390 788 Z" fill="url(#kk)" stroke="#4a3c3e" stroke-width="14" />
+<path d="M472 780 Q496 786 512 806 Q518 818 508 828 L470 828 Q458 804 472 780 Z" fill="url(#r)" stroke="#4a3c3e" stroke-width="8" />
+<path d="M396 833 H494" fill="none" stroke="#978873" stroke-width="8" />
+<path d="M382 698 Q422 686 464 698 L462 730 Q422 742 384 730 Z" fill="url(#r)" stroke="#4a3c3e" stroke-width="11" />
+<path d="M390 722 Q422 731 456 722" fill="none" stroke="#c3b5a0" stroke-width="6" />
+</g>
+<g id="truoc" transform="translate(137 0)"><path d="M390 706 L456 706 L458 772 Q486 778 508 800 Q520 812 508 826 Q500 842 476 842 L412 842 C384 842 384 806 390 788 Z" fill="url(#kk)" stroke="#4a3c3e" stroke-width="14" />
+<path d="M472 780 Q496 786 512 806 Q518 818 508 828 L470 828 Q458 804 472 780 Z" fill="url(#r)" stroke="#4a3c3e" stroke-width="8" />
+<path d="M396 833 H494" fill="none" stroke="#978873" stroke-width="8" />
+<path d="M382 698 Q422 686 464 698 L462 730 Q422 742 384 730 Z" fill="url(#r)" stroke="#4a3c3e" stroke-width="11" />
+<path d="M390 722 Q422 731 456 722" fill="none" stroke="#c3b5a0" stroke-width="6" />
+</g>
+</g>
+</svg>

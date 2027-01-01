@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Bích Lân Xà (Độc vật, Thường): rắn vảy ngọc bích thân uốn chữ S, bụng vàng nhạt, lưỡi chẻ, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="560" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M830 751 L700 751 C580 756 470 790 380 836 C480 850 600 849 830 849 Z" fill="#35b083"/>
+    <path d="M800 800 C890 800 890 700 800 700 L560 700 C400 700 440 600 520 560 C590 520 580 440 480 420" fill="none" stroke-linecap="butt" stroke-width="120"/>
+    <path d="M800 800 C890 800 890 700 800 700 L560 700 C400 700 440 600 520 560 C590 520 580 440 480 420" fill="none" stroke-linecap="butt" stroke="#35b083" stroke-width="76"/>
+    <path d="M784 800 H816" fill="none" stroke="#35b083" stroke-width="74" stroke-linecap="butt"/>
+    <path d="M500 826 H790 M470 660 C480 620 540 600 566 560" fill="none" stroke="#e8e6a0" stroke-width="18"/>
+    <path d="M620 684 l18 -14 l18 14 M690 684 l18 -14 l18 14 M760 684 l18 -14 l18 14 M640 790 l18 -14 l18 14 M720 790 l18 -14 l18 14 M560 500 l16 -16 l10 20" fill="none" stroke="#1f7a5c" stroke-width="12"/>
+    <!-- Lưỡi chẻ -->
+    <path d="M220 470 L140 486 L106 466 M140 486 L112 512" fill="none" stroke="#d23b3b" stroke-width="13"/>
+    <g transform="translate(360 390)">
+    <path d="M30 -110 L90 -170 L104 -106 L164 -130 L150 -50 Z" fill="#1f7a5c"/>
+    <ellipse cx="0" cy="0" rx="156" ry="122" fill="#35b083"/>
+    <path d="M-124 -40 Q-74 -70 -44 -38 Q0 -68 48 -40 L42 46 L-112 44 Z" fill="#c9f0c8" stroke="none"/>
+    <path d="M-142 42 Q-60 80 56 50 Q34 110 -56 112 Q-126 104 -142 42 Z" fill="#6e2a36" stroke-width="16"/>
+    <path d="M-104 58 L-92 100 L-74 64 Z M-8 62 L8 100 L26 58 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="-14" y="-42" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="-104" y="-42" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M-116 -70 L-60 -50 M-20 -50 L36 -70" fill="none" stroke-width="16"/>
+        <path d="M84 -40 l18 -14 l18 14 M80 10 l18 -14 l18 14" fill="none" stroke="#1f7a5c" stroke-width="12"/>
+    </g>
+  </g>
+</svg>

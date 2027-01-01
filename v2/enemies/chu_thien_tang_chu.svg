@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Chư Thiên Táng Chủ (Tà tu, Boss): Chapter 91. Sinh bằng specs/mockup/ve_100_chapter/boss.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+    <clipPath id="nua"><rect x="300" y="500" width="192" height="340"/></clipPath>
+  </defs>
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="300" ry="50" fill="#000" opacity=".3" filter="url(#soft)"/>
+    <g transform="translate(516 840) scale(1.13) translate(-516 -840)" stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M330 150 C180 190 110 330 140 470 C170 610 300 690 430 670 C300 620 230 520 240 400 C244 290 280 200 330 150 Z" fill="#a8b4c4" />
+    <g transform="translate(400 480) scale(0.92) translate(-400 -480)"><path d="M360 560 C240 600 130 520 130 400 C130 300 200 260 250 290 M380 480 C300 440 250 340 290 200 M390 600 C300 700 180 700 120 640" fill="none" stroke="#161616" stroke-width="78"/><path d="M360 560 C240 600 130 520 130 400 C130 300 200 260 250 290 M380 480 C300 440 250 340 290 200 M390 600 C300 700 180 700 120 640" fill="none" stroke="#5d6878" stroke-width="34"/></g>
+    <path d="M400 520 C300 560 230 660 200 780 C240 770 260 780 276 810 C310 780 350 790 370 820 C390 800 410 790 430 790 Z" fill="#262c38" /><path d="M226 760 C260 740 300 770 330 776" fill="none" stroke="#a8b4c4" stroke-width="15"/>
+    <rect x="388" y="772" width="112" height="68" rx="26" fill="#3a3432"/><rect x="522" y="772" width="118" height="68" rx="26" fill="#4a423e"/>
+    <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#3a4250" />
+    <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#2a303a" stroke="none"/>
+    <path d="M363 744 Q492 784 619 744 L618 780 Q492 822 362 780 Z" fill="#a8b4c4" stroke-width="14"/>
+    <path d="M604 524 L500 668 L448 668 L560 520 Z" fill="#a8b4c4" stroke-width="14"/><path d="M612 560 L540 668 L616 666 Z" fill="#c9a452" stroke-width="12"/>
+    <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#a8b4c4" stroke-width="16"/>
+    <path d="M318 580 L280 520 L348 540 L352 480 L398 534 L446 500 L446 590 Q384 580 326 634 Z" fill="#8d97a2" /><path d="M556 556 Q604 516 654 556 L696 530 L664 612 Q610 594 556 610 Z" fill="#8d97a2" />
+    <circle cx="470" cy="370" r="206" fill="#c3ccd6"/>
+    <g clip-path="url(#dau)">
+      <path d="M720 120 L680 226 C600 246 470 262 380 330 C350 354 330 388 318 430 L300 500 L180 500 L180 100 Z" fill="#4a5464" stroke-width="14"/>
+    </g>
+    <circle cx="470" cy="370" r="206" fill="none"/>
+    <path d="M250 420 C220 220 340 110 500 120 C640 130 700 230 690 330 C640 270 560 250 480 270 C400 290 370 400 390 560 L300 560 C270 520 254 470 250 420 Z" fill="#262c38" /><path d="M478 292 C410 316 392 420 410 540" fill="none" stroke="#a8b4c4" stroke-width="13"/>
+    <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="#a8d8ff" stroke-width="9"/><rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="#a8d8ff" stroke-width="9"/>
+    <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

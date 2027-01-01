@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Sơn Báo (Dã thú, Thường): báo núi vàng đốm nâu, đuôi dài, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="545" cy="838" rx="270" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi dài -->
+    <path d="M730 660 C850 680 890 600 850 520 C836 480 860 440 900 440" fill="none" stroke-width="72"/>
+    <path d="M730 660 C850 680 890 600 850 520 C836 480 860 440 900 440" fill="none" stroke="#e0ad55" stroke-width="28"/>
+    <path d="M838 612 l34 14 M836 534 l40 -8" fill="none" stroke="#6b4524" stroke-width="13"/>
+    <!-- Chân phía xa -->
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#b5853a"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#b5853a"/>
+    <!-- Thân -->
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#e0ad55"/>
+    <g fill="none" stroke="#6b4524" stroke-width="13"><path d="M560 590 a16 14 0 1 1 20 12"/><path d="M630 584 a16 14 0 1 1 20 12"/><path d="M690 610 a16 14 0 1 1 20 12"/><path d="M596 640 a16 14 0 1 1 20 12"/><path d="M660 650 a16 14 0 1 1 20 12"/><path d="M722 660 a16 14 0 1 1 20 12"/><path d="M560 690 a16 14 0 1 1 20 12"/><path d="M626 700 a16 14 0 1 1 20 12"/></g>
+    <!-- Chân phía gần, móng -->
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#e0ad55"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#e0ad55"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke-width="9"/>
+    <!-- Tai tròn -->
+    <circle cx="262" cy="306" r="50" fill="#e0ad55"/><circle cx="262" cy="306" r="22" fill="#8a5a30" stroke="none"/>
+    <circle cx="500" cy="296" r="56" fill="#e0ad55"/><circle cx="500" cy="296" r="26" fill="#8a5a30" stroke="none"/>
+    <!-- Đầu -->
+    <circle cx="380" cy="430" r="172" fill="#e0ad55"/>
+    <g fill="none" stroke="#6b4524" stroke-width="13"><path d="M420 300 a16 14 0 1 1 20 12"/><path d="M470 340 a16 14 0 1 1 20 12"/><path d="M490 410 a16 14 0 1 1 20 12"/><path d="M480 480 a16 14 0 1 1 20 12"/><path d="M440 530 a16 14 0 1 1 20 12"/><path d="M360 290 a16 14 0 1 1 20 12"/></g>
+    <!-- Mõm -->
+    <path d="M300 500 C240 482 176 494 160 536 C152 584 200 612 250 606 C300 612 344 588 346 546 C344 520 326 506 300 500 Z" fill="#f6e6c4"/>
+    <path d="M176 508 Q206 484 240 502 Q226 536 206 538 Q184 532 176 508 Z" fill="#161616" stroke-width="8"/>
+    <path d="M206 540 V560 M176 566 Q206 584 238 566 Q272 584 306 560" fill="none" stroke-width="10"/>
+    <path d="M190 574 L200 608 L214 576 Z M258 576 L270 610 L284 572 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="400" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="400" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 372 L282 392 M320 392 L376 372" fill="none" stroke-width="16"/>
+  </g>
+</svg>

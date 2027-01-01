@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thanh Lang (Dã thú, Thường): sói xanh ngọc, vằn trắng như gió trên thân, chóp đuôi trắng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="270" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi xù -->
+    <path d="M720 650 C790 630 820 560 780 460 C830 470 846 500 856 520 C880 530 896 570 886 600 C880 660 820 700 720 690 Z" fill="#4f9a9a"/>
+    <path d="M780 460 C830 470 846 500 856 520 L846 560 L820 536 L800 556 C800 520 792 490 780 460 Z" fill="#e6f3ee" stroke-width="12"/>
+    <!-- Chân phía xa -->
+    <rect x="430" y="700" width="64" height="134" rx="28" fill="#35706f"/>
+    <rect x="650" y="700" width="64" height="134" rx="28" fill="#35706f"/>
+    <!-- Thân -->
+    <ellipse cx="575" cy="650" rx="190" ry="115" fill="#4f9a9a"/>
+    <path d="M600 590 C650 580 690 600 720 640 M590 640 C640 630 680 650 700 690 M596 690 C620 686 640 694 656 710" fill="none" stroke="#e6f3ee" stroke-width="15"/>
+    <!-- Chân phía gần, móng -->
+    <rect x="480" y="712" width="70" height="126" rx="30" fill="#4f9a9a"/>
+    <rect x="700" y="712" width="70" height="126" rx="30" fill="#4f9a9a"/>
+    <path d="M504 834 v-18 M526 834 v-18 M724 834 v-18 M746 834 v-18" fill="none" stroke-width="9"/>
+    <!-- Bờm lởm chởm -->
+    <path d="M500 270 L592 296 L566 350 L644 396 L590 440 L654 506 L584 524 L616 596 L540 590 L520 650 L460 600 L400 640 L380 560 Z" fill="#e6f3ee"/>
+    <!-- Tai -->
+    <path d="M420 320 L488 174 L536 326 Z" fill="#4f9a9a"/>
+    <path d="M450 300 L482 226 L508 304 Z" fill="#35706f" stroke="none"/>
+    <path d="M276 330 L286 176 L380 292 Z" fill="#4f9a9a"/>
+    <path d="M300 308 L302 230 L350 292 Z" fill="#35706f" stroke="none"/>
+    <!-- Đầu, mặt nạ lông sáng -->
+    <circle cx="380" cy="440" r="165" fill="#4f9a9a"/>
+    <path d="M238 380 Q300 352 340 392 Q392 360 420 410 Q430 500 350 530 L236 520 Q222 450 238 380 Z" fill="#bfe3da" stroke="none"/>
+    <!-- Mõm -->
+    <path d="M310 518 C250 500 182 500 152 528 C130 552 146 594 192 604 C246 614 304 604 340 580 Z" fill="#e6f3ee"/>
+    <path d="M140 528 C140 506 180 502 190 522 C196 540 168 552 150 544 Z" fill="#161616" stroke-width="10"/>
+    <path d="M190 576 Q240 596 296 570" fill="none" stroke-width="10"/>
+    <path d="M206 580 L218 612 L232 584 Z M256 584 L270 612 L282 576 Z" fill="#fff" stroke-width="8"/>
+    <path d="M420 330 C460 340 490 370 500 410 M440 540 C480 530 500 500 510 470" fill="none" stroke="#e6f3ee" stroke-width="14"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="324" y="420" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="236" y="420" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 392 L280 414 M316 414 L374 392" fill="none" stroke-width="18"/>
+  </g>
+</svg>

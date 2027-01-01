@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Yêu Lang Kỵ (Dã thú, Thường): yêu lang nâu đỏ mang yên, tiểu yêu áo giáp cưỡi trên lưng cầm cờ, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M720 650 C790 630 820 560 780 460 C830 470 846 500 856 520 C880 530 896 570 886 600 C880 660 820 700 720 690 Z" fill="#8a5a4a"/>
+    <path d="M760 520 L800 200" fill="none" stroke="#161616" stroke-width="54"/>
+    <path d="M760 520 L800 200" fill="none" stroke="#8f6232" stroke-width="10"/>
+    <path d="M800 200 L930 230 L870 280 L920 330 L786 310 Z" fill="#b3322b"/>
+    <path d="M560 580 C550 480 590 430 650 430 C720 430 760 500 740 590 Z" fill="#5a6a8a"/>
+    <path d="M560 330 L520 250 L610 290 Z M700 290 L780 250 L750 340 Z" fill="#7fae5a"/>
+    <circle cx="650" cy="370" r="92" fill="#7fae5a" stroke-width="22"/>
+    <path d="M590 340 L624 354 M650 354 L684 340" fill="none" stroke="#161616" stroke-width="12"/>
+    <rect x="602" y="362" width="20" height="40" rx="10" fill="#161616" stroke="none"/><rect x="656" y="362" width="20" height="40" rx="10" fill="#161616" stroke="none"/>
+    <path d="M560 320 Q650 240 744 320 L740 340 Q650 300 564 342 Z" fill="#7b838c" stroke-width="16"/>
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#5f3c32"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#5f3c32"/>
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#8a5a4a" stroke-width="22"/>
+    <path d="M530 560 Q640 530 740 570 L730 660 Q640 630 540 650 Z" fill="#b3322b" stroke-width="18"/>
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#8a5a4a"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#8a5a4a"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke="#161616" stroke-width="9"/>
+    <path d="M420 310 L488 160 L540 320 Z" fill="#8a5a4a"/>
+    <path d="M450 290 L484 214 L510 296 Z" fill="#5f3c32" stroke="none"/>
+    <path d="M264 330 L276 166 L376 280 Z" fill="#8a5a4a"/>
+    <path d="M290 304 L294 224 L344 284 Z" fill="#5f3c32" stroke="none"/>
+    <circle cx="380" cy="430" r="172" fill="#8a5a4a" stroke-width="22"/>
+    <path d="M222 380 Q290 340 330 384 Q390 340 432 392 L424 480 L236 482 Z" fill="#c9a088" stroke="none"/>
+    <path d="M310 508 C250 490 182 490 152 518 C130 542 146 584 192 594 C246 604 304 594 340 570 Z" fill="#e8cdb0"/>
+    <path d="M140 518 C140 496 180 492 190 512 C196 530 168 542 150 534 Z" fill="#161616" stroke-width="10"/>
+    <path d="M190 566 Q240 586 296 560" fill="none" stroke="#161616" stroke-width="10"/>
+    <path d="M206 570 L218 602 L232 574 Z M256 574 L270 602 L282 566 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 364 L282 384 M320 384 L376 364" fill="none" stroke-width="16"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hư Không Trùng (Độc vật, Thường): trùng hư không, bọ mai tím bóng, sừng kìm, đốm sao, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 740 L340 830 M520 770 L500 834 M640 770 L670 834 M730 720 L800 820" fill="none" stroke="#161616" stroke-width="58"/>
+    <path d="M400 740 L340 830 M520 770 L500 834 M640 770 L670 834 M730 720 L800 820" fill="none" stroke="#4a3a78" stroke-width="14"/>
+    <path d="M360 640 C360 470 480 380 620 400 C780 420 850 560 800 690 C760 780 460 790 390 740 C366 710 360 680 360 640 Z" fill="#5a46a0"/>
+    <path d="M620 404 C560 520 560 660 620 776" fill="none" stroke="#161616" stroke-width="15"/>
+    <path d="M700 500 L711 529 L740 540 L711 551 L700 580 L689 551 L660 540 L689 529 Z" fill="#d8c8ff" stroke-width="12"/>
+    <path d="M730 634 L737 653 L756 660 L737 667 L730 686 L723 667 L704 660 L723 653 Z" fill="#d8c8ff" stroke-width="9"/>
+    <path d="M500 492 L508 512 L528 520 L508 528 L500 548 L492 528 L472 520 L492 512 Z" fill="#d8c8ff" stroke-width="9"/>
+    <circle cx="340" cy="610" r="146" fill="#7a64c8" stroke-width="22"/>
+    <path d="M260 510 C200 470 180 390 220 320 C250 370 290 390 330 400 L310 440 C330 460 340 470 350 490 Z M400 480 C400 420 440 370 500 360 C500 410 490 460 460 510 Z" fill="#5fe0d8"/>
+    <path d="M230 580 Q280 540 320 584 Q366 540 420 586 L410 660 L244 660 Z" fill="#d8c8ff" stroke="none"/>
+    <path d="M260 690 Q320 714 390 684" fill="none" stroke="#161616" stroke-width="12"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="340" y="578" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="250" y="578" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M238 550 L294 570 M334 570 L390 550" fill="none" stroke-width="16"/>
+  </g>
+</svg>

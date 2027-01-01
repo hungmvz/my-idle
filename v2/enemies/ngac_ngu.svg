@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Ngạc Ngư (Yêu thú, Tinh nhuệ): cá sấu to, hàm dài đầy răng, gai lưng, sẹo trên mõm, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="560" cy="838" rx="340" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi có gai -->
+    <path d="M740 590 C840 600 880 540 900 440 C960 520 960 680 880 750 C830 790 770 790 720 770 Z" fill="#5c7f45"/>
+    <path d="M900 452 L948 440 L934 508 M938 536 L984 548 L946 604 M942 634 L978 668 L922 696" fill="#d9b65a" stroke-width="16"/>
+    <!-- Chân phía xa -->
+    <rect x="440" y="730" width="92" height="104" rx="34" fill="#466336"/>
+    <rect x="660" y="730" width="92" height="104" rx="34" fill="#466336"/>
+    <!-- Gai lưng -->
+    <path d="M520 520 L556 440 L596 510 L640 436 L676 516 L724 460 L744 560 Z" fill="#d9b65a"/>
+    <!-- Thân -->
+    <path d="M400 600 C460 490 700 480 790 590 C830 650 820 750 770 790 Q590 830 420 790 C380 740 376 660 400 600 Z" fill="#5c7f45"/>
+    <path d="M424 786 C400 760 396 730 400 704 Q580 760 804 700 C808 740 794 774 768 788 Q590 828 424 786 Z" fill="#d8d49a" stroke="none"/>
+    <path d="M560 740 L556 800 M640 742 L640 804 M718 732 L724 794" fill="none" stroke="#a9a56c" stroke-width="9"/>
+    <path d="M400 600 C460 490 700 480 790 590 C830 650 820 750 770 790 Q590 830 420 790 C380 740 376 660 400 600 Z" fill="none"/>
+    <!-- Vảy -->
+    <path d="M610 580 q20 22 40 0 M680 610 q20 22 40 0 M600 640 q20 22 40 0" fill="none" stroke="#466336" stroke-width="12"/>
+    <!-- Chân phía gần, móng -->
+    <rect x="490" y="744" width="104" height="96" rx="36" fill="#5c7f45"/>
+    <rect x="710" y="744" width="104" height="96" rx="36" fill="#5c7f45"/>
+    <path d="M512 834 v-18 M540 836 v-20 M732 834 v-18 M760 836 v-20" fill="none" stroke-width="10"/>
+    <!-- Hàm dưới và khoang miệng -->
+    <path d="M470 560 L160 600 C116 610 110 656 150 668 C260 690 400 700 500 660 Z" fill="#5c7f45"/>
+    <path d="M440 540 L170 586 L176 614 Q320 640 460 610 Z" fill="#a8403c" stroke-width="12"/>
+    <path d="M196 624 L212 584 L232 628 M262 632 L280 592 L300 634 M330 634 L348 596 L368 632" fill="#fff" stroke-width="10"/>
+    <!-- Đầu, hàm trên -->
+    <path d="M360 330 C460 270 610 330 610 470 C610 580 520 620 440 584 C400 560 330 552 270 560 L140 566 C92 562 84 500 128 480 C200 456 280 450 310 400 C322 370 336 346 360 330 Z" fill="#5c7f45"/>
+    <path d="M150 566 L166 604 L186 564 M218 562 L236 602 L256 560 M288 558 L306 596 L324 556" fill="#fff" stroke-width="10"/>
+    <!-- Mũi, sẹo -->
+    <path d="M120 482 C120 456 160 450 172 470" fill="#466336" stroke-width="16"/>
+    <path d="M222 470 L262 520 M228 508 L252 486" fill="none" stroke="#c98a6a" stroke-width="9"/>
+    <!-- Hai u mắt -->
+    <path d="M326 398 C316 336 400 320 408 384 Z" fill="#5c7f45" stroke="none"/>
+    <!-- Mắt và gờ mày nhíu -->
+    <rect x="436" y="390" width="40" height="74" rx="20" fill="#161616" stroke="none"/>
+    <rect x="346" y="390" width="40" height="74" rx="20" fill="#161616" stroke="none"/>
+    <path d="M334 362 L390 382 M430 382 L488 360" fill="none" stroke-width="18"/>
+    <path d="M530 420 q18 20 36 0 M520 480 q18 20 36 0" fill="none" stroke="#466336" stroke-width="12"/>
+  </g>
+</svg>

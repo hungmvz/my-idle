@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Bỉ Ngạn Hoa Yêu (Độc vật, Thường): hoa yêu bỉ ngạn cánh đỏ xoè nhọn, nhuỵ dài, mặt trắng hồng, gốc đất đen, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M430 420 Q259 277 182 271" fill="none" stroke="#161616" stroke-width="24"/>
+    <path d="M430 420 Q259 277 182 271" fill="none" stroke="#d8303a" stroke-width="8"/>
+    <circle cx="182" cy="271" r="13" fill="#ffd84a" stroke-width="8"/>
+    <path d="M430 420 Q329 207 284 170" fill="none" stroke="#161616" stroke-width="24"/>
+    <path d="M430 420 Q329 207 284 170" fill="none" stroke="#d8303a" stroke-width="8"/>
+    <circle cx="284" cy="170" r="13" fill="#ffd84a" stroke-width="8"/>
+    <path d="M430 420 Q424 180 422 130" fill="none" stroke="#161616" stroke-width="24"/>
+    <path d="M430 420 Q424 180 422 130" fill="none" stroke="#d8303a" stroke-width="8"/>
+    <circle cx="422" cy="130" r="13" fill="#ffd84a" stroke-width="8"/>
+    <path d="M430 420 Q521 202 562 162" fill="none" stroke="#161616" stroke-width="24"/>
+    <path d="M430 420 Q521 202 562 162" fill="none" stroke="#d8303a" stroke-width="8"/>
+    <circle cx="562" cy="162" r="13" fill="#ffd84a" stroke-width="8"/>
+    <path d="M430 420 Q595 267 669 256" fill="none" stroke="#161616" stroke-width="24"/>
+    <path d="M430 420 Q595 267 669 256" fill="none" stroke="#d8303a" stroke-width="8"/>
+    <circle cx="669" cy="256" r="13" fill="#ffd84a" stroke-width="8"/>
+    <path d="M520 800 C560 700 600 640 560 540" fill="none" stroke="#161616" stroke-width="90"/>
+    <path d="M520 800 C560 700 600 640 560 540" fill="none" stroke="#3f5a3a" stroke-width="46"/>
+    <path d="M540 700 C680 700 760 640 780 540 C790 490 850 480 870 530" fill="none" stroke="#161616" stroke-width="64"/>
+    <path d="M540 700 C680 700 760 640 780 540 C790 490 850 480 870 530" fill="none" stroke="#3f5a3a" stroke-width="20"/>
+    <path d="M520 720 C400 740 300 720 240 640 C210 600 160 610 150 650" fill="none" stroke="#161616" stroke-width="68"/>
+    <path d="M520 720 C400 740 300 720 240 640 C210 600 160 610 150 650" fill="none" stroke="#3f5a3a" stroke-width="24"/>
+    <path d="M600 690 C660 600 760 600 830 640 C780 720 690 740 600 690 Z M480 730 C420 640 330 640 270 690 C330 760 420 770 480 730 Z" fill="#4f7a4a"/>
+    <path d="M390 836 C400 780 450 770 480 790 C500 750 570 750 590 790 C630 770 680 790 690 836 Z" fill="#3a2c30"/>
+    <path d="M663 455 L578 500 L586 597 L491 576 L436 656 L376 579 L283 604 L287 508 L199 467 L264 395 L223 307 L319 294 L344 200 L426 252 L505 196 L535 289 L631 297 L595 387 Z" fill="#d8303a"/>
+    <circle cx="430" cy="420" r="164" fill="#ffe0dc" stroke-width="22"/>
+    <path d="M306 410 Q360 360 404 406 Q450 360 512 412 L500 496 L320 496 Z" fill="#fff6f4" stroke="none"/>
+    <path d="M330 530 Q420 570 510 520" fill="none" stroke="#161616" stroke-width="13"/>
+    <path d="M356 542 L368 578 L388 548 Z M446 550 L462 582 L478 538 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="424" y="404" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="322" y="404" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M310 376 L366 396 M418 396 L474 376" fill="none" stroke-width="18"/>
+  </g>
+</svg>

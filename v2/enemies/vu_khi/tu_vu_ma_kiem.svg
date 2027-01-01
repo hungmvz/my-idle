@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -120 750 240" width="750" height="240">
+  <title>Tử Vụ Ma Kiếm (vũ khí Boss): cự kiếm đen, sống tinh thể tím. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-150" y="-20" width="180" height="40" rx="16" fill="#2c2438"/>
+    <path d="M-110 -15 l16 30 M-74 -15 l16 30 M-38 -15 l16 30" fill="none" stroke="#e0b84e" stroke-width="10"/>
+    <path d="M-160 -28 L-132 0 L-160 28 L-188 0 Z" fill="#a45ae0" stroke-width="16"/>
+    <path d="M40 -46 L180 -40 L210 -64 L240 -40 L360 -40 L390 -60 L420 -36 L520 0 L420 36 L390 60 L360 40 L240 40 L210 64 L180 40 L40 46 Z" fill="#3a2d50"/>
+    <path d="M80 -14 L400 -14 L460 0 L400 14 L80 14 Z" fill="#a45ae0" stroke-width="10"/><path d="M110 0 H380" fill="none" stroke="#e6c8ff" stroke-width="8"/>
+    <path d="M10 -90 L66 -56 L56 0 L66 56 L10 90 L24 0 Z" fill="#e0b84e"/><circle cx="40" cy="0" r="14" fill="#a45ae0" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Giày Huyền Nguyệt, phẩm Thường. Khung 1024 của nhân vật.</title>
+<defs><clipPath id="than"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z"/></clipPath></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="sau"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#4a455f" stroke="#423d54" stroke-width="18"/>
+<g clip-path="url(#than)"><path d="M370 650 H408 C414 720 402 780 398 850 H360 Z" fill="#423d54"/>
+<path d="M452 850 C452 806 480 786 540 768 V850 Z" fill="#716988"/>
+<path d="M452 838 C452 806 480 790 530 776" fill="none" stroke="#b9b3c6" stroke-width="6"/>
+<path d="M380 830 H540" fill="none" stroke="#423d54" stroke-width="28"/>
+<path d="M380 833 H540" fill="none" stroke="#b9b3c6" stroke-width="14"/>
+</g><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="none" stroke="#423d54" stroke-width="18"/>
+<g transform="translate(426 726) rotate(-40)">
+<path d="M-10.4 -7.8 A13.0 13.0 0 1 0 10.4 -7.8 A10.5 10.5 0 1 1 -10.4 -7.8 Z" fill="#d2c39c"/>
+</g>
+<path d="M378 654 H472 V682 H378 Z" fill="#b9b3c6" stroke="#423d54" stroke-width="12"/>
+</g>
+<g id="truoc" transform="translate(134 0)"><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="#5f5a78" stroke="#423d54" stroke-width="18"/>
+<g clip-path="url(#than)"><path d="M370 650 H408 C414 720 402 780 398 850 H360 Z" fill="#4a455f"/>
+<path d="M452 850 C452 806 480 786 540 768 V850 Z" fill="#716988"/>
+<path d="M452 838 C452 806 480 790 530 776" fill="none" stroke="#b9b3c6" stroke-width="6"/>
+<path d="M380 830 H540" fill="none" stroke="#423d54" stroke-width="28"/>
+<path d="M380 833 H540" fill="none" stroke="#b9b3c6" stroke-width="14"/>
+</g><path d="M388 664 L462 664 C458 700 456 736 462 768 C482 784 506 780 522 756 C548 788 530 840 488 840 L412 840 C382 840 378 806 386 786 C394 744 392 704 388 664 Z" fill="none" stroke="#423d54" stroke-width="18"/>
+<g transform="translate(426 726) rotate(-40)">
+<path d="M-10.4 -7.8 A13.0 13.0 0 1 0 10.4 -7.8 A10.5 10.5 0 1 1 -10.4 -7.8 Z" fill="#d2c39c"/>
+</g>
+<path d="M378 654 H472 V682 H378 Z" fill="#b9b3c6" stroke="#423d54" stroke-width="12"/>
+</g>
+</g>
+</svg>

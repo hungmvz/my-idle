@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Nguyệt Quang Thỏ (Dã thú, Thường): Chapter 81. Sinh bằng specs/mockup/ve_100_chapter/ke_thu.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="752" cy="660" r="60" fill="#eceef3" /><ellipse cx="590" cy="680" rx="170" ry="140" fill="#f7f8fb"/><ellipse cx="660" cy="800" rx="110" ry="40" fill="#f7f8fb"/><rect x="450" y="730" width="74" height="106" rx="34" fill="#9cabca"/><rect x="500" y="734" width="74" height="104" rx="34" fill="#f7f8fb"/><path d="M440 340 C420 200 470 90 540 80 C590 150 570 270 520 370 Z" fill="#f7f8fb" /><path d="M470 320 C466 220 500 140 534 130 C556 190 540 260 506 330 Z" fill="#d45489" stroke="none"/><path d="M330 330 C270 220 280 110 330 80 C390 130 410 240 400 330 Z" fill="#f7f8fb" /><path d="M344 300 C312 220 316 150 336 130 C366 170 378 240 374 300 Z" fill="#d45489" stroke="none"/><circle cx="410" cy="460" r="168" fill="#f7f8fb" /><path d="M262 420 Q326 380 364 424 Q420 380 460 432 L452 514 L272 516 Z" fill="#eceef3" stroke="none"/><path d="M290 540 l30 0 l-15 20 Z" fill="#d45489" stroke-width="10"/><path d="M305 562 Q280 590 250 572 M305 562 Q330 590 362 570" fill="none" stroke="#161616" stroke-width="11"/><path d="M290 580 h30 v32 h-30 Z" fill="#fff" stroke-width="8"/><rect x="382" y="420" width="38" height="72" rx="19" fill="#161616" stroke="none"/><rect x="292" y="420" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M280 392 l56 20 M376 412 l56 -20" fill="none" stroke-width="20"/>
+  </g>
+</svg>

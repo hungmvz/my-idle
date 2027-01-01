@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Băng Thương (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 525.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-15" width="590" height="30" rx="13" fill="#5d6f80" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#e6f7fd" stroke-width="10"/>
+    <path d="M340 -24 L390 -70 L410 -36 L530 0 L410 36 L390 70 L340 24 Z" fill="#8fd3ee"/>
+    <path d="M390 0 H470" fill="none" stroke="#e6f7fd" stroke-width="11"/>
+  </g>
+</svg>

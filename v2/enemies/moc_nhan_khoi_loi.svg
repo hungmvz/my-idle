@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mộc Nhân Khôi Lỗi (Yêu thú, Tinh nhuệ): cọc gỗ tập võ biết đi, đai sắt, tay chốt gỗ, mắt khắc, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Chốt gỗ phía xa -->
+    <path d="M660 560 L820 520 M660 660 L810 680" fill="none" stroke-width="72"/>
+    <path d="M660 560 L820 520 M660 660 L810 680" fill="none" stroke="#8a6238" stroke-width="28"/>
+    <!-- Chân -->
+    <rect x="410" y="760" width="96" height="80" rx="24" fill="#8a6238"/>
+    <rect x="560" y="760" width="96" height="80" rx="24" fill="#8a6238"/>
+    <!-- Thân cọc gỗ -->
+    <path d="M370 500 L690 500 L700 780 Q530 816 360 780 Z" fill="#c08f58"/>
+    <path d="M610 520 C600 600 620 690 610 780 M660 520 C654 600 668 690 660 770" fill="none" stroke="#94693c" stroke-width="12"/>
+    <!-- Đai sắt -->
+    <path d="M364 556 Q530 588 696 556 L698 606 Q530 640 362 606 Z" fill="#7b838c" stroke-width="18"/>
+    <path d="M360 716 Q530 750 700 716 L702 764 Q530 800 360 764 Z" fill="#7b838c" stroke-width="18"/>
+    <g fill="#c9ced4" stroke-width="6"><circle cx="410" cy="586" r="9"/><circle cx="530" cy="602" r="9"/><circle cx="650" cy="586" r="9"/><circle cx="410" cy="746" r="9"/><circle cx="530" cy="762" r="9"/><circle cx="650" cy="746" r="9"/></g>
+    <!-- Bia luyện võ -->
+    <circle cx="634" cy="662" r="38" fill="#efe6d0" stroke-width="12"/><circle cx="634" cy="662" r="15" fill="#c0392b" stroke-width="8"/>
+    <!-- Tay chốt gỗ phía gần -->
+    <path d="M430 540 L220 500 M560 670 L250 690" fill="none" stroke-width="84"/>
+    <path d="M430 540 L220 500 M560 670 L250 690" fill="none" stroke="#c08f58" stroke-width="40"/>
+    <ellipse cx="206" cy="498" rx="26" ry="42" fill="#e2bd86"/><ellipse cx="236" cy="690" rx="26" ry="42" fill="#e2bd86"/>
+    <path d="M206 484 v26 M236 676 v26" fill="none" stroke="#94693c" stroke-width="10"/>
+    <!-- Đầu khúc gỗ -->
+    <path d="M320 220 L320 460 Q500 530 680 460 L680 220 Z" fill="#c08f58"/>
+    <path d="M610 250 C600 320 620 400 610 478 M650 250 C644 320 656 400 648 460" fill="none" stroke="#94693c" stroke-width="12"/>
+    <ellipse cx="500" cy="220" rx="180" ry="66" fill="#e2bd86"/>
+    <ellipse cx="500" cy="220" rx="110" ry="36" fill="none" stroke="#94693c" stroke-width="12"/><ellipse cx="500" cy="220" rx="46" ry="14" fill="none" stroke="#94693c" stroke-width="12"/>
+    <path d="M580 280 L560 330 L590 360" fill="none" stroke-width="12"/>
+    <!-- Miệng khắc răng cưa -->
+    <path d="M350 440 L380 426 L406 452 L436 434 L466 460 L496 440" fill="none" stroke-width="14"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="436" y="330" width="42" height="76" rx="20" fill="#161616" stroke="none"/>
+    <rect x="348" y="330" width="42" height="76" rx="20" fill="#161616" stroke="none"/>
+    <path d="M338 302 L396 322 M430 322 L496 300" fill="none" stroke-width="20"/>
+  </g>
+</svg>

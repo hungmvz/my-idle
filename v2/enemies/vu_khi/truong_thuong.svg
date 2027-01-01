@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -90 790 180" width="790" height="180">
+  <title>Trường Thương (vũ khí kẻ thù): thương sắt tua đỏ. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 530.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-14" width="580" height="28" rx="13" fill="#a3703c"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#4a6a96" stroke-width="10"/>
+    <path d="M340 -18 C320 -50 300 -56 270 -54 C290 -30 280 -14 262 0 C280 14 290 30 270 54 C300 56 320 50 340 18 Z" fill="#c9372f"/>
+    <path d="M370 -20 L420 -44 L530 0 L420 44 L370 20 Z" fill="#c9ced4"/><path d="M390 0 H480" fill="none" stroke="#7b838c" stroke-width="10"/>
+  </g>
+</svg>

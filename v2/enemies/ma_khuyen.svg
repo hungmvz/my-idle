@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Ma Khuyển (Dã thú, Thường): chó ma lông đen, mắt đỏ, gai xương dọc lưng, vòng xích, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M730 670 C840 690 890 620 870 520" fill="none" stroke="#161616" stroke-width="64"/>
+    <path d="M730 670 C840 690 890 620 870 520" fill="none" stroke="#3a3038" stroke-width="20"/>
+    <path d="M770 660 l10 44 M830 636 l34 26 M850 580 l46 4" fill="none" stroke="#161616" stroke-width="14"/>
+    <path d="M500 580 L520 490 L560 560 L600 480 L640 560 L690 510 L710 600 Z" fill="#e6e0cc"/>
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#241c22"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#241c22"/>
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#3a3038" stroke-width="22"/>
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#3a3038"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#3a3038"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke="#161616" stroke-width="9"/>
+    <path d="M410 600 Q500 600 546 530" fill="none" stroke="#161616" stroke-width="60"/>
+    <path d="M410 600 Q500 600 546 530" fill="none" stroke="#7b838c" stroke-width="16"/>
+    <path d="M420 310 L488 160 L540 320 Z" fill="#3a3038"/>
+    <path d="M450 290 L484 214 L510 296 Z" fill="#a3202e" stroke="none"/>
+    <path d="M264 330 L276 166 L376 280 Z" fill="#3a3038"/>
+    <path d="M290 304 L294 224 L344 284 Z" fill="#a3202e" stroke="none"/>
+    <circle cx="380" cy="430" r="172" fill="#3a3038" stroke-width="22"/>
+    <path d="M222 380 Q290 340 330 384 Q390 340 432 392 L424 480 L236 482 Z" fill="#6a3a40" stroke="none"/>
+    <path d="M310 508 C250 490 182 490 152 518 C130 542 146 584 192 594 C246 604 304 594 340 570 Z" fill="#8a5a5a"/>
+    <path d="M140 518 C140 496 180 492 190 512 C196 530 168 542 150 534 Z" fill="#161616" stroke-width="10"/>
+    <path d="M190 566 Q240 586 296 560" fill="none" stroke="#161616" stroke-width="10"/>
+    <path d="M206 570 L218 602 L232 574 Z M256 574 L270 602 L282 566 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="392" width="38" height="72" rx="19" fill="#f06a5a" stroke="none"/>
+    <rect x="238" y="392" width="38" height="72" rx="19" fill="#f06a5a" stroke="none"/>
+    <path d="M226 364 L282 384 M320 384 L376 364" fill="none" stroke-width="16"/>
+  </g>
+</svg>

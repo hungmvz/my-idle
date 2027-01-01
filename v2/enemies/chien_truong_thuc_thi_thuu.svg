@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Chiến Trường Thực Thi Thứu (Dã thú, Thường): kền kền ăn xác, đầu trọc hồng, cổ lông trắng, cánh nâu đen, mỏ dính máu, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M660 650 L860 700 L820 744 L866 792 L780 806 L620 770 Z" fill="#2f2524"/>
+    <path d="M490 720 V800 M490 806 L438 830 M490 806 L480 836 M490 806 L526 832" fill="none" stroke-width="42"/>
+    <path d="M490 720 V800 M490 806 L438 830 M490 806 L480 836 M490 806 L526 832" fill="none" stroke="#c9a08a" stroke-width="15"/>
+    <path d="M600 720 V800 M600 806 L548 830 M600 806 L590 836 M600 806 L636 832" fill="none" stroke-width="42"/>
+    <path d="M600 720 V800 M600 806 L548 830 M600 806 L590 836 M600 806 L636 832" fill="none" stroke="#c9a08a" stroke-width="15"/>
+    <path d="M360 540 C390 470 600 460 680 560 C740 650 700 770 580 780 C440 790 340 690 360 540 Z" fill="#4a3a38"/>
+    <path d="M390 600 q18 22 36 0 q18 22 36 0 M410 654 q18 22 36 0 q18 22 36 0 M446 708 q18 22 36 0" fill="none" stroke="#7a625c" stroke-width="13"/>
+    <path d="M500 540 C600 480 720 520 770 600 L880 640 L806 664 L850 712 L770 706 L790 758 L710 730 L700 776 C590 760 500 660 500 540 Z" fill="#4a3a38"/>
+    <path d="M560 580 L700 620 M570 630 L710 676 M610 686 L700 720" fill="none" stroke="#7a625c" stroke-width="15"/>
+    <path d="M300 560 L330 520 L300 500 L400 480 L560 470 L600 520 L570 540 L600 590 L540 590 L520 630 L470 600 L430 640 L400 600 L340 620 Z" fill="#efe6dc"/>
+    <circle cx="390" cy="400" r="154" fill="#e0a090" stroke-width="22"/>
+    <path d="M470 300 q24 24 26 56 M500 420 q0 30 -14 56" fill="none" stroke="#b06a5e" stroke-width="12"/>
+    <path d="M256 390 Q300 336 350 370 Q400 336 446 390 L436 484 Q360 524 276 494 Z" fill="#f0c0b0" stroke="none"/>
+    <path d="M300 420 C230 400 160 430 150 500 C148 540 160 560 176 566 C186 530 220 516 300 516 Z" fill="#e0b84e"/>
+    <path d="M206 512 Q250 540 310 530 L304 500 Z" fill="#e0b84e" stroke-width="14"/>
+    <circle cx="240" cy="450" r="8" fill="#161616" stroke="none"/>
+    <path d="M150 520 C148 540 160 560 176 566 C180 548 190 536 206 528 Z" fill="#c9372f" stroke-width="10"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="376" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="290" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M278 350 L334 370 M370 370 L426 350" fill="none" stroke-width="20"/>
+  </g>
+</svg>

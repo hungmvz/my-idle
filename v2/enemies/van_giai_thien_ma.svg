@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Vân Giai Thiên Mã (Dã thú, Thường): Chapter 44. Sinh bằng specs/mockup/ve_100_chapter/ke_thu.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M740 600 C850 580 880 660 860 800 C820 780 800 740 790 700 C780 720 760 720 730 700 Z" fill="#d4b454" /><rect x="430" y="700" width="68" height="134" rx="30" fill="#5184b8"/><rect x="650" y="700" width="68" height="134" rx="30" fill="#5184b8"/><ellipse cx="590" cy="640" rx="190" ry="104" fill="#9ab8d6"/><rect x="476" y="708" width="78" height="130" rx="34" fill="#9ab8d6"/><rect x="698" y="708" width="78" height="130" rx="34" fill="#9ab8d6"/><path d="M476 812 H554 V838 H476 Z M698 812 H776 V838 H698 Z" fill="#5184b8" stroke-width="14"/><path d="M440 220 L560 210 L540 270 L640 300 L600 360 L680 420 L610 460 L650 540 L560 560 L470 600 Z" fill="#d4b454" /><path d="M420 300 L470 150 L520 290 Z" fill="#9ab8d6" /><path d="M310 290 L330 160 L400 270 Z" fill="#9ab8d6" /><circle cx="400" cy="410" r="160" fill="#9ab8d6" /><path d="M258 370 Q320 334 356 372 Q410 334 448 380 L440 462 L268 464 Z" fill="#ebf0f5" stroke="none"/><path d="M340 470 C280 450 190 470 160 530 C140 590 180 630 240 624 C310 620 370 600 390 550 Z" fill="#ebf0f5" /><circle cx="188" cy="548" r="9" fill="#161616" stroke="none"/><path d="M190 598 Q240 606 290 590" fill="none" stroke="#161616" stroke-width="11"/><rect x="376" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/><rect x="286" y="378" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M274 350 l56 20 M370 370 l56 -20" fill="none" stroke-width="20"/><path d="M360 230 L400 330 L440 220 Z" fill="#d4b454" stroke-width="16"/>
+  </g>
+</svg>

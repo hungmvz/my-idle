@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 67, Cửu Âm Quỷ Khư. Sinh bằng specs/mockup/ve_100_chapter/sa_ban.mjs -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#26283f" stroke-width="3.5"/>
+  <g transform="translate(30 163)"><path d="M-4 -5 H4 L-3 5 M0 -5 V1" fill="none" stroke="#7fe0c8" stroke-width="2"/></g><g transform="translate(60 163)"><path d="M-4 -5 H4 V5 H-4" fill="none" stroke="#7fe0c8" stroke-width="2"/></g><g transform="translate(90 163)"><path d="M0 -6 L5 0 L0 6 L-5 0 Z" fill="none" stroke="#7fe0c8" stroke-width="2"/></g><g transform="translate(120 163)"><path d="M-4 -5 H4 L-3 5 M0 -5 V1" fill="none" stroke="#7fe0c8" stroke-width="2"/></g><g transform="translate(150 163)"><path d="M-4 -5 H4 V5 H-4" fill="none" stroke="#7fe0c8" stroke-width="2"/></g><g transform="translate(180 163)"><path d="M0 -6 L5 0 L0 6 L-5 0 Z" fill="none" stroke="#7fe0c8" stroke-width="2"/></g><g transform="translate(210 163)"><path d="M-4 -5 H4 L-3 5 M0 -5 V1" fill="none" stroke="#7fe0c8" stroke-width="2"/></g>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#4a4d6a" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#5f6a7a"/>
+  <g><g transform="translate(60 36)"><circle cx="0" cy="0" r="15" fill="#a8e0b8" /><circle cx="-4.5" cy="-3" r="2.6999999999999997" fill="#85d49c" stroke="none"/><circle cx="4.5" cy="3.75" r="3.75" fill="#85d49c" stroke="none"/></g>
+  <g transform="translate(120 86)"><path d="M-85 0 L-27.2 -33.12 L0 -46 L34 -27.599999999999998 L85 0 Z" fill="#33403f" /><path d="M0 -46 L34 -27.599999999999998 L85 0 H13.6 L-3.4 -23 Z" fill="#293332" stroke="none"/><path d="M-85 0 L-27.2 -33.12 L0 -46 L34 -27.599999999999998 L85 0" fill="none" /></g>
+  <g transform="translate(120 100) scale(1.5)"><path d="M-13 0 L-17 -26 L-8 -36 H8 L17 -26 L13 0 Z" fill="#4a5a4a" /><path d="M-9 -4 L-11 -24 L-5 -31 H5 L11 -24 L9 -4 Z" fill="#5d715d" stroke-width="1.8"/><path d="M0 -26 V-10 M-5 -20 H5" fill="none" stroke="#e8c050" stroke-width="2.4"/></g></g>
+  <g transform="translate(56 124) scale(0.85)"><path d="M-13 0 L-17 -26 L-8 -36 H8 L17 -26 L13 0 Z" fill="#7a4a2c" /><path d="M-9 -4 L-11 -24 L-5 -31 H5 L11 -24 L9 -4 Z" fill="#995d37" stroke-width="1.8"/><path d="M0 -26 V-10 M-5 -20 H5" fill="none" stroke="#e8c050" stroke-width="2.4"/></g>
+  <g transform="translate(184 124) scale(0.85)"><path d="M-13 0 L-17 -26 L-8 -36 H8 L17 -26 L13 0 Z" fill="#7a4a2c" /><path d="M-9 -4 L-11 -24 L-5 -31 H5 L11 -24 L9 -4 Z" fill="#995d37" stroke-width="1.8"/><path d="M0 -26 V-10 M-5 -20 H5" fill="none" stroke="#e8c050" stroke-width="2.4"/></g>
+  <g transform="translate(86 128) scale(0.7)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#7a8a80" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#26282f" stroke-width="2"/></g>
+  <g transform="translate(154 128) scale(0.7)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#7a8a80" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#26282f" stroke-width="2"/></g>
+  <g transform="translate(206 128) scale(0.7)"><path d="M-9 0 C-16 -10 -6 -16 -8 -26 C0 -22 2 -14 3 -12 C6 -16 6 -20 6 -22 C15 -12 13 -4 9 0 Z" fill="#4fae7a" stroke-width="2.2"/><path d="M-4 0 C-7 -6 0 -9 0 -14 C6 -8 6 -3 4 0 Z" fill="#c8f0b0" stroke="none"/></g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thạch Bi Linh (Tà tu, Thường): linh thể bia đá khắc phù văn, mặt hiện giữa bia, đế rùa đá, khói vàng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M740 800 L850 830 L760 836 Z" fill="#857758"/>
+    <path d="M270 800 C190 800 130 770 140 710 C150 660 230 650 270 700 L320 760 Z" fill="#857758"/>
+    <circle cx="186" cy="706" r="9" fill="#161616" stroke="none"/>
+    <path d="M146 748 Q176 762 206 750" fill="none" stroke="#161616" stroke-width="10"/>
+    <path d="M250 836 C240 740 340 700 520 700 C700 700 780 760 760 836 Z" fill="#857758"/>
+    <path d="M380 740 L430 790 L520 760 L610 790 L660 740" fill="none" stroke="#5f5438" stroke-width="14"/>
+    <path d="M330 720 L320 270 C330 190 420 140 510 140 C600 140 690 190 700 270 L690 720 Z" fill="#b8a888"/>
+    <path d="M620 170 C670 200 696 240 700 270 L690 720 L620 720 Z" fill="#857758" stroke="none"/>
+    <path d="M330 720 L320 270 C330 190 420 140 510 140 C600 140 690 190 700 270 L690 720 Z" fill="none"/>
+    <g transform="translate(440 240) rotate(0) scale(0.8)">
+    <path d="M-20 -30 H20 M0 -30 V30 M-20 30 L0 10 L20 30 M-16 -8 H16" fill="none" stroke="#e8c050" stroke-width="15"/>
+    </g>
+    <g transform="translate(530 240) rotate(0) scale(0.8)">
+    <path d="M-20 -30 H20 M0 -30 V30 M-20 30 L0 10 L20 30 M-16 -8 H16" fill="none" stroke="#e8c050" stroke-width="15"/>
+    </g>
+    <g transform="translate(400 650) rotate(0) scale(0.8)">
+    <path d="M-20 -30 H20 M0 -30 V30 M-20 30 L0 10 L20 30 M-16 -8 H16" fill="none" stroke="#e8c050" stroke-width="15"/>
+    </g>
+    <g transform="translate(490 650) rotate(0) scale(0.8)">
+    <path d="M-20 -30 H20 M0 -30 V30 M-20 30 L0 10 L20 30 M-16 -8 H16" fill="none" stroke="#e8c050" stroke-width="15"/>
+    </g>
+    <g transform="translate(580 650) rotate(0) scale(0.8)">
+    <path d="M-20 -30 H20 M0 -30 V30 M-20 30 L0 10 L20 30 M-16 -8 H16" fill="none" stroke="#e8c050" stroke-width="15"/>
+    </g>
+    <path d="M350 390 Q410 340 460 390 Q520 340 590 392 L578 500 L362 500 Z" fill="#efe6d0" stroke="none"/>
+    <path d="M420 560 Q480 580 540 552" fill="none" stroke="#161616" stroke-width="14"/>
+    <path d="M300 340 C210 330 170 400 190 470 C210 440 240 440 260 460 C270 420 290 400 320 400 Z M710 420 C800 400 850 450 840 530 C810 500 780 510 770 530 C760 490 740 480 700 490 Z" fill="#fff0b8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="486" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="376" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M364 364 L420 384 M480 384 L536 364" fill="none" stroke-width="20"/>
+  </g>
+</svg>

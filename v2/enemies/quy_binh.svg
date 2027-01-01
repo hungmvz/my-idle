@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Quỷ Binh (Tà tu, Thường): người, cùng dáng thân và khung toạ độ với nhân vật chính; lính đầu lâu, mũ sắt gỉ thủng, giáp rách xanh lục. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#3c4038"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#494e44"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#4c6152"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#3a4c40" stroke="none"/>
+      <path d="M404 744 L408 800 M448 750 L446 812 M492 752 L490 816 M536 750 L538 814 M580 744 L586 800" fill="none" stroke-width="10"/>
+      <!-- Xương sườn lộ -->
+      <path d="M500 590 Q550 604 604 588 M500 620 Q550 634 608 616 M502 650 Q550 660 610 644" fill="none" stroke-width="24"/>
+      <path d="M500 590 Q550 604 604 588 M500 620 Q550 634 608 616 M502 650 Q550 660 610 644" fill="none" stroke="#e6e0cc" stroke-width="9"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#5a4632" stroke-width="16"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#e6e0cc"/>
+      <g clip-path="url(#dau)">
+        <path d="M560 500 L580 460 L600 500 Z" fill="#161616" stroke-width="8"/>
+        <path d="M440 530 Q560 566 690 514 M500 524 v40 M540 530 v44 M580 532 v44 M620 528 v44" fill="none" stroke-width="11"/>
+        <path d="M420 420 L396 470 L420 500" fill="none" stroke="#b4ad96" stroke-width="12"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Mũ sắt gỉ -->
+      <path d="M262 330 C262 200 350 120 470 120 C590 120 676 200 690 310 L700 330 Q480 290 250 360 Z" fill="#8a6a50"/>
+      <path d="M250 330 Q480 256 700 300 L704 346 Q480 306 250 380 Z" fill="#6b5040" stroke-width="18"/>
+      <path d="M456 124 L470 50 L494 122 Z" fill="#6b5040" stroke-width="18"/>
+      <path d="M350 210 L390 196 L380 240 L350 250 Z" fill="#161616" stroke-width="8"/>
+      <path d="M540 170 q30 10 40 40 M600 230 q14 14 14 30" fill="none" stroke="#b58a66" stroke-width="12"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="398" width="46" height="78" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="398" width="46" height="78" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

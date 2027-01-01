@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Vạn Linh Hải Hoàng (Yêu thú, Boss): hải hoàng bạch tuộc khổng lồ, tám xúc tu, vương miện san hô vàng, vảy lam, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+    <path d="M640 720 C780 740 860 700 860 600 C860 550 876 536 890 560" fill="none" stroke="#161616" stroke-width="98"/>
+    <path d="M640 720 C780 740 860 700 860 600 C860 550 876 536 890 560" fill="none" stroke="#2f6f96" stroke-width="54"/>
+    <path d="M620 760 C720 830 840 820 880 750" fill="none" stroke="#161616" stroke-width="88"/>
+    <path d="M620 760 C720 830 840 820 880 750" fill="none" stroke="#2f6f96" stroke-width="44"/>
+    <path d="M380 740 C260 760 190 720 180 640 C176 590 130 590 120 620" fill="none" stroke="#161616" stroke-width="94"/>
+    <path d="M380 740 C260 760 190 720 180 640 C176 590 130 590 120 620" fill="none" stroke="#2f6f96" stroke-width="50"/>
+    <path d="M420 770 C360 830 260 836 210 800" fill="none" stroke="#161616" stroke-width="88"/>
+    <path d="M420 770 C360 830 260 836 210 800" fill="none" stroke="#3f8fb8" stroke-width="44"/>
+    <path d="M560 780 C580 820 620 826 660 820" fill="none" stroke="#161616" stroke-width="84"/>
+    <path d="M560 780 C580 820 620 826 660 820" fill="none" stroke="#3f8fb8" stroke-width="40"/>
+    <path d="M300 560 C200 420 240 210 460 190 C700 180 780 380 690 560 C720 640 700 740 640 780 C560 830 420 820 360 770 C310 720 290 640 300 560 Z" fill="#3f8fb8"/>
+    <path d="M330 620 Q500 700 670 610 Q690 720 620 770 Q500 810 380 760 Q330 700 330 620 Z" fill="#2f6f96" stroke="none"/>
+    <circle cx="400" cy="720" r="15" fill="#bfe6f0" stroke-width="9"/>
+    <circle cx="470" cy="744" r="15" fill="#bfe6f0" stroke-width="9"/>
+    <circle cx="540" cy="744" r="15" fill="#bfe6f0" stroke-width="9"/>
+    <circle cx="610" cy="716" r="15" fill="#bfe6f0" stroke-width="9"/>
+    <path d="M480 660 C400 720 300 700 260 620 C240 570 190 580 190 610" fill="none" stroke="#161616" stroke-width="94"/>
+    <path d="M480 660 C400 720 300 700 260 620 C240 570 190 580 190 610" fill="none" stroke="#3f8fb8" stroke-width="50"/>
+    <path d="M330 260 L300 156 L380 200 L440 150 L490 196 L560 150 L590 200 L660 170 L630 270 Q480 220 330 260 Z" fill="#e8c95c"/>
+    <circle cx="480" cy="218" r="17" fill="#f08070" stroke-width="11"/>
+    <path d="M300 420 Q370 360 424 410 Q490 360 560 420 L548 520 L316 520 Z" fill="#bfe6f0" stroke="none"/>
+    <path d="M350 560 Q440 600 540 550" fill="none" stroke="#161616" stroke-width="14"/>
+    <path d="M380 574 L394 612 L416 580 Z M470 582 L488 616 L506 568 Z" fill="#fff" stroke-width="9"/>
+    <circle cx="620" cy="400" r="18" fill="#7fd0d8" stroke-width="10"/>
+    <circle cx="650" cy="470" r="13" fill="#7fd0d8" stroke-width="9"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="452" y="418" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="328" y="418" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M316 390 L372 410 M446 410 L502 390" fill="none" stroke-width="20"/>
+    </g>
+  </g>
+</svg>

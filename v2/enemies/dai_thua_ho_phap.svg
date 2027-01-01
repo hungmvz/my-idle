@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Đại Thừa Hộ Pháp (Đạo tặc, Thường): người, cùng dáng thân và khung toạ độ với nhân vật chính; hộ pháp đại thừa đầu trọc, chấm giới, cà sa cam vàng, tràng hạt, mày rậm. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="390" cy="360" r="242" fill="none" stroke-width="58"/>
+    <circle cx="390" cy="360" r="242" fill="none" stroke="#e8c050" stroke-width="18"/>
+    <circle cx="248" cy="556" r="18" fill="#fff" stroke-width="13"/>
+    <circle cx="171" cy="463" r="18" fill="#fff" stroke-width="13"/>
+    <circle cx="148" cy="346" r="18" fill="#fff" stroke-width="13"/>
+    <circle cx="185" cy="232" r="18" fill="#fff" stroke-width="13"/>
+    <circle cx="271" cy="149" r="18" fill="#fff" stroke-width="13"/>
+    <circle cx="387" cy="118" r="18" fill="#fff" stroke-width="13"/>
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#3a3432"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#4a423e"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#f0a040"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#c4742a" stroke="none"/>
+      <path d="M363 744 Q492 784 619 744 L618 780 Q492 822 362 780 Z" fill="#c9372f" stroke-width="14"/>
+    <path d="M604 524 L372 700 L364 620 L520 520 Z" fill="#c9372f" stroke-width="15"/>
+    <path d="M560 540 L380 670" fill="none" stroke="#e8c050" stroke-width="10"/>
+    <circle cx="430" cy="590" r="16" fill="#6b3a24" stroke-width="10"/>
+    <circle cx="450" cy="626" r="16" fill="#6b3a24" stroke-width="10"/>
+    <circle cx="486" cy="652" r="16" fill="#6b3a24" stroke-width="10"/>
+    <circle cx="530" cy="656" r="16" fill="#6b3a24" stroke-width="10"/>
+    <circle cx="570" cy="636" r="16" fill="#6b3a24" stroke-width="10"/>
+    <circle cx="594" cy="600" r="16" fill="#6b3a24" stroke-width="10"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#c9372f" stroke-width="16"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#e8b890"/>
+      <g clip-path="url(#dau)">
+    <path d="M536 514 Q580 496 624 508" fill="none" stroke="#161616" stroke-width="12"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+    <circle cx="500" cy="206" r="11" fill="#a86a4a" stroke="none"/>
+    <circle cx="546" cy="214" r="11" fill="#a86a4a" stroke="none"/>
+    <circle cx="590" cy="232" r="11" fill="#a86a4a" stroke="none"/>
+    <circle cx="494" cy="244" r="11" fill="#a86a4a" stroke="none"/>
+    <circle cx="540" cy="254" r="11" fill="#a86a4a" stroke="none"/>
+    <circle cx="584" cy="270" r="11" fill="#a86a4a" stroke="none"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="28"/>
+    </g>
+  </g>
+</svg>

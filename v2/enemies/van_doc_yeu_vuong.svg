@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Vạn Độc Yêu Vương (Độc vật, Boss): yêu vương mình rết bọ cạp, bành cổ rắn hổ, đuôi kim độc, vương miện vàng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+      <!-- Đuôi bọ cạp -->
+    <path d="M680 720 C800 720 850 640 836 520 C826 440 800 390 776 396" fill="none" stroke-width="106"/>
+    <path d="M680 720 C800 720 850 640 836 520 C826 440 800 390 776 396" fill="none" stroke="#5a3a78" stroke-width="62"/>
+      <path d="M752 640 l60 40 M790 560 l72 6 M776 480 l64 -34" fill="none" stroke-width="13"/>
+      <path d="M800 430 C744 446 712 410 726 360 L700 250 L796 326 C840 350 840 410 800 430 Z" fill="#8fd14f"/>
+      <!-- Chân côn trùng phía xa -->
+      <path d="M470 760 L400 830 M600 770 L580 836 M700 760 L760 836" fill="none" stroke-width="42"/>
+      <!-- Thân dưới -->
+      <ellipse cx="580" cy="720" rx="186" ry="92" fill="#5a3a78"/>
+      <path d="M560 640 Q520 720 560 800 M650 640 Q616 720 650 798 M724 676 Q700 720 720 770" fill="none" stroke-width="13"/>
+      <g fill="#8fd14f" stroke-width="10"><circle cx="600" cy="700" r="17"/><circle cx="680" cy="710" r="14"/></g>
+      <!-- Chân phía gần -->
+      <path d="M470 770 L420 770 L400 836 M580 790 L550 800 L540 838 M680 780 L720 790 L726 838" fill="none" stroke-width="50"/><path d="M470 770 L420 770 L404 822 M580 790 L550 800 L542 824 M680 780 L720 790 L725 824" fill="none" stroke="#9a5cc0" stroke-width="14"/>
+      <!-- Bành cổ rắn hổ -->
+      <path d="M420 190 C560 160 690 260 680 420 C680 540 600 620 540 700 C500 740 420 740 390 690 C350 620 340 500 360 420 Z" fill="#3f8a4f"/>
+      <path d="M630 330 C662 330 662 400 630 400 C598 400 598 330 630 330 Z M622 440 q26 30 0 60 q-26 -30 0 -60 Z" fill="#f0d060" stroke-width="13"/>
+      <!-- Bụng -->
+      <path d="M390 560 C370 620 390 700 430 710 C480 710 520 640 520 560 Z" fill="#e8e6a0" stroke-width="16"/>
+      <path d="M396 610 H508 M404 656 H490" fill="none" stroke="#b5b870" stroke-width="12"/>
+      <!-- Càng bọ cạp phía trước -->
+    <path d="M480 640 C400 680 340 680 290 650" fill="none" stroke-width="84"/>
+    <path d="M480 640 C400 680 340 680 290 650" fill="none" stroke="#5a3a78" stroke-width="40"/>
+      <path d="M310 690 C250 710 180 680 150 610 L214 630 L190 570 C250 570 320 600 330 650 Z" fill="#9a5cc0"/>
+      <!-- Vương miện vàng -->
+      <path d="M310 270 L300 160 L356 210 L400 146 L444 208 L506 158 L510 280 Z" fill="#e7b85c"/>
+      <circle cx="402" cy="224" r="17" fill="#8fd14f" stroke-width="11"/>
+      <!-- Đầu -->
+      <ellipse cx="400" cy="396" rx="184" ry="148" fill="#4fa85f"/>
+      <path d="M256 346 Q316 310 352 350 Q410 312 474 348 L464 440 L268 438 Z" fill="#dff0b8" stroke="none"/>
+      <path d="M232 440 Q330 484 470 450 Q440 528 330 530 Q246 516 232 440 Z" fill="#6e2a36" stroke-width="18"/>
+      <path d="M276 460 L290 516 L312 466 Z M396 470 L414 516 L434 460 Z" fill="#fff" stroke-width="9"/>
+      <path d="M292 522 q-14 22 0 34 q14 -12 0 -34 Z" fill="#8fd14f" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="388" y="346" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="284" y="346" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M272 318 L328 338 M382 338 L438 318" fill="none" stroke-width="20"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>Bụi dưới chân lúc nhân vật đi trong trận: đốm mờ dần từ tâm ra mép</title>
+  <defs>
+    <radialGradient id="g">
+      <stop offset="0" stop-color="#e2d3b6"/>
+      <stop offset=".35" stop-color="#e2d3b6" stop-opacity=".65"/>
+      <stop offset=".7" stop-color="#e2d3b6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#e2d3b6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="50" fill="url(#g)"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hắc Hùng (Yêu thú, Tinh nhuệ): gấu đen đứng thẳng, vết trăng khuyết trước ngực, sẹo qua mắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="840" rx="300" ry="46" fill="#000" opacity=".3" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tay phía xa -->
+    <ellipse cx="740" cy="650" rx="62" ry="100" fill="#2c2831" transform="rotate(-14 740 650)"/>
+    <!-- Bàn chân -->
+    <rect x="370" y="770" width="140" height="74" rx="34" fill="#3e3944"/>
+    <rect x="560" y="770" width="140" height="74" rx="34" fill="#3e3944"/>
+    <!-- Thân -->
+    <path d="M330 500 L720 500 C752 600 760 700 742 800 Q530 850 318 800 C300 700 302 600 330 500 Z" fill="#3e3944"/>
+    <!-- Vết trăng khuyết trước ngực -->
+    <path d="M400 528 Q520 572 640 528 L634 552 Q596 608 520 618 Q444 608 406 552 Z" fill="#efe6d0" stroke-width="14"/>
+    <!-- Tay phía gần vươn tới, móng vuốt -->
+    <path d="M470 690 C400 696 336 704 286 704" fill="none" stroke-width="124"/>
+    <path d="M470 690 C400 696 336 704 286 704" fill="none" stroke="#3e3944" stroke-width="80"/>
+    <g fill="#f4efe4" stroke-width="10">
+      <path d="M234 668 L198 658 L224 688 Z"/>
+      <path d="M226 704 L188 704 L222 724 Z"/>
+      <path d="M234 740 L200 754 L232 760 Z"/>
+    </g>
+    <!-- Tai -->
+    <circle cx="360" cy="178" r="58" fill="#3e3944"/>
+    <circle cx="360" cy="178" r="28" fill="#c9a27a" stroke="none"/>
+    <circle cx="592" cy="162" r="58" fill="#3e3944"/>
+    <circle cx="592" cy="162" r="28" fill="#c9a27a" stroke="none"/>
+    <!-- Đầu -->
+    <circle cx="480" cy="330" r="190" fill="#3e3944"/>
+    <path d="M572 186 A170 170 0 0 1 642 282" fill="none" stroke="#5b5463" stroke-width="14"/>
+    <!-- Mõm -->
+    <ellipse cx="360" cy="404" rx="102" ry="74" fill="#c9a27a"/>
+    <ellipse cx="282" cy="376" rx="34" ry="24" fill="#161616" stroke-width="8"/>
+    <path d="M300 438 Q342 460 394 446" fill="none" stroke-width="12"/>
+    <path d="M330 450 L342 480 L354 450 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt, lông mày nhíu, sẹo -->
+    <rect x="420" y="238" width="40" height="74" rx="20" fill="#161616" stroke="none"/>
+    <rect x="330" y="238" width="40" height="74" rx="20" fill="#161616" stroke="none"/>
+    <path d="M318 218 L374 234 M414 234 L470 218" fill="none" stroke-width="18"/>
+    <path d="M428 200 L466 336" fill="none" stroke="#c46a6a" stroke-width="10"/>
+  </g>
+</svg>

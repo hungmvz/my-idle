@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 96, Tịch Diệt Hư Vô. Sinh bằng specs/mockup/ve_100_chapter/sa_ban.mjs -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#26282f" stroke-width="3.5"/>
+  <ellipse cx="36" cy="154" rx="6" ry="3" fill="#5d6470" stroke="none"/><ellipse cx="84" cy="168" rx="6" ry="3" fill="#5d6470" stroke="none"/><ellipse cx="140" cy="155" rx="6" ry="3" fill="#5d6470" stroke="none"/><ellipse cx="196" cy="169" rx="6" ry="3" fill="#5d6470" stroke="none"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#6a7078" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#a8aeb8"/>
+  <g><g transform="translate(120 48)"><circle cx="0" cy="0" r="30" fill="#f2f5f8" /><circle cx="-9" cy="-6" r="5.3999999999999995" fill="#ccd8e3" stroke="none"/><circle cx="9" cy="7.5" r="7.5" fill="#ccd8e3" stroke="none"/></g>
+  <g transform="translate(60 84)"><path d="M-50 0 L-16 -15.84 L0 -22 L20 -13.2 L50 0 Z" fill="#8a909a" /><path d="M0 -22 L20 -13.2 L50 0 H8 L-2 -11 Z" fill="#6c737d" stroke="none"/><path d="M-50 0 L-16 -15.84 L0 -22 L20 -13.2 L50 0" fill="none" /></g>
+  <g transform="translate(184 84)"><path d="M-45 0 L-14.4 -12.959999999999999 L0 -18 L18 -10.799999999999999 L45 0 Z" fill="#8a909a" /><path d="M0 -18 L18 -10.799999999999999 L45 0 H7.2 L-1.8 -9 Z" fill="#6c737d" stroke="none"/><path d="M-45 0 L-14.4 -12.959999999999999 L0 -18 L18 -10.799999999999999 L45 0" fill="none" /></g></g>
+  <g transform="translate(120 112) scale(1.6)"><ellipse cx="0" cy="0" rx="44" ry="10.559999999999999" fill="#dfe4ea" /><path d="M-22 -1 h15.399999999999999 M4.4 3 h17.6" fill="none" stroke="#f0f2f5" stroke-width="1.8"/></g>
+  <g transform="translate(58 126) scale(0.9)"><path d="M-12 0 L-9 -9 L1 -13 L10 -8 L13 0 Z" fill="#8a909a" stroke-width="2.2"/></g>
+  <g transform="translate(186 128) scale(0.7)"><path d="M-12 0 L-9 -9 L1 -13 L10 -8 L13 0 Z" fill="#8a909a" stroke-width="2.2"/></g>
+  <g transform="translate(120 114) scale(0.8)"><path d="M-18 -6 C-14 2 14 2 18 -6 C12 -7 8 -4 6 -2 C10 -10 6 -18 0 -22 C-6 -18 -10 -10 -6 -2 C-8 -4 -12 -7 -18 -6 Z" fill="#f2f5f8" stroke-width="2.2"/><path d="M0 -18 V-4" fill="none" stroke="#b2c4d6" stroke-width="1.6"/></g>
+  </g>
+</svg>

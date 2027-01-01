@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Thiên Cơ Kích (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 525.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-15" width="590" height="30" rx="13" fill="#5a4420" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#5fd0c0" stroke-width="10"/>
+    <path d="M300 18 C290 60 260 90 230 104 C310 140 410 130 450 90 C420 70 400 44 396 18 Z" fill="#e0c070"/>
+    <path d="M370 -20 L420 -46 L530 0 L420 46 L370 20 Z" fill="#c9a452"/>
+    <path d="M390 0 H470" fill="none" stroke="#fff" stroke-width="11"/>
+    <path d="M384 0 L383 7 L374 10 L371 14 L374 24 L369 28 L360 24 L355 25 L350 34 L343 33 L340 24 L336 21 L326 24 L322 19 L326 10 L325 5 L316 0 L317 -7 L326 -10 L329 -14 L326 -24 L331 -28 L340 -24 L345 -25 L350 -34 L357 -33 L360 -24 L364 -21 L374 -24 L378 -19 L374 -10 L375 -5 Z" fill="#c08a4e" stroke-width="15"/>
+    <circle cx="350" cy="0" r="12" fill="#161616" stroke="none"/>
+  </g>
+</svg>

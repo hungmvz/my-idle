@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Toái Không Thú (Yêu thú, Tinh nhuệ): thú vỡ không gian, thân là các khối tinh thể rời ghép lại, lõi sáng, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(700 500) rotate(36)"><path d="M-40 0 L-40 -110 L0 -170 L40 -110 L40 0 Z" fill="#9a8ae0" stroke-width="18"/><path d="M-14 -8 V-112" fill="none" stroke="#fff" stroke-width="12"/></g>
+    <path d="M840 380 L890 420 L850 470 L806 430 Z M880 540 L920 560 L900 600 L866 584 Z" fill="#9a8ae0" stroke-width="16"/>
+    <path d="M350 756 L490 750 L510 836 L336 836 Z M570 750 L710 756 L726 836 L556 836 Z" fill="#4a3a8a"/>
+    <path d="M740 590 L836 616 L866 720 L790 784 L706 736 Z" fill="#4a3a8a"/>
+    <path d="M320 480 L700 460 L766 600 L706 774 L374 774 L296 630 Z" fill="#6a5ab8"/>
+    <path d="M600 470 L700 466 L758 600 L702 766 L610 766 L650 620 Z" fill="#4a3a8a" stroke="none"/>
+    <path d="M320 480 L700 460 L766 600 L706 774 L374 774 L296 630 Z" fill="none"/>
+    <path d="M600 500 L690 510 L710 590 L650 650 L590 600 Z" fill="#5fe0d8" stroke-width="16"/>
+    <path d="M640 530 L656 580 L636 614" fill="none" stroke="#fff" stroke-width="11"/>
+    <path d="M480 622 L570 660 L530 742 L330 754 L316 650 Z" fill="#6a5ab8"/>
+    <path d="M160 610 L262 580 L340 624 L332 730 L226 764 L140 706 Z" fill="#9a8ae0"/>
+    <path d="M196 640 L190 700 M236 626 L232 706" fill="none" stroke="#4a3a8a" stroke-width="13"/>
+    <g transform="translate(330 220) rotate(-18)"><path d="M-28 0 L-28 -65 L0 -100 L28 -65 L28 0 Z" fill="#5fe0d8" stroke-width="18"/><path d="M-10 -8 V-66" fill="none" stroke="#fff" stroke-width="12"/></g>
+    <g transform="translate(540 220) rotate(16)"><path d="M-32 0 L-32 -78 L0 -120 L32 -78 L32 0 Z" fill="#5fe0d8" stroke-width="18"/><path d="M-11 -8 V-79" fill="none" stroke="#fff" stroke-width="12"/></g>
+    <path d="M284 256 L344 200 L520 196 L576 256 L566 440 L506 490 L330 490 L276 430 Z" fill="#6a5ab8"/>
+    <path d="M520 196 L576 256 L566 440 L506 490 L500 260 Z" fill="#4a3a8a" stroke="none"/>
+    <path d="M284 256 L344 200 L520 196 L576 256 L566 440 L506 490 L330 490 L276 430 Z" fill="none"/>
+    <path d="M298 296 H474 V404 H298 Z" fill="#2a2050" stroke="none"/>
+    <path d="M310 430 H470 V464 H324 Z" fill="#5fe0d8" stroke-width="13"/>
+    <path d="M350 432 V462 M390 432 V462 M430 432 V462" fill="none" stroke="#161616" stroke-width="10"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="410" y="310" width="38" height="72" rx="19" fill="#5fe0d8" stroke="none"/>
+    <rect x="312" y="310" width="38" height="72" rx="19" fill="#5fe0d8" stroke="none"/>
+    <path d="M300 282 L356 302 M404 302 L460 282" fill="none" stroke-width="20"/>
+  </g>
+</svg>

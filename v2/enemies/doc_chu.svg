@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Độc Chu (Độc vật, Thường): nhện tím bụng tròn đốm xanh độc, tám chân, nhiều mắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Chân phía xa -->
+    <path d="M440 640 L330 520 L250 800 M500 640 L440 500 L380 800 M600 640 L700 500 L740 800 M640 650 L800 540 L880 800" fill="none" stroke-width="50"/>
+    <path d="M440 640 L330 520 L250 800 M500 640 L440 500 L380 800 M600 640 L700 500 L740 800 M640 650 L800 540 L880 800" fill="none" stroke="#3b2a50" stroke-width="16"/>
+    <!-- Bụng to, đốm độc -->
+    <ellipse cx="660" cy="540" rx="190" ry="172" fill="#6a4a8e"/>
+    <path d="M660 420 L706 476 L660 520 L614 476 Z M660 536 L700 590 L660 636 L620 590 Z" fill="#8fd14f" stroke-width="12"/>
+    <circle cx="764" cy="520" r="18" fill="#8fd14f" stroke-width="10"/><circle cx="744" cy="608" r="14" fill="#8fd14f" stroke-width="10"/>
+    <!-- Chân phía gần -->
+    <path d="M420 680 L260 600 L170 826 M480 700 L390 640 L320 832 M580 700 L650 640 L680 832 M620 690 L790 640 L820 826" fill="none" stroke-width="54"/>
+    <path d="M420 680 L260 600 L170 826 M480 700 L390 640 L320 832 M580 700 L650 640 L680 832 M620 690 L790 640 L820 826" fill="none" stroke="#6a4a8e" stroke-width="18"/>
+    <!-- Đầu -->
+    <circle cx="410" cy="590" r="150" fill="#7d5aa6"/>
+    <!-- Nanh nhỏ độc -->
+    <path d="M296 680 C270 720 276 760 304 776 C316 744 330 720 344 706 Z M372 716 C356 752 366 786 394 796 C400 764 410 744 422 730 Z" fill="#efe6d0" stroke-width="14"/>
+    <!-- Mắt phụ -->
+    <circle cx="300" cy="520" r="13" fill="#161616" stroke="none"/><circle cx="352" cy="490" r="15" fill="#161616" stroke="none"/><circle cx="420" cy="488" r="15" fill="#161616" stroke="none"/><circle cx="478" cy="516" r="13" fill="#161616" stroke="none"/>
+    <!-- Mắt chính và gờ mày nhíu -->
+    <rect x="376" y="570" width="40" height="72" rx="20" fill="#161616" stroke="none"/>
+    <rect x="292" y="570" width="40" height="72" rx="20" fill="#161616" stroke="none"/>
+    <path d="M280 546 L336 564 M372 564 L430 546" fill="none" stroke-width="16"/>
+  </g>
+</svg>

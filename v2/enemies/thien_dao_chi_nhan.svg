@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-75.7 -123.2 1174.2 1174.2" width="1024" height="1024">
+  <title>Thiên Đạo Chi Nhãn (Tà tu, Boss): Chapter 99. Sinh bằng specs/mockup/ve_100_chapter/boss.mjs.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+    <path d="M516 20 L603 115 L726 76 L754 202 L880 230 L841 353 L936 440 L841 527 L880 650 L754 678 L726 804 L603 765 L516 860 L429 765 L306 804 L278 678 L152 650 L191 527 L96 440 L191 353 L152 230 L278 202 L306 76 L429 115 Z" fill="#ffd84a" stroke-width="22"/><circle cx="516" cy="440" r="318" fill="#4a3f8a" /><path d="M206 440 C300 270 730 270 826 440 C730 610 300 610 206 440 Z" fill="#fff" /><circle cx="480" cy="440" r="118" fill="#7a5ae0" /><circle cx="464" cy="440" r="62" fill="#161616" stroke="none"/><circle cx="500" cy="404" r="22" fill="#fff" stroke="none"/><path d="M206 440 C300 270 730 270 826 440 C740 350 300 350 206 440 Z" fill="#e8c050" /><path d="M260 300 L450 350 M560 350 L760 290" fill="none" stroke="#161616" stroke-width="30"/><path d="M340 640 Q516 710 700 636" fill="none" stroke="#ffd84a" stroke-width="16"/><g transform="translate(300 740) rotate(20) scale(1)"><path d="M10 60 L-34 -6 L4 -6 L-20 -80 L44 10 L10 10 L30 60 Z" fill="#ffd84a" stroke-width="16"/></g><g transform="translate(520 760) rotate(0) scale(1.05)"><path d="M10 60 L-34 -6 L4 -6 L-20 -80 L44 10 L10 10 L30 60 Z" fill="#ffd84a" stroke-width="16"/></g><g transform="translate(730 740) rotate(-20) scale(1)"><path d="M10 60 L-34 -6 L4 -6 L-20 -80 L44 10 L10 10 L30 60 Z" fill="#ffd84a" stroke-width="16"/></g>
+    </g>
+  </g>
+</svg>

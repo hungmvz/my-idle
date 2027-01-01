@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Áo Thanh Phong, phẩm Thường, góc nghiêng 3/4. Khung 1024 của nhân vật.</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<clipPath id="tv_thuong_1"><path d="M746 674 C744 708 718 734 680 738 C658 734 646 716 642 694 Q700 708 746 674 Z"/></clipPath>
+<path d="M746 674 C744 708 718 734 680 738 C658 734 646 716 642 694 Q700 708 746 674 Z" fill="#728594"/>
+<path d="M746 674 C744 708 718 734 680 738 C658 734 646 716 642 694 Q700 708 746 674 Z" fill="none" stroke="#41505d" stroke-width="14"/>
+<clipPath id="tv_thuong_2"><path d="M596 518 C652 536 708 592 746 674 Q700 708 642 694 L598 600 Z"/></clipPath>
+<path d="M596 518 C652 536 708 592 746 674 Q700 708 642 694 L598 600 Z" fill="#a8bac6"/>
+<g clip-path="url(#tv_thuong_2)">
+<path d="M590 510 C624 580 640 650 646 740 L590 740 Z" fill="#8798a6"/>
+<path d="M676 594 C690 622 698 644 702 664" fill="none" stroke="#8798a6" stroke-width="8"/>
+<path d="M746 670 Q700 704 642 690" fill="none" stroke="#41505d" stroke-width="54"/><path d="M746 670 Q700 704 642 690" fill="none" stroke="#e6eaec" stroke-width="40"/>
+</g>
+<path d="M596 518 C652 536 708 592 746 674 Q700 708 642 694 L598 600 Z" fill="none" stroke="#41505d" stroke-width="15"/>
+<clipPath id="tv_thuong_3"><path d="M404 514 L590 512 C614 522 628 552 630 596 C632 630 634 650 636 672 C644 716 660 758 684 790 C644 812 584 822 500 818 C420 816 350 804 304 780 C336 742 352 704 358 664 C360 610 364 560 378 530 Q386 516 404 514 Z"/></clipPath>
+<path d="M404 514 L590 512 C614 522 628 552 630 596 C632 630 634 650 636 672 C644 716 660 758 684 790 C644 812 584 822 500 818 C420 816 350 804 304 780 C336 742 352 704 358 664 C360 610 364 560 378 530 Q386 516 404 514 Z" fill="#a8bac6"/>
+<g clip-path="url(#tv_thuong_3)">
+<path d="M360 500 H452 C424 600 424 700 400 870 H260 C340 740 350 600 360 500 Z" fill="#8798a6"/>
+<path d="M640 690 C652 750 676 800 712 840 L684 850 C652 800 634 750 626 690 Z" fill="#c2d0d9"/>
+<path d="M478 730 C474 770 466 810 454 846" fill="none" stroke="#8798a6" stroke-width="9"/>
+<path d="M536 690 H612 C620 740 634 786 656 840 H518 C532 786 540 740 536 690 Z" fill="#e6eaec" stroke="#41505d" stroke-width="9"/>
+<path d="M572 726 C572 770 570 810 562 850 M596 726 C602 770 612 808 626 846" fill="none" stroke="#c4cdd3" stroke-width="8"/>
+<path d="M304 780 C350 804 420 816 520 818" fill="none" stroke="#41505d" stroke-width="46"/>
+<path d="M304 780 C350 804 420 816 520 818" fill="none" stroke="#e6eaec" stroke-width="34"/>
+<path d="M646 812 L690 788" fill="none" stroke="#41505d" stroke-width="46"/>
+<path d="M646 812 L690 788" fill="none" stroke="#e6eaec" stroke-width="34"/>
+<path d="M440 500 H626 L566 664 Z" fill="#c4cdd3"/>
+<path d="M626 508 C612 560 588 614 556 660" fill="none" stroke="#41505d" stroke-width="44"/><path d="M626 508 C612 560 588 614 556 660" fill="none" stroke="#e6eaec" stroke-width="30"/>
+<path d="M438 500 C466 566 520 626 588 676" fill="none" stroke="#41505d" stroke-width="50"/><path d="M438 500 C466 566 520 626 588 676" fill="none" stroke="#e6eaec" stroke-width="36"/>
+<path d="M452 494 C480 558 532 612 600 662" fill="none" stroke="#a8bac6" stroke-width="7"/>
+</g>
+<path d="M404 514 L590 512 C614 522 628 552 630 596 C632 630 634 650 636 672 C644 716 660 758 684 790 C644 812 584 822 500 818 C420 816 350 804 304 780 C336 742 352 704 358 664 C360 610 364 560 378 530 Q386 516 404 514 Z" fill="none" stroke="#41505d" stroke-width="18"/>
+<clipPath id="tv_thuong_4"><path d="M354 656 Q500 704 636 652 L644 694 Q506 750 348 700 Z"/></clipPath>
+<path d="M354 656 Q500 704 636 652 L644 694 Q506 750 348 700 Z" fill="#e6eaec"/>
+<g clip-path="url(#tv_thuong_4)">
+<path d="M346 686 Q506 736 648 680 V720 Q506 770 340 720 Z" fill="#c4cdd3"/>
+<path d="M352 678 Q500 726 640 674" fill="none" stroke="#a8bac6" stroke-width="9"/>
+</g>
+<path d="M354 656 Q500 704 636 652 L644 694 Q506 750 348 700 Z" fill="none" stroke="#41505d" stroke-width="14"/>
+<clipPath id="tv_thuong_5"><path d="M562 706 C556 746 542 774 520 800 L540 798 L550 812 C574 780 588 746 590 708 Z"/></clipPath>
+<path d="M562 706 C556 746 542 774 520 800 L540 798 L550 812 C574 780 588 746 590 708 Z" fill="#a8bac6"/>
+<g clip-path="url(#tv_thuong_5)">
+<path d="M578 712 C572 748 558 778 540 804" fill="none" stroke="#c2d0d9" stroke-width="6"/>
+</g>
+<path d="M562 706 C556 746 542 774 520 800 L540 798 L550 812 C574 780 588 746 590 708 Z" fill="none" stroke="#41505d" stroke-width="10"/>
+<clipPath id="tv_thuong_6"><path d="M582 706 C592 746 610 776 638 802 L640 782 L658 780 C630 756 614 728 606 698 Z"/></clipPath>
+<path d="M582 706 C592 746 610 776 638 802 L640 782 L658 780 C630 756 614 728 606 698 Z" fill="#e6eaec"/>
+<path d="M582 706 C592 746 610 776 638 802 L640 782 L658 780 C630 756 614 728 606 698 Z" fill="none" stroke="#41505d" stroke-width="10"/>
+<path d="M554 676 L592 670 Q602 690 596 710 L558 716 Q548 696 554 676 Z" fill="#e6eaec" stroke="#41505d" stroke-width="11"/><clipPath id="tv_thuong_7"><path d="M222 694 C220 738 286 784 366 788 C410 788 434 772 438 742 Q324 758 222 694 Z"/></clipPath>
+<path d="M222 694 C220 738 286 784 366 788 C410 788 434 772 438 742 Q324 758 222 694 Z" fill="#728594"/>
+<g clip-path="url(#tv_thuong_7)">
+<path d="M222 694 Q324 758 438 742 L436 760 Q324 778 226 716 Z" fill="#5d6f7d"/>
+</g>
+<path d="M222 694 C220 738 286 784 366 788 C410 788 434 772 438 742 Q324 758 222 694 Z" fill="none" stroke="#41505d" stroke-width="15"/>
+<clipPath id="tv_thuong_8"><path d="M364 508 C424 500 460 530 460 574 C464 634 456 690 438 742 Q324 758 222 694 C270 640 322 556 364 508 Z"/></clipPath>
+<path d="M364 508 C424 500 460 530 460 574 C464 634 456 690 438 742 Q324 758 222 694 C270 640 322 556 364 508 Z" fill="#a8bac6"/>
+<g clip-path="url(#tv_thuong_8)">
+<path d="M474 530 C474 620 462 710 440 800 H388 C420 700 434 610 430 520 Z" fill="#8798a6"/>
+<path d="M352 634 C340 660 326 680 308 700 M400 640 C396 666 390 690 380 714" fill="none" stroke="#8798a6" stroke-width="9"/>
+<path d="M320 604 C306 626 292 646 276 662" fill="none" stroke="#c2d0d9" stroke-width="13"/>
+<path d="M440 734 Q324 750 220 686" fill="none" stroke="#41505d" stroke-width="66"/><path d="M440 734 Q324 750 220 686" fill="none" stroke="#e6eaec" stroke-width="52"/>
+</g>
+<path d="M364 508 C424 500 460 530 460 574 C464 634 456 690 438 742 Q324 758 222 694 C270 640 322 556 364 508 Z" fill="none" stroke="#41505d" stroke-width="17"/>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 108, Siêu Thoát Chi Cảnh. Sinh bằng specs/mockup/ve_100_chapter/sa_ban.mjs -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#1a1830" stroke-width="3.5"/>
+  <g transform="translate(30 160)"><path d="M0.0 -4.5L1.0 -1.0L4.5 0.0L1.0 1.0L0.0 4.5L-1.0 1.0L-4.5 0.0L-1.0 -1.0Z" fill="#b8a8ff" stroke="none"/></g><g transform="translate(66 172)"><path d="M0.0 -4.5L1.0 -1.0L4.5 0.0L1.0 1.0L0.0 4.5L-1.0 1.0L-4.5 0.0L-1.0 -1.0Z" fill="#b8a8ff" stroke="none"/></g><g transform="translate(104 158)"><path d="M0.0 -4.5L1.0 -1.0L4.5 0.0L1.0 1.0L0.0 4.5L-1.0 1.0L-4.5 0.0L-1.0 -1.0Z" fill="#b8a8ff" stroke="none"/></g><g transform="translate(146 170)"><path d="M0.0 -4.5L1.0 -1.0L4.5 0.0L1.0 1.0L0.0 4.5L-1.0 1.0L-4.5 0.0L-1.0 -1.0Z" fill="#b8a8ff" stroke="none"/></g><g transform="translate(184 157)"><path d="M0.0 -4.5L1.0 -1.0L4.5 0.0L1.0 1.0L0.0 4.5L-1.0 1.0L-4.5 0.0L-1.0 -1.0Z" fill="#b8a8ff" stroke="none"/></g><g transform="translate(212 171)"><path d="M0.0 -4.5L1.0 -1.0L4.5 0.0L1.0 1.0L0.0 4.5L-1.0 1.0L-4.5 0.0L-1.0 -1.0Z" fill="#b8a8ff" stroke="none"/></g><path d="M30 160 L66 172 L104 158 M146 170 L184 157 L212 171" fill="none" stroke="#b8a8ff" stroke-width="0.7"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#383560" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#4f4c86"/>
+  <g><g transform="translate(34 60) scale(1.1)"><path d="M0.0 -7.0L1.6 -1.6L7.0 0.0L1.6 1.6L0.0 7.0L-1.6 1.6L-7.0 0.0L-1.6 -1.6Z" fill="#ffe27a" stroke-width="1.6"/></g>
+  <g transform="translate(52 34) scale(1.5)"><path d="M0.0 -7.0L1.6 -1.6L7.0 0.0L1.6 1.6L0.0 7.0L-1.6 1.6L-7.0 0.0L-1.6 -1.6Z" fill="#ffe27a" stroke-width="1.6"/></g>
+  <g transform="translate(80 18) scale(1.1)"><path d="M0.0 -7.0L1.6 -1.6L7.0 0.0L1.6 1.6L0.0 7.0L-1.6 1.6L-7.0 0.0L-1.6 -1.6Z" fill="#ffe27a" stroke-width="1.6"/></g>
+  <g transform="translate(160 18) scale(1.5)"><path d="M0.0 -7.0L1.6 -1.6L7.0 0.0L1.6 1.6L0.0 7.0L-1.6 1.6L-7.0 0.0L-1.6 -1.6Z" fill="#ffe27a" stroke-width="1.6"/></g>
+  <g transform="translate(188 34) scale(1.1)"><path d="M0.0 -7.0L1.6 -1.6L7.0 0.0L1.6 1.6L0.0 7.0L-1.6 1.6L-7.0 0.0L-1.6 -1.6Z" fill="#ffe27a" stroke-width="1.6"/></g>
+  <g transform="translate(206 60) scale(1.5)"><path d="M0.0 -7.0L1.6 -1.6L7.0 0.0L1.6 1.6L0.0 7.0L-1.6 1.6L-7.0 0.0L-1.6 -1.6Z" fill="#ffe27a" stroke-width="1.6"/></g>
+  <g transform="translate(120 102) scale(1.25)"><ellipse cx="0" cy="-36" rx="25" ry="34" fill="#ffe27a" /><ellipse cx="0" cy="-36" rx="18" ry="26" fill="#ffffff" /><ellipse cx="-3" cy="-40" rx="9" ry="14" fill="#f2f2f2" stroke="none"/><path d="M0 -75 l4 5 l-4 5 l-4 -5 Z" fill="#fff" stroke-width="1.6"/><path d="M25 -41 l4 5 l-4 5 l-4 -5 Z" fill="#fff" stroke-width="1.6"/><path d="M-25 -41 l4 5 l-4 5 l-4 -5 Z" fill="#fff" stroke-width="1.6"/><path d="M0 -7 l4 5 l-4 5 l-4 -5 Z" fill="#fff" stroke-width="1.6"/></g></g>
+  <g transform="translate(120 129)"><path d="M-30 0 H30 V-6 H-30 Z" fill="#f2f2f2" stroke-width="1.8"/><path d="M-27.4 -6 H27.4 V-12 H-27.4 Z" fill="#ebebeb" stroke-width="1.8"/><path d="M-24.8 -12 H24.8 V-18 H-24.8 Z" fill="#f2f2f2" stroke-width="1.8"/><path d="M-22.2 -18 H22.2 V-24 H-22.2 Z" fill="#ebebeb" stroke-width="1.8"/><path d="M-19.6 -24 H19.6 V-30 H-19.6 Z" fill="#f2f2f2" stroke-width="1.8"/></g>
+  <g transform="translate(46 127) scale(0.9)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#6a62b0" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#ffe27a" stroke-width="2"/></g>
+  <g transform="translate(70 129) scale(0.7)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#6a62b0" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#ffe27a" stroke-width="2"/></g>
+  <g transform="translate(170 129) scale(0.7)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#3a3560" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#8fe0c0" stroke-width="2"/></g>
+  <g transform="translate(194 127) scale(0.9)"><path d="M-10 0 V-24 Q0 -34 10 -24 V0 Z" fill="#3a3560" /><path d="M-4 -20 H4 M-4 -14 H4 M-4 -8 H4" fill="none" stroke="#8fe0c0" stroke-width="2"/></g>
+  </g>
+</svg>

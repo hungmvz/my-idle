@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-250 -130 830 260" width="830" height="260">
+  <title>Hắc Phong Xoa (vũ khí kẻ thù): đinh ba sắt cán dài. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi giữa hướng +x, tại x = 550.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-220" y="-17" width="560" height="34" rx="15" fill="#2f3140"/>
+    <path d="M-60 -17 L-44 17 M-26 -17 L-10 17 M8 -17 L24 17" fill="none" stroke="#7fa6a8" stroke-width="9"/>
+    <path d="M330 -20 C330 -70 350 -96 480 -96 L450 -66 C400 -62 384 -48 384 -22 L460 -24 L550 0 L460 24 L384 22 C384 48 400 62 450 66 L480 96 C350 96 330 70 330 20 Z" fill="#8f99a3"/>
+    <path d="M390 0 L520 0" fill="none" stroke="#c3cbd3" stroke-width="10"/>
+    <path d="M300 14 L270 76 L316 62 L330 96 L344 14 Z" fill="#7fa6a8" stroke-width="14"/>
+  </g>
+</svg>

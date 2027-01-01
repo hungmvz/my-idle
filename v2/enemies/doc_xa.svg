@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Độc Xà (Độc vật, Thường): rắn xanh cuộn tròn, đốm tím độc, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="260" ry="40" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Chóp đuôi -->
+    <path d="M690 770 C760 770 800 760 846 724 C838 772 792 812 700 818 Z" fill="#6aa84f"/>
+    <!-- Vòng cuộn dưới -->
+    <ellipse cx="520" cy="775" rx="210" ry="62" fill="#6aa84f"/>
+    <path d="M340 790 Q520 846 700 790" fill="none" stroke="#e3d98a" stroke-width="16"/>
+    <!-- Cổ vươn lên (ống viền đen + ruột xanh) -->
+    <path d="M620 700 C690 600 610 520 470 500" fill="none" stroke-width="140"/>
+    <path d="M620 700 C690 600 610 520 470 500" fill="none" stroke="#6aa84f" stroke-width="96"/>
+    <!-- Vòng cuộn giữa -->
+    <ellipse cx="540" cy="705" rx="165" ry="55" fill="#6aa84f"/>
+    <path d="M396 716 Q540 762 684 716" fill="none" stroke="#e3d98a" stroke-width="14"/>
+    <!-- Đốm độc -->
+    <g fill="#8a5aa8" stroke-width="7">
+      <circle cx="400" cy="768" r="14"/><circle cx="560" cy="790" r="13"/><circle cx="660" cy="770" r="12"/>
+      <circle cx="470" cy="690" r="13"/><circle cx="610" cy="692" r="12"/>
+      <circle cx="640" cy="600" r="13"/><circle cx="580" cy="530" r="12"/>
+    </g>
+    <!-- Đầu -->
+    <ellipse cx="400" cy="440" rx="165" ry="125" fill="#6aa84f"/>
+    <path d="M396 352 L420 376 L396 400 L372 376 Z" fill="#8a5aa8" stroke-width="8"/>
+    <!-- Lưỡi chẻ -->
+    <path d="M250 500 L190 506 M190 506 L160 488 M190 506 L164 528" fill="none" stroke-width="22"/>
+    <path d="M250 500 L190 506 M190 506 L160 488 M190 506 L164 528" fill="none" stroke="#d23b3b" stroke-width="9"/>
+    <path d="M244 498 Q300 520 352 506" fill="none" stroke-width="10"/>
+    <!-- Mắt và gờ mày nhíu -->
+    <rect x="334" y="400" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <rect x="258" y="400" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <path d="M248 378 L300 394 M330 394 L382 378" fill="none" stroke-width="16"/>
+  </g>
+</svg>

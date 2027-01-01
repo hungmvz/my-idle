@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-185 -165 830 335" width="830" height="335">
+<title>Hỏa Long Thương, phẩm Thường. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x.</title>
+<defs><clipPath id="l"><path d="M452 -12 Q470 -40 506 -38 Q570 -30 640 0 Q570 30 506 38 Q470 40 452 12 Z"/></clipPath><linearGradient id="bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#a3979a"/><stop offset="0.5" stop-color="#c4babb"/><stop offset="1.0" stop-color="#e6e0df"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round" transform="scale(.965)">
+<g id="hieu_ung"></g>
+<path d="M-150 -15 H432 V15 H-150 Z" fill="#5d4d4f" stroke="#4a3c3e" stroke-width="9" />
+<path d="M-148 6 H430 V11 H-148 Z" fill="#000" opacity=".25"/>
+<path d="M-60 9 Q-44 10 -34 -2 Q-32 4 -20 0 Q-10 -4 -4 -10 Q-6 8 -26 9 Z" fill="#8f7172" />
+<path d="M150 9 Q166 10 176 -2 Q178 4 190 0 Q200 -4 206 -10 Q204 8 184 9 Z" fill="#8f7172" />
+<path d="M-34 -17 H44 V17 H-34 Z" fill="#745557" stroke="#4a3c3e" stroke-width="9" />
+<path d="M-24 -13 h8 l12 26 h-8 Z" fill="#957375" />
+<path d="M-4 -13 h8 l12 26 h-8 Z" fill="#957375" />
+<path d="M16 -13 h8 l12 26 h-8 Z" fill="#957375" />
+<path d="M-176 0 L-152 -20 H-134 V20 H-152 Z" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="9" />
+<path d="M-168 3 H-138 V15 H-150 Z" fill="#978873" />
+<g transform="translate(400 0) scale(0.72)"><path d="M10 -18 Q-20 -52 -72 -50 L-54 -38 Q-84 -30 -104 -14 L-78 -10 Q-100 6 -108 26 L-78 18 Q-84 36 -76 58 Q-52 30 10 18 Z" fill="#ab8583" stroke="#4a3c3e" stroke-width="11.11111111111111" />
+<path d="M8 14 Q-46 24 -72 46 Q-70 26 -58 8 Q-76 12 -92 18 Q-70 -2 8 4 Z" fill="#7f5b5b" />
+<path d="M0 -12 Q-30 -34 -52 -42 M-4 -4 Q-40 -20 -78 -18" fill="none" stroke="#cfb0ac" stroke-width="5" />
+</g><path d="M452 -12 Q470 -40 506 -38 Q570 -30 640 0 Q570 30 506 38 Q470 40 452 12 Z" fill="url(#bd)" />
+<g clip-path="url(#l)"><path d="M440 0 H650 V80 H440 Z" fill="#a3979a" opacity=".45"/>
+</g><path d="M462 0 L500 -9 L606 0 L500 9 Z" fill="#f1eded" />
+<path d="M452 -12 Q470 -40 506 -38 Q570 -30 640 0 Q570 30 506 38 Q470 40 452 12 Z" fill="none" stroke="#4a3c3e" stroke-width="9" />
+<path d="M400 -23 H424 L452 -15 V15 L424 23 H400 Z" fill="#c3b5a0" stroke="#4a3c3e" stroke-width="9" />
+<path d="M404 6 H424 L446 3 V11 L423 18 H404 Z" fill="#978873" />
+</g>
+</svg>

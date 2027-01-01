@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thủy Tặc (Đạo tặc, Thường): người, cùng dáng thân và khung toạ độ với nhân vật chính; cướp sông khăn đỏ chấm, bịt một mắt, áo sọc xanh trắng, dây thừng quấn vai. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#4a3a30"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#5a483c"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#e6e6dc"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#c0c4bc" stroke="none"/>
+      <path d="M364 610 Q490 636 620 606 M360 650 Q490 676 618 646 M360 740 Q490 776 622 738" fill="none" stroke="#3f7ea9" stroke-width="22" stroke-linecap="butt"/>
+      <path d="M368 550 Q490 580 610 546" fill="none" stroke="#3f7ea9" stroke-width="18" stroke-linecap="butt"/>
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="none"/>
+      <path d="M390 560 L600 690" fill="none" stroke-width="44"/><path d="M390 560 L600 690" fill="none" stroke="#c9a46a" stroke-width="22"/><path d="M420 566 l-6 26 M456 588 l-6 26 M492 610 l-6 26 M528 632 l-6 26 M564 654 l-6 26" fill="none" stroke="#8a6a3a" stroke-width="9"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#b3322b" stroke-width="16"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#d9a07c"/>
+      <g clip-path="url(#dau)">
+        <path d="M240 340 L240 160 L700 160 L700 270 Q470 240 240 340 Z" fill="#c9372f" stroke-width="18"/>
+        <g fill="#f2e6d0" stroke="none"><circle cx="360" cy="240" r="15"/><circle cx="440" cy="206" r="15"/><circle cx="530" cy="230" r="15"/><circle cx="610" cy="206" r="15"/><circle cx="300" cy="296" r="13"/></g>
+        <path d="M530 512 Q580 536 630 500" fill="none" stroke-width="12"/><path d="M560 520 L566 542 L586 518 Z" fill="#e0b84e" stroke-width="7"/>
+        <path d="M380 460 L430 500 M396 500 L420 460" fill="none" stroke="#a86a4a" stroke-width="12"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Nút khăn sau đầu -->
+      <path d="M284 320 L190 280 L210 336 L166 370 L280 372 Z" fill="#c9372f" stroke-width="18"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+      <!-- Bịt mắt -->
+      <path d="M300 350 L500 400 M536 392 L560 270" fill="none" stroke-width="13"/>
+      <path d="M480 392 Q518 372 558 392 Q560 470 518 484 Q476 470 480 392 Z" fill="#161616" stroke-width="12"/>
+    </g>
+  </g>
+</svg>

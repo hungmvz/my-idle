@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Idle RPG 2</title>
+<meta name="theme-color" content="#0b1220">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Idle RPG 2">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<!-- Ảnh tĩnh iOS hiện lúc khởi động app: phải khớp đúng cỡ màn và tỷ lệ điểm ảnh của máy -->
+<link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./splash/640x1136.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./splash/750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1242x2208.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./splash/828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1260x2736.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/1320x2868.png">
+<!-- CSS nạp bằng thẻ link (không import trong app.js): trình duyệt chờ CSS rồi mới vẽ, kể cả bản dev, nên không lộ trang chưa có CSS lúc mở -->
+  <script type="module" crossorigin src="./assets/index-DfZWMcPo.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DTLc2maJ.css">
+</head>
+<body>
+<div class="app">
+  <div class="drift" id="drift" hidden></div>
+  <div class="drift" id="drift-shop" hidden></div>
+  <header class="top" id="top"></header>
+  <main class="screens">
+    <section class="screen" id="scr-shop" aria-label="Cửa hàng" hidden></section>
+    <section class="screen" id="scr-chapter" aria-label="Chapter"></section>
+    <section class="screen" id="scr-char" aria-label="Trang bị" hidden></section>
+    <section class="screen" id="scr-forge" aria-label="Rèn" hidden></section>
+    <section class="screen" id="scr-enhance" aria-label="Cường hoá" hidden></section>
+  </main>
+  <section class="battle" id="scr-battle" aria-label="Trận đấu" hidden></section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="set"></div>
+  <nav class="tabbar" aria-label="Menu chính">
+    <button data-act="tab" data-id="shop" aria-label="Cửa hàng"><svg aria-hidden="true"><use href="#i-tab-shop"/></svg><b>Cửa hàng</b></button>
+    <button data-act="tab" data-id="chapter" aria-label="Chapter"><svg aria-hidden="true"><use href="#i-tab-map"/></svg><b>Chapter</b></button>
+    <button data-act="tab" data-id="char" aria-label="Trang bị"><svg aria-hidden="true"><use href="#i-tab-char"/></svg><b>Trang bị</b></button>
+  </nav>
+  <nav class="backbar" id="backbar" hidden>
+    <button class="b3 steel" data-act="tab" data-id="char" aria-label="Quay lại Trang bị"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
+  </nav>
+</div>
+</body>
+</html>

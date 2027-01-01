@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-185 -165 830 335" width="830" height="335">
+<title>Phi Vân Kiếm, phẩm Thường. Điểm cầm = gốc toạ độ (0, 0); mũi hướng +x.</title>
+<defs><clipPath id="l"><path d="M66 -17 L92 -23 L400 -20 L548 -13 L634 0 L548 13 L400 20 L92 23 L66 17 Z"/></clipPath><linearGradient id="bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#a3b3b7"/><stop offset="0.5" stop-color="#cbd5d6"/><stop offset="1.0" stop-color="#e6ebea"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round" transform="scale(.965)">
+<g id="hieu_ung"></g>
+<g transform="translate(14 2)"><path d="M-122 12 Q-134 30 -122 46" fill="none" stroke="#44535a" stroke-width="12" />
+<path d="M-122 12 Q-134 30 -122 46" fill="none" stroke="#dde2e1" stroke-width="5" />
+<path d="M-132 60 Q-134 88 -122 108 L-112 100 L-100 110 L-94 96 Q-106 78 -108 54 Z" fill="#dde2e1" stroke="#44535a" stroke-width="8" />
+<path d="M-128 66 Q-128 86 -119 98 L-113 90 Q-120 76 -120 62 Z" fill="#aab4b4" opacity=".6"/>
+<circle cx="-120" cy="50" r="9" fill="#dde2e1" stroke="#44535a" stroke-width="7"/></g><path d="M66 -17 L92 -23 L400 -20 L548 -13 L634 0 L548 13 L400 20 L92 23 L66 17 Z" fill="url(#bd)" />
+<g clip-path="url(#l)"><path d="M60 -70 H640 V0 H60 Z" fill="#ffffff" opacity=".55"/>
+</g><path d="M96 -5 L520 -3 L570 0 L520 3 L96 5 Z" fill="#44535a" opacity="0.55"/>
+<path d="M66 -17 L92 -23 L400 -20 L548 -13 L634 0 L548 13 L400 20 L92 23 L66 17 Z" fill="none" stroke="#44535a" stroke-width="9" />
+<path d="M-88 -14 H30 V14 H-88 Z" fill="#5f7277" stroke="#44535a" stroke-width="9" />
+<path d="M-76 -10 h8 l10 20 h-8 Z" fill="#7d9094" />
+<path d="M-52 -10 h8 l10 20 h-8 Z" fill="#7d9094" />
+<path d="M-28 -10 h8 l10 20 h-8 Z" fill="#7d9094" />
+<path d="M-4 -10 h8 l10 20 h-8 Z" fill="#7d9094" />
+<circle cx="-102" cy="0" r="19" fill="#c3cbca" stroke="#44535a" stroke-width="8"/><path d="M46 -58 Q58 -68 70 -58 L72 -20 V20 L70 58 Q58 68 46 58 L42 20 V-20 Z" fill="#c3cbca" stroke="#44535a" stroke-width="9" />
+<path d="M60 -56 L66 -53 L68 -20 V20 L66 53 L60 56 Z" fill="#929e9f" />
+<circle cx="58" cy="-58" r="19.0" fill="#44535a"/><circle cx="58" cy="-58" r="11.0" fill="#aab4b4"/><circle cx="56.5" cy="-60.5" r="9.5" fill="#dde2e1"/><g transform="scale(1 -1)"><circle cx="58" cy="-58" r="19.0" fill="#44535a"/><circle cx="58" cy="-58" r="11.0" fill="#aab4b4"/><circle cx="56.5" cy="-60.5" r="9.5" fill="#dde2e1"/></g>
+<circle cx="58" cy="0" r="27" fill="#c3cbca" stroke="#44535a" stroke-width="8"/><circle cx="58" cy="0" r="16" fill="#8fb0b5" stroke="#44535a" stroke-width="5"/><circle cx="53" cy="-5" r="5.5" fill="#d3e2e2"/></g>
+</svg>

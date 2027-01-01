@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Nhẫn Thanh Phong, phẩm Tốt. Chỉ có icon, nhân vật không có tay.</title>
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="hieu_ung"></g>
+<path fill-rule="evenodd" d="M104 312 a152 146 0 1 0 304 0 a152 146 0 1 0 -304 0 Z M148 304 a108 100 0 1 0 216 0 a108 100 0 1 0 -216 0 Z" fill="#c3ced7"/><clipPath id="vanh"><path clip-rule="evenodd" d="M104 312 a152 146 0 1 0 304 0 a152 146 0 1 0 -304 0 Z M148 304 a108 100 0 1 0 216 0 a108 100 0 1 0 -216 0 Z"/></clipPath><g clip-path="url(#vanh)"><path d="M104 330 a152 146 0 0 0 304 0 V480 H104 Z" fill="#8fa0ae" opacity=".0"/>
+<path d="M360 210 C420 270 420 380 330 436 C390 360 390 280 340 220 Z" fill="#8fa0ae" opacity=".8"/>
+<path d="M148 304 a108 100 0 0 0 216 0 l12 0 a120 114 0 0 1 -240 0 Z" fill="#8fa0ae"/>
+<path d="M128 272 C116 330 138 388 184 420" fill="none" stroke="#eaf0f4" stroke-width="15"/>
+<path d="M126 318 a130 124 0 0 0 260 0" fill="none" stroke="#8fa0ae" stroke-width="8"/>
+</g>
+<path d="M104 312 a152 146 0 1 0 304 0 a152 146 0 1 0 -304 0 Z" fill="none" stroke="#28505a" stroke-width="15"/>
+<path d="M148 304 a108 100 0 1 0 216 0 a108 100 0 1 0 -216 0 Z" fill="none" stroke="#28505a" stroke-width="13"/>
+<path d="M214 184 C182 190 150 208 130 246 C150.0 242 164 244 176 236 C190 230 210 228 232 222 Z" fill="#c3ced7" stroke="#28505a" stroke-width="12"/>
+<path d="M208 200 C184 206 166 216 152 230" fill="none" stroke="#eaf0f4" stroke-width="7"/>
+<g transform="matrix(-1 0 0 1 512 0)"><path d="M214 184 C182 190 150 208 130 246 C150.0 242 164 244 176 236 C190 230 210 228 232 222 Z" fill="#c3ced7" stroke="#28505a" stroke-width="12"/>
+<path d="M208 200 C184 206 166 216 152 230" fill="none" stroke="#eaf0f4" stroke-width="7"/>
+</g>
+<circle cx="256" cy="152" r="68" fill="#c3ced7" stroke="#28505a" stroke-width="14"/>
+<radialGradient id="ch" cx=".4" cy=".34" r=".75"><stop offset="0" stop-color="#9adbb6"/><stop offset=".5" stop-color="#4fb07c"/><stop offset="1" stop-color="#2f7f56"/></radialGradient><circle cx="256" cy="152" r="47" fill="url(#ch)" stroke="#28505a" stroke-width="11"/>
+<path d="M282.3 152 L269.2 174.8 L242.8 174.8 L229.7 152 L242.8 129.2 L269.2 129.2 Z" fill="#9adbb6" opacity=".55"/>
+<path d="M282.3 152 L296.8 152 M269.2 174.8 L276.4 187.3 M242.8 174.8 L235.6 187.3 M229.7 152 L215.2 152 M242.8 129.2 L235.6 116.7 M269.2 129.2 L276.4 116.7 " fill="none" stroke="#9adbb6" stroke-width="4" opacity=".7"/>
+<ellipse cx="240" cy="131.3" rx="12.7" ry="7" fill="#ffffff" transform="rotate(-35 240 131.3)"/>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Dã Cẩu (Dã thú, Thường): chó hoang gầy lông vàng đất, tai cụp rách, lộ xương sườn, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="545" cy="838" rx="250" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi cong vểnh -->
+    <path d="M716 640 C800 640 838 570 800 500" fill="none" stroke-width="66"/>
+    <path d="M716 640 C800 640 838 570 800 500" fill="none" stroke="#b5834f" stroke-width="24"/>
+    <!-- Chân phía xa -->
+    <rect x="446" y="690" width="54" height="144" rx="26" fill="#8c6238"/>
+    <rect x="650" y="690" width="54" height="144" rx="26" fill="#8c6238"/>
+    <!-- Thân gầy, bụng hóp -->
+    <path d="M420 600 C470 550 670 550 740 600 C776 640 764 720 716 730 C660 700 610 690 560 704 C510 740 440 740 416 700 C396 660 400 624 420 600 Z" fill="#b5834f"/>
+    <path d="M560 604 Q580 640 566 676 M608 602 Q628 636 616 668 M654 606 Q670 636 662 664" fill="none" stroke="#8c6238" stroke-width="12"/>
+    <!-- Chân phía gần -->
+    <rect x="496" y="700" width="60" height="138" rx="28" fill="#b5834f"/>
+    <rect x="696" y="700" width="60" height="138" rx="28" fill="#b5834f"/>
+    <!-- Đầu -->
+    <circle cx="390" cy="440" r="165" fill="#b5834f"/>
+    <!-- Mảng lông sẫm quanh mắt -->
+    <path d="M330 350 C390 330 440 380 430 450 C420 510 350 516 324 470 C304 430 300 370 330 350 Z" fill="#8c6238" stroke="none"/>
+    <!-- Tai cụp, tai gần rách mép -->
+    <path d="M296 330 C250 300 206 330 204 396 C236 408 270 396 300 366 Z" fill="#8c6238"/>
+    <path d="M440 300 C510 280 572 340 574 440 L546 424 L532 462 C486 440 446 380 440 300 Z" fill="#8c6238"/>
+    <!-- Mõm -->
+    <path d="M318 518 C258 500 192 500 162 528 C140 552 156 594 202 604 C254 614 312 604 348 580 Z" fill="#ead2a8"/>
+    <path d="M150 528 C150 506 190 502 200 522 C206 540 178 552 160 544 Z" fill="#161616" stroke-width="10"/>
+    <path d="M198 572 Q250 594 304 566" fill="none" stroke-width="10"/>
+    <path d="M216 578 L226 604 L240 582 Z M266 582 L278 606 L290 576 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="336" y="416" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="248" y="416" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M236 390 L292 410 M328 410 L384 390" fill="none" stroke-width="16"/>
+  </g>
+</svg>

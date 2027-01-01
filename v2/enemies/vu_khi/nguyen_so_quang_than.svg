@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Vũ khí của Nguyên Sơ Quang Thần</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-15" width="590" height="30" rx="13" fill="#ffffff" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#ffdb4a" stroke-width="10"/>
+    <path d="M330 -18 C290 -40 260 -80 270 -110 C310 -96 350 -90 376 -92 L380 -18 Z M330 18 C290 40 260 80 270 110 C310 96 350 90 376 92 L380 18 Z" fill="#fff1b8"/>
+    <path d="M350 -24 L440 -60 L424 -20 L530 -14 L410 56 L424 16 L350 24 Z" fill="#ffdb4a"/>
+    <path d="M390 0 H470" fill="none" stroke="#ffffff" stroke-width="11"/>
+    <circle cx="350" cy="0" r="20" fill="#e0c55a" stroke-width="13"/>
+  </g>
+</svg>

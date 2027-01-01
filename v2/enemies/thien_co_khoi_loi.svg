@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thiên Cơ Khôi Lỗi (Yêu thú, Boss): khôi lỗi khổng lồ bằng gỗ và đồng, vòng bánh răng sau lưng, lõi ngọc, thêm hai tay kiếm, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+    <path d="M830 420 L828 455 L778 478 L769 506 L794 555 L774 584 L720 580 L698 599 L695 654 L663 669 L618 638 L589 644 L560 690 L525 688 L502 638 L474 629 L425 654 L396 634 L400 580 L381 558 L326 555 L311 523 L342 478 L336 449 L290 420 L292 385 L342 362 L351 334 L326 285 L346 256 L400 260 L422 241 L425 186 L457 171 L502 202 L531 196 L560 150 L595 152 L618 202 L646 211 L695 186 L724 206 L720 260 L739 282 L794 285 L809 317 L778 362 L784 391 Z" fill="#c9a452"/>
+    <circle cx="560" cy="420" r="170" fill="#8f6232" stroke-width="16"/>
+    <path d="M720 500 L850 400" fill="none" stroke="#161616" stroke-width="78"/>
+    <path d="M720 500 L850 400" fill="none" stroke="#8f6e28" stroke-width="34"/>
+    <path d="M836 410 L900 220 L930 420 Z" fill="#dfe4e9"/>
+    <path d="M350 756 L490 750 L510 836 L336 836 Z M570 750 L710 756 L726 836 L556 836 Z" fill="#8f6232"/>
+    <path d="M740 590 L836 616 L866 720 L790 784 L706 736 Z" fill="#8f6232"/>
+    <path d="M320 480 L700 460 L766 600 L706 774 L374 774 L296 630 Z" fill="#c08a4e"/>
+    <path d="M600 470 L700 466 L758 600 L702 766 L610 766 L650 620 Z" fill="#8f6232" stroke="none"/>
+    <path d="M320 480 L700 460 L766 600 L706 774 L374 774 L296 630 Z" fill="none"/>
+    <circle cx="640" cy="574" r="66" fill="#c9a452" stroke-width="18"/>
+    <circle cx="640" cy="574" r="36" fill="#5fd0c0" stroke-width="14"/>
+    <path d="M350 700 H716 V732 H354 Z" fill="#c9a452" stroke-width="13"/>
+    <path d="M480 622 L570 660 L530 742 L330 754 L316 650 Z" fill="#c08a4e"/>
+    <path d="M160 610 L262 580 L340 624 L332 730 L226 764 L140 706 Z" fill="#e0c070"/>
+    <path d="M196 640 L190 700 M236 626 L232 706" fill="none" stroke="#8f6232" stroke-width="13"/>
+    <path d="M350 200 L376 160 L430 190 L480 156 L520 200 Z" fill="#c9a452"/>
+    <path d="M284 256 L344 200 L520 196 L576 256 L566 440 L506 490 L330 490 L276 430 Z" fill="#c08a4e"/>
+    <path d="M520 196 L576 256 L566 440 L506 490 L500 260 Z" fill="#8f6232" stroke="none"/>
+    <path d="M284 256 L344 200 L520 196 L576 256 L566 440 L506 490 L330 490 L276 430 Z" fill="none"/>
+    <path d="M296 296 H476 V404 H296 Z" fill="#5a3a20" stroke="none"/>
+    <circle cx="536" cy="340" r="16" fill="#161616" stroke="none"/>
+    <path d="M310 430 H470 V464 H324 Z" fill="#5fd0c0" stroke-width="13"/>
+    <path d="M350 432 V462 M390 432 V462 M430 432 V462" fill="none" stroke="#161616" stroke-width="10"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="410" y="310" width="38" height="72" rx="19" fill="#5fd0c0" stroke="none"/>
+    <rect x="312" y="310" width="38" height="72" rx="19" fill="#5fd0c0" stroke="none"/>
+    <path d="M300 282 L356 302 M404 302 L460 282" fill="none" stroke-width="20"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -110 790 220" width="790" height="220">
+  <title>Ngư Xoa (vũ khí kẻ thù): chĩa ba đâm cá. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-14" width="560" height="28" rx="13" fill="#a3703c"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#c9372f" stroke-width="10"/>
+    <path d="M340 -20 L370 -84 L490 -84 L460 -60 L396 -56 L392 -18 L440 -16 L520 0 L440 16 L392 18 L396 56 L460 60 L490 84 L370 84 L340 20 Z" fill="#9aa2aa"/>
+    <path d="M340 -18 V18" fill="none" stroke-width="40"/><path d="M340 -18 V18" fill="none" stroke="#c9a46a" stroke-width="18"/>
+  </g>
+</svg>

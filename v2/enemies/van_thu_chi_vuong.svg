@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Vạn Thú Chi Vương (Yêu thú, Boss): vua muôn thú, sư tử vàng đứng thẳng bờm lớn, sừng hươu, giáp xương, vòng cổ nanh, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="516" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Phóng to quanh điểm chạm đất -->
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)">
+      <!-- Đuôi -->
+      <path d="M690 730 C790 740 830 680 820 610" fill="none" stroke-width="66"/><path d="M690 730 C790 740 830 680 820 610" fill="none" stroke="#d9a144" stroke-width="24"/>
+      <path d="M790 620 C770 570 800 530 830 510 C860 540 880 580 856 624 Z" fill="#7a3f22"/>
+      <!-- Bàn chân -->
+      <rect x="366" y="772" width="144" height="70" rx="32" fill="#b9812f"/><rect x="556" y="772" width="144" height="70" rx="32" fill="#b9812f"/>
+      <!-- Thân -->
+      <path d="M340 520 L696 520 C730 610 738 700 720 796 Q530 842 330 796 C314 700 316 610 340 520 Z" fill="#d9a144"/>
+      <path d="M400 640 Q520 610 610 650 Q640 730 600 800 Q500 820 410 804 Q370 720 400 640 Z" fill="#f6e2b0" stroke="none"/>
+      <!-- Khố da, đai -->
+      <path d="M322 712 Q530 760 730 708 L728 750 L690 800 L650 762 L600 818 L550 772 L500 822 L450 772 L400 812 L366 762 L326 790 Z" fill="#6b4524" stroke-width="18"/>
+      <circle cx="450" cy="740" r="26" fill="#e6e0cc" stroke-width="12"/>
+      <!-- Tay phía xa -->
+      <path d="M690 570 C760 590 790 540 800 480" fill="none" stroke-width="104"/><path d="M690 570 C760 590 790 540 800 480" fill="none" stroke="#b9812f" stroke-width="60"/>
+      <path d="M764 452 L750 408 L790 434 Z M796 440 L802 392 L828 432 Z M828 452 L858 416 L854 466 Z" fill="#f4efe4" stroke-width="10"/>
+      <!-- Bờm lớn -->
+      <path d="M440 150 L500 186 L560 150 L586 196 L660 180 L656 256 L730 270 L696 336 L756 380 L700 426 L736 490 L664 506 L672 580 L600 566 L576 634 L510 594 L460 646 L410 590 L346 620 L330 550 Z" fill="#7a3f22"/>
+      <path d="M560 230 L600 270 M620 320 L660 340 M620 420 L664 430 M580 500 L610 530" fill="none" stroke="#a85c34" stroke-width="16"/>
+      <!-- Vòng cổ nanh -->
+      <path d="M350 590 Q470 650 600 580" fill="none" stroke-width="26"/>
+      <path d="M386 604 L392 660 L420 616 Z M440 622 L456 680 L480 622 Z M504 616 L532 666 L544 602 Z" fill="#f4efe4" stroke-width="11"/>
+      <!-- Tay phía gần, vuốt -->
+      <path d="M500 670 C430 690 360 690 300 670" fill="none" stroke-width="118"/><path d="M500 670 C430 690 360 690 300 670" fill="none" stroke="#d9a144" stroke-width="74"/>
+      <path d="M256 636 L210 616 L240 660 Z M242 672 L194 672 L236 696 Z M250 708 L210 730 L254 730 Z" fill="#f4efe4" stroke-width="10"/>
+      <!-- Sừng hươu -->
+      <path d="M520 220 C560 190 600 190 640 150 M580 190 L580 152 M620 166 L672 176" fill="none" stroke-width="50"/><path d="M520 220 C560 190 600 190 640 150 M580 190 L580 152 M620 166 L672 176" fill="none" stroke="#e6e0cc" stroke-width="15"/>
+      <path d="M350 230 C310 200 290 180 280 144 M306 190 L256 190" fill="none" stroke-width="50"/><path d="M350 230 C310 200 290 180 280 144 M306 190 L256 190" fill="none" stroke="#e6e0cc" stroke-width="15"/>
+      <!-- Tai, đầu -->
+      <circle cx="556" cy="286" r="42" fill="#d9a144"/>
+      <circle cx="430" cy="390" r="168" fill="#d9a144"/>
+      <!-- Hoa văn chiến trên trán -->
+      <path d="M398 252 L420 310 L442 252 M360 276 L380 316 M482 276 L462 316" fill="none" stroke="#b3322b" stroke-width="16"/>
+      <!-- Mõm -->
+      <path d="M350 460 C290 442 226 454 210 496 C202 544 250 572 300 566 C350 572 394 548 396 506 C394 480 376 466 350 460 Z" fill="#f6e2b0"/>
+      <path d="M226 468 Q256 444 290 462 Q276 496 256 498 Q234 492 226 468 Z" fill="#161616" stroke-width="8"/>
+      <path d="M256 500 V520 M226 526 Q256 544 288 526 Q322 544 356 520" fill="none" stroke-width="10"/>
+      <path d="M238 534 L250 574 L268 538 Z M306 538 L322 576 L338 532 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="400" y="366" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="306" y="366" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M294 338 L350 358 M394 358 L450 338" fill="none" stroke-width="20"/>
+    </g>
+  </g>
+</svg>

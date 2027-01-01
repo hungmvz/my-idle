@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Bạch Ngạch Hổ (Yêu thú, Tinh nhuệ): hổ trắng vằn xanh thẫm, mảng trán bạc, giáp sắt gai trên lưng và chân, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="545" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi dài -->
+    <path d="M730 660 C850 680 890 600 850 520 C836 480 860 440 900 440" fill="none" stroke-width="72"/>
+    <path d="M730 660 C850 680 890 600 850 520 C836 480 860 440 900 440" fill="none" stroke="#e9edf2" stroke-width="28"/>
+    <path d="M730 660 C850 680 890 600 850 520 C836 480 860 440 900 440" fill="none" stroke="#2f3d5c" stroke-width="28" stroke-dasharray="16 34" stroke-dashoffset="-60" stroke-linecap="butt"/>
+    <!-- Chân phía xa -->
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#b4bdc9"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#b4bdc9"/>
+    <!-- Thân -->
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#e9edf2"/>
+    <path d="M600 542 L590 610 L612 650 M664 556 L650 620 L674 668 M722 590 L704 640 L720 686" fill="none" stroke="#2f3d5c" stroke-width="20"/>
+    <!-- Giáp lưng có gai -->
+    <path d="M560 556 L580 480 L616 540 L650 470 L684 550 L730 500 L748 604 Z" fill="#c9ced4"/>
+    <path d="M520 560 Q640 500 764 610 L756 680 Q640 600 528 640 Z" fill="#7b838c"/>
+    <g fill="#dfe4e9" stroke-width="6"><circle cx="570" cy="594" r="9"/><circle cx="640" cy="584" r="9"/><circle cx="710" cy="612" r="9"/></g>
+    <!-- Chân phía gần, móng -->
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#e9edf2"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#e9edf2"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke-width="9"/>
+    <path d="M476 756 H554 M698 756 H776" fill="none" stroke-width="46" stroke-linecap="butt"/><path d="M486 756 H544 M708 756 H766" fill="none" stroke="#7b838c" stroke-width="24" stroke-linecap="butt"/>
+    <!-- Tai tròn -->
+    <circle cx="262" cy="306" r="50" fill="#e9edf2"/><circle cx="262" cy="306" r="22" fill="#e6a9ae" stroke="none"/>
+    <circle cx="500" cy="296" r="56" fill="#e9edf2"/><circle cx="500" cy="296" r="26" fill="#e6a9ae" stroke="none"/>
+    <!-- Đầu -->
+    <circle cx="380" cy="430" r="172" fill="#e9edf2"/>
+    <path d="M530 394 L486 406 M536 446 L490 446 M522 498 L480 486" fill="none" stroke="#2f3d5c" stroke-width="20"/>
+    <!-- Miếng giáp trán khảm ngọc -->
+    <path d="M310 276 Q380 240 450 276 L426 350 L380 376 L334 350 Z" fill="#7b838c" stroke-width="16"/>
+    <path d="M380 284 L402 314 L380 344 L358 314 Z" fill="#4f93d8" stroke-width="10"/>
+    <!-- Mõm -->
+    <path d="M300 500 C240 482 176 494 160 536 C152 584 200 612 250 606 C300 612 344 588 346 546 C344 520 326 506 300 500 Z" fill="#ffffff"/>
+    <path d="M176 508 Q206 484 240 502 Q226 536 206 538 Q184 532 176 508 Z" fill="#161616" stroke-width="8"/>
+    <path d="M206 540 V560 M176 566 Q206 584 238 566 Q272 584 306 560" fill="none" stroke-width="10"/>
+    <path d="M190 574 L200 608 L214 576 Z M258 576 L270 610 L284 572 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="400" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="400" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 372 L282 392 M320 392 L376 372" fill="none" stroke-width="16"/>
+  </g>
+</svg>

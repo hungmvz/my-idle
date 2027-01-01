@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thủy Xà (Độc vật, Thường): rắn nước xanh lam vươn thẳng lên từ vũng nước, vây hai bên đầu, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="nuoc"><path d="M0 0 H1024 V780 H700 Q590 812 500 780 H0 Z"/></clipPath>
+  </defs>
+  <ellipse cx="530" cy="838" rx="270" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Vũng nước -->
+    <ellipse cx="530" cy="806" rx="280" ry="42" fill="#7cc4dc"/>
+    <path d="M330 800 Q380 786 430 800 M640 812 Q690 798 742 810" fill="none" stroke="#d8f1f7" stroke-width="10"/>
+    <!-- Chóp đuôi nhô khỏi nước, có vây -->
+    <path d="M700 798 C724 750 726 710 706 660 C760 668 800 704 804 752 C800 780 780 796 760 800 Z" fill="#3f8fb8"/>
+    <path d="M738 700 Q760 740 748 786" fill="none" stroke-width="9"/>
+    <!-- Thân chữ S, cắt ở mặt nước -->
+    <g clip-path="url(#nuoc)">
+      <path d="M590 800 C700 730 690 640 560 610 C470 588 460 520 500 440" fill="none" stroke-width="150"/>
+      <path d="M590 800 C700 730 690 640 560 610 C470 588 460 520 500 440" fill="none" stroke="#3f8fb8" stroke-width="106"/>
+      <path d="M560 790 C644 724 640 664 540 640 C450 616 426 560 452 480" fill="none" stroke="#d8ecc8" stroke-width="28"/>
+    </g>
+    <path d="M500 780 Q590 812 700 780" fill="none" stroke-width="14"/>
+    <!-- Vây sau đầu -->
+    <path d="M520 300 L640 210 L624 312 L700 330 L630 394 L676 462 L560 470 Z" fill="#54c3a8"/>
+    <path d="M560 340 L624 250 M572 376 L672 338 M570 420 L650 450" fill="none" stroke-width="9"/>
+    <!-- Đầu -->
+    <ellipse cx="430" cy="380" rx="168" ry="126" fill="#3f8fb8"/>
+    <!-- Mào vây trên trán -->
+    <path d="M372 266 L404 182 L444 244 L496 190 L510 280 Q440 246 372 266 Z" fill="#54c3a8"/>
+    <!-- Lưỡi chẻ -->
+    <path d="M280 440 L220 446 M220 446 L190 428 M220 446 L194 468" fill="none" stroke-width="22"/>
+    <path d="M280 440 L220 446 M220 446 L190 428 M220 446 L194 468" fill="none" stroke="#d23b3b" stroke-width="9"/>
+    <!-- Miệng, nanh độc -->
+    <path d="M274 438 Q330 462 392 446" fill="none" stroke-width="10"/>
+    <path d="M318 454 L328 486 L342 454 Z" fill="#fff" stroke-width="8"/>
+    <circle cx="502" cy="420" r="12" fill="#2d6f93" stroke="none"/><circle cx="532" cy="392" r="10" fill="#2d6f93" stroke="none"/>
+    <!-- Mắt và gờ mày nhíu -->
+    <rect x="366" y="340" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <rect x="288" y="340" width="38" height="70" rx="19" fill="#161616" stroke="none"/>
+    <path d="M278 318 L332 334 M362 334 L416 318" fill="none" stroke-width="16"/>
+  </g>
+</svg>

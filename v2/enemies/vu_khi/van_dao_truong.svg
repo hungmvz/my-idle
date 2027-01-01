@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Vạn Đạo Trượng (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-16" width="560" height="32" rx="14" fill="#3a3560" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#e8c050" stroke-width="10"/>
+    <path d="M330 -24 C350 -100 440 -120 500 -80 C450 -80 410 -60 400 -24 L400 24 C410 60 450 80 500 80 C440 120 350 100 330 24 Z" fill="#e8c050"/>
+    <circle cx="446" cy="0" r="46" fill="#8fe0ff" stroke-width="22"/>
+  </g>
+</svg>

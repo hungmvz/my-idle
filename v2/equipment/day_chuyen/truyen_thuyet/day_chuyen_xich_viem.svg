@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Dây Chuyền Xích Viêm, phẩm Truyền thuyết. Khung 1024 của nhân vật.</title>
+<defs><radialGradient id="ch" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#ffd25a"/><stop offset="1" stop-color="#ff4326"/></radialGradient><filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(570 600) rotate(0) scale(0.46 0.46)"><circle cx="0" cy="34" r="74" fill="#ffbe2e" opacity=".85" filter="url(#gl)"/><path d="M-122 -150 Q-96 -46 0 -40 Q92 -46 116 -148" fill="none" stroke="#47100e" stroke-width="25" />
+<path d="M-122 -150 Q-96 -46 0 -40 Q92 -46 116 -148" fill="none" stroke="#d58f2a" stroke-width="13" />
+<path d="M-122 -150 Q-96 -46 0 -40 Q92 -46 116 -148" fill="none" stroke="#ffcf57" stroke-width="9" stroke-dasharray="7 17"/><path d="M-72 -85 L-61 -70 L-72 -55 L-83 -70 Z" fill="#ffcf57" stroke="#47100e" stroke-width="7" />
+<path d="M70 -85 L81 -70 L70 -55 L59 -70 Z" fill="#ffcf57" stroke="#47100e" stroke-width="7" />
+<circle cx="-102" cy="-108" r="11" fill="#ff4326" stroke="#47100e" stroke-width="7"/><circle cx="-105" cy="-111" r="3.5" fill="#ffe0d6"/><circle cx="99" cy="-108" r="11" fill="#ff4326" stroke="#47100e" stroke-width="7"/><circle cx="96" cy="-111" r="3.5" fill="#ffe0d6"/><path d="M-15 -52 H15 L11 -14 H-11 Z" fill="#ffcf57" stroke="#47100e" stroke-width="9" />
+<g transform="translate(-24 34) rotate(-62) scale(0.7360000000000001 0.7360000000000001)"><path d="M-16 4 C-40 -34 6 -58 -10 -116 C36 -88 46 -36 18 4 Z" fill="#e8432f" stroke="#47100e" stroke-width="10.869565217391303" />
+<path d="M-6 0 C-20 -28 12 -50 6 -84 C28 -62 28 -26 10 0 Z" fill="#ff9a78" />
+</g><g transform="translate(-24 34) rotate(-32) scale(0.8280000000000001 0.8280000000000001)"><path d="M-16 4 C-40 -34 6 -58 -10 -116 C36 -88 46 -36 18 4 Z" fill="#ff9a35" stroke="#47100e" stroke-width="9.661835748792269" />
+<path d="M-6 0 C-20 -28 12 -50 6 -84 C28 -62 28 -26 10 0 Z" fill="#ffdf9a" />
+</g><g transform="translate(0 0) scale(-1 1)"><g transform="translate(-24 34) rotate(-62) scale(0.7360000000000001 0.7360000000000001)"><path d="M-16 4 C-40 -34 6 -58 -10 -116 C36 -88 46 -36 18 4 Z" fill="#e8432f" stroke="#47100e" stroke-width="10.869565217391303" />
+<path d="M-6 0 C-20 -28 12 -50 6 -84 C28 -62 28 -26 10 0 Z" fill="#ff9a78" />
+</g><g transform="translate(-24 34) rotate(-32) scale(0.8280000000000001 0.8280000000000001)"><path d="M-16 4 C-40 -34 6 -58 -10 -116 C36 -88 46 -36 18 4 Z" fill="#ff9a35" stroke="#47100e" stroke-width="9.661835748792269" />
+<path d="M-6 0 C-20 -28 12 -50 6 -84 C28 -62 28 -26 10 0 Z" fill="#ffdf9a" />
+</g></g><path d="M0 87.36 C-46 87.36 -78 56.08 -84 17.439999999999998 C-70 28.48 -60 30.32 -52 30.32 C-66 2.719999999999999 -64 -24.880000000000003 -48 -48.8 C-38 -23.04 -20 -12.0 0 -8.32 Z" fill="#ffcf57" stroke="#47100e" stroke-width="10" />
+<path d="M-10 78.16 C-42 74.48 -62 56.08 -70 35.84 C-54 45.04 -44 43.2 -40 37.68 Z" fill="#d58f2a" />
+<g transform="translate(0 0) scale(-1 1)"><path d="M0 87.36 C-46 87.36 -78 56.08 -84 17.439999999999998 C-70 28.48 -60 30.32 -52 30.32 C-66 2.719999999999999 -64 -24.880000000000003 -48 -48.8 C-38 -23.04 -20 -12.0 0 -8.32 Z" fill="#ffcf57" stroke="#47100e" stroke-width="10" />
+<path d="M-10 78.16 C-42 74.48 -62 56.08 -70 35.84 C-54 45.04 -44 43.2 -40 37.68 Z" fill="#d58f2a" />
+</g><path d="M-15 80 L0 120 L15 80 Z" fill="#dc2d20" stroke="#47100e" stroke-width="9" />
+<path d="M-4 84 L0 108 L0 84 Z" fill="#ff6b45" />
+<g transform="translate(0 34) rotate(0) scale(1 1)"><circle cx="0" cy="0" r="35" fill="url(#ch)" stroke="#47100e" stroke-width="10"/><g transform="translate(0 3.5) rotate(0) scale(1.206896551724138 1.206896551724138)"><path d="M1 -24 Q18 -7 16 7 Q14 20 0 20 Q-15 20 -16 5 Q-15 -6 -6 -12 Q-5 -4 -1 -3 Q5 -11 1 -24 Z" fill="#ffd25a" />
+<path d="M1 -4 Q9 3 7 10 Q5 16 0 16 Q-7 16 -7 9 Q-6 4 -2 2 Q1 2 1 -4 Z" fill="#fffbe0" />
+</g><path d="M-21.7 -7.0 Q-17.5 -23.1 -1.75 -24.5 Q-14.0 -17.5 -15.4 -4.9 Z" fill="#fff" opacity=".75"/>
+</g></g></g>
+</svg>

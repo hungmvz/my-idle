@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hoàng Hà Ngạc (Yêu thú, Tinh nhuệ): cá sấu vàng đất đứng thẳng, mõm dài, gai lưng, giáp ngực sắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="530" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi -->
+    <path d="M640 720 C780 740 850 690 870 590 C930 680 910 830 680 830 Z" fill="#b08a3a"/>
+    <!-- Gai lưng -->
+    <path d="M590 280 L690 290 L660 360 L750 400 L700 460 L780 520 L716 570 L780 640 L690 680 Z" fill="#6f7a3a"/>
+    <!-- Bàn chân -->
+    <rect x="370" y="770" width="140" height="72" rx="32" fill="#8f6e28"/><rect x="560" y="770" width="140" height="72" rx="32" fill="#8f6e28"/>
+    <!-- Thân -->
+    <path d="M370 500 C450 450 620 450 680 520 C730 610 736 710 716 796 Q540 844 350 796 C330 690 336 590 370 500 Z" fill="#b08a3a"/>
+    <path d="M380 690 Q500 660 600 690 Q610 760 590 806 Q490 820 384 804 Z" fill="#ecdfa8" stroke="none"/><path d="M384 730 H604 M384 770 H600" fill="none" stroke="#c9b878" stroke-width="12"/>
+    <!-- Giáp ngực sắt -->
+    <path d="M362 540 Q520 500 690 546 L706 670 Q520 720 348 672 Z" fill="#7b838c"/><path d="M362 606 Q530 640 700 606" fill="none" stroke="#5d646c" stroke-width="14"/>
+    <g fill="#dfe4e9" stroke-width="6"><circle cx="560" cy="560" r="10"/><circle cx="640" cy="572" r="10"/><circle cx="580" cy="660" r="10"/><circle cx="660" cy="650" r="10"/></g>
+    <!-- Tay, vuốt -->
+    <path d="M500 640 C430 670 370 680 310 670" fill="none" stroke-width="108"/><path d="M500 640 C430 670 370 680 310 670" fill="none" stroke="#b08a3a" stroke-width="64"/>
+    <path d="M270 640 L224 626 L256 664 Z M258 670 L212 676 L252 696 Z M270 700 L236 724 L280 720 Z" fill="#f4efe4" stroke-width="10"/>
+    <!-- Hàm dưới -->
+    <path d="M150 510 C200 570 340 590 470 560 L470 480 Z" fill="#8f6e28"/>
+    <path d="M160 504 L460 500 L440 540 Q280 560 160 504 Z" fill="#6e2a36" stroke="none"/>
+    <!-- Đầu, hàm trên -->
+    <path d="M420 240 C540 210 640 290 630 400 C626 500 540 540 460 520 C360 490 250 500 140 500 C90 490 84 410 140 396 C220 390 270 370 300 310 C330 260 370 246 420 240 Z" fill="#b08a3a"/>
+    <path d="M170 500 L184 536 L204 500 Z M240 498 L256 536 L276 496 Z M314 498 L330 538 L350 500 Z M390 508 L404 546 L426 514 Z" fill="#fff" stroke-width="9"/>
+    <circle cx="136" cy="426" r="9" fill="#161616" stroke="none"/><circle cx="172" cy="418" r="9" fill="#161616" stroke="none"/>
+    <path d="M318 320 Q356 280 392 320 Q440 276 490 326 L480 410 L324 408 Z" fill="#ecdfa8" stroke="none"/>
+    <path d="M540 300 l24 20 M560 360 l26 10 M550 420 l28 -2" fill="none" stroke="#7d5f20" stroke-width="15"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="424" y="324" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="336" y="324" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M324 296 L380 316 M418 316 L474 296" fill="none" stroke-width="20"/>
+  </g>
+</svg>

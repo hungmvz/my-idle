@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hư Linh Thánh Thú (Yêu thú, Tinh nhuệ): thánh thú trắng ngọc có cánh lông, sừng ngọc, bờm mây, vòng cổ sắt bạc, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M710 640 C800 700 880 660 870 590 C866 550 810 546 806 590 C790 540 850 490 906 530 C960 580 930 740 800 750 C750 750 710 720 700 690 Z" fill="#8fe0d0"/>
+    <rect x="430" y="700" width="68" height="134" rx="30" fill="#b8d4ce"/>
+    <rect x="650" y="700" width="68" height="134" rx="30" fill="#b8d4ce"/>
+    <ellipse cx="575" cy="650" rx="196" ry="112" fill="#f2faf8" stroke-width="22"/>
+    <path d="M560 610 C560 480 660 400 830 330 C826 370 836 390 860 400 C820 420 810 440 826 470 C790 480 776 500 786 530 C750 540 736 560 740 590 C700 640 610 660 560 610 Z" fill="#ffffff"/>
+    <path d="M600 590 C640 520 700 460 790 410 M630 612 C670 560 720 520 770 500" fill="none" stroke="#8fe0d0" stroke-width="15"/>
+    <rect x="476" y="708" width="78" height="130" rx="34" fill="#f2faf8"/>
+    <rect x="698" y="708" width="78" height="130" rx="34" fill="#f2faf8"/>
+    <path d="M502 836 v-20 M528 836 v-20 M724 836 v-20 M750 836 v-20" fill="none" stroke="#161616" stroke-width="9"/>
+    <circle cx="480" cy="262" r="56" fill="#8fe0d0"/><path d="M458 262 a22 22 0 1 1 28 22" fill="none" stroke="#b8d4ce" stroke-width="12"/>
+    <circle cx="560" cy="320" r="60" fill="#8fe0d0"/><path d="M536 320 a24 24 0 1 1 30 24" fill="none" stroke="#b8d4ce" stroke-width="12"/>
+    <circle cx="596" cy="410" r="60" fill="#8fe0d0"/><path d="M572 410 a24 24 0 1 1 30 24" fill="none" stroke="#b8d4ce" stroke-width="12"/>
+    <circle cx="576" cy="500" r="58" fill="#8fe0d0"/><path d="M553 500 a23 23 0 1 1 29 23" fill="none" stroke="#b8d4ce" stroke-width="12"/>
+    <circle cx="510" cy="570" r="54" fill="#8fe0d0"/><path d="M488 570 a22 22 0 1 1 27 22" fill="none" stroke="#b8d4ce" stroke-width="12"/>
+    <circle cx="410" cy="600" r="50" fill="#8fe0d0"/><path d="M390 600 a20 20 0 1 1 25 20" fill="none" stroke="#b8d4ce" stroke-width="12"/>
+    <path d="M410 612 Q480 640 560 580" fill="none" stroke="#161616" stroke-width="66"/>
+    <path d="M410 612 Q480 640 560 580" fill="none" stroke="#7b838c" stroke-width="22"/>
+    <path d="M490 320 L680 250 L640 340 L540 420 Z" fill="#f2faf8"/>
+    <path d="M530 340 L630 294 L606 336 L550 380 Z" fill="#b8d4ce" stroke="none"/>
+    <path d="M350 280 L380 120 L430 280 Z" fill="#e8c050"/>
+    <path d="M368 226 L410 214 M362 256 L420 244" fill="none" stroke="#161616" stroke-width="10"/>
+    <circle cx="380" cy="430" r="172" fill="#f2faf8" stroke-width="22"/>
+    <path d="M222 380 Q290 340 330 384 Q390 340 432 392 L424 480 L236 482 Z" fill="#c9f0e8" stroke="none"/>
+    <path d="M310 484 C230 462 160 468 146 518 C134 574 166 608 220 610 C290 616 344 598 354 550 Z" fill="#ffffff"/>
+    <circle cx="176" cy="506" r="13" fill="#161616" stroke="none"/>
+    <circle cx="222" cy="498" r="13" fill="#161616" stroke="none"/>
+    <path d="M160 564 Q240 590 336 556" fill="none" stroke="#161616" stroke-width="13"/>
+    <path d="M184 570 L196 608 L216 576 Z M266 578 L284 612 L298 570 Z" fill="#fff" stroke-width="9"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="326" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="238" y="392" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M226 364 L282 384 M320 384 L376 364" fill="none" stroke-width="16"/>
+  </g>
+</svg>

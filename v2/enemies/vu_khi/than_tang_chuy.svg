@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Thần Tàng Chùy (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 515.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-180" y="-18" width="580" height="36" rx="14" fill="#5a4420" stroke-width="22"/>
+    <path d="M-50 -15 l16 30 M-14 -15 l16 30 M22 -15 l16 30" fill="none" stroke="#e8c050" stroke-width="10"/>
+    <path d="M330 -110 L500 -96 L520 0 L500 96 L330 110 L350 0 Z" fill="#c9a452"/>
+    <path d="M380 -70 V70 M460 -64 V64" fill="none" stroke="#fff0b8" stroke-width="14"/>
+  </g>
+</svg>

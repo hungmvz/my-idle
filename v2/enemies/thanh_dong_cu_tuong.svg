@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Thanh Đồng Cự Tượng (Yêu thú, Tinh nhuệ): tượng đồng xanh khổng lồ, hoa văn thú, mặt thao thiết, đai sắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M350 756 L490 750 L510 836 L336 836 Z M570 750 L710 756 L726 836 L556 836 Z" fill="#3f7364"/>
+    <path d="M740 590 L836 616 L866 720 L790 784 L706 736 Z" fill="#3f7364"/>
+    <path d="M320 480 L700 460 L766 600 L706 774 L374 774 L296 630 Z" fill="#5f9a86"/>
+    <path d="M600 470 L700 466 L758 600 L702 766 L610 766 L650 620 Z" fill="#3f7364" stroke="none"/>
+    <path d="M320 480 L700 460 L766 600 L706 774 L374 774 L296 630 Z" fill="none"/>
+    <path d="M360 540 H660 V570 H360 Z M350 690 H716 V724 H354 Z" fill="#7b838c" stroke-width="14"/>
+    <path d="M430 600 h60 v50 h-34 v-22 M560 600 h60 v50 h-34 v-22" fill="none" stroke="#2f5a4e" stroke-width="14"/>
+    <path d="M480 622 L570 660 L530 742 L330 754 L316 650 Z" fill="#5f9a86"/>
+    <path d="M160 610 L262 580 L340 624 L332 730 L226 764 L140 706 Z" fill="#8cc4b0"/>
+    <path d="M196 640 L190 700 M236 626 L232 706" fill="none" stroke="#3f7364" stroke-width="13"/>
+    <path d="M300 220 L250 130 L350 180 Z M510 210 L590 130 L570 240 Z" fill="#8cc4b0"/>
+    <path d="M284 256 L344 200 L520 196 L576 256 L566 440 L506 490 L330 490 L276 430 Z" fill="#5f9a86"/>
+    <path d="M520 196 L576 256 L566 440 L506 490 L500 260 Z" fill="#3f7364" stroke="none"/>
+    <path d="M284 256 L344 200 L520 196 L576 256 L566 440 L506 490 L330 490 L276 430 Z" fill="none"/>
+    <path d="M296 300 H470 V400 H296 Z" fill="#2f5a4e" stroke="none"/>
+    <path d="M310 430 H470 V464 H324 Z" fill="#ffd84a" stroke-width="13"/>
+    <path d="M350 432 V462 M390 432 V462 M430 432 V462" fill="none" stroke="#161616" stroke-width="10"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="410" y="310" width="38" height="72" rx="19" fill="#ffd84a" stroke="none"/>
+    <rect x="312" y="310" width="38" height="72" rx="19" fill="#ffd84a" stroke="none"/>
+    <path d="M300 282 L356 302 M404 302 L460 282" fill="none" stroke-width="20"/>
+  </g>
+</svg>

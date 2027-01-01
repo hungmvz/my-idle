@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Loạn Lưu Cự Mãng (Yêu thú, Tinh nhuệ): mãng xà cuộn, vảy lam tím xoáy, tinh thể hư không mọc dọc cổ, đai sắt, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(640 560) rotate(40)"><path d="M-30 0 L-30 -84 L0 -130 L30 -84 L30 0 Z" fill="#7fe0f0" stroke-width="18"/><path d="M-10 -8 V-86" fill="none" stroke="#fff" stroke-width="12"/></g>
+    <g transform="translate(650 480) rotate(60)"><path d="M-28 0 L-28 -78 L0 -120 L28 -78 L28 0 Z" fill="#7fe0f0" stroke-width="18"/><path d="M-10 -8 V-79" fill="none" stroke="#fff" stroke-width="12"/></g>
+    <path d="M720 780 C840 790 900 740 910 660 C946 750 890 836 720 834 Z" fill="#38489c"/>
+    <ellipse cx="530" cy="772" rx="260" ry="70" fill="#38489c" stroke-width="22"/>
+    <path d="M310 792 Q530 852 750 792" fill="none" stroke="#c8d8ff" stroke-width="16"/>
+    <ellipse cx="550" cy="690" rx="206" ry="64" fill="#4f6ad0" stroke-width="22"/>
+    <path d="M374 706 Q550 756 726 706" fill="none" stroke="#c8d8ff" stroke-width="14"/>
+    <path d="M470 690 c40 -54 116 -24 94 30 c-16 34 -66 24 -56 -10" fill="none" stroke="#9fb4ff" stroke-width="14"/>
+    <path d="M610 684 c40 -54 116 -24 94 30 c-16 34 -66 24 -56 -10" fill="none" stroke="#9fb4ff" stroke-width="14"/>
+    <path d="M560 680 C640 600 600 480 470 420" fill="none" stroke="#161616" stroke-width="148"/>
+    <path d="M560 680 C640 600 600 480 470 420" fill="none" stroke="#4f6ad0" stroke-width="104"/>
+    <path d="M520 660 C580 590 550 500 460 450" fill="none" stroke="#c8d8ff" stroke-width="30"/>
+    <path d="M540 640 L650 600" fill="none" stroke="#161616" stroke-width="66"/>
+    <path d="M540 640 L650 600" fill="none" stroke="#7b838c" stroke-width="22"/>
+    <g transform="translate(370 390)">
+    <path d="M40 -110 L90 -190 L110 -110 L176 -150 L156 -50 Z" fill="#7fe0f0"/>
+    <ellipse cx="0" cy="0" rx="156" ry="122" fill="#4f6ad0"/>
+    <path d="M-124 -40 Q-74 -70 -44 -38 Q0 -68 48 -40 L42 46 L-112 44 Z" fill="#d5e0ff" stroke="none"/>
+    <path d="M-142 42 Q-60 80 56 50 Q34 110 -56 112 Q-126 104 -142 42 Z" fill="#6e2a36" stroke-width="16"/>
+    <path d="M-104 58 L-92 100 L-74 64 Z M-8 62 L8 100 L26 58 Z" fill="#fff" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="-14" y="-42" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="-104" y="-42" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M-116 -70 L-60 -50 M-20 -50 L36 -70" fill="none" stroke-width="16"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Icon app (nguồn của icon-*.png): nhân vật chính mặc bộ Thanh Phong Hiếm, đứng trên Thanh Phong Kiếm bay qua mây.
+       Xuất PNG: mở file này qua server (npm run dev), chụp bằng headless Chrome cỡ 512,
+       rồi thu nhỏ ra 192 và 180 bằng sips (chụp thẳng cỡ nhỏ bị lỗi vì cửa sổ Chrome có độ rộng tối thiểu). -->
+  <rect width="512" height="512" fill="#57b3e6"/>
+  <circle cx="256" cy="220" r="200" fill="#8fd2f5"/>
+  <path transform="translate(-30 120) scale(1)" fill="#c5e8fa" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <path transform="translate(370 70) scale(1)" fill="#c5e8fa" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <g transform="translate(272 420) scale(.6)"><image href="kiem_bay.svg" x="-520" y="-260" width="880" height="520"/></g>
+  <g transform="translate(20 0) scale(.5)">
+    <ellipse cx="514" cy="834" rx="170" ry="20" fill="#23457c" opacity=".35"/>
+    <image href="../characters/nhan_vat_chinh_toc.svg" width="1024" height="1024"/>
+    <image href="../characters/nhan_vat_chinh_chan.svg" width="1024" height="1024"/>
+    <image href="../equipment/trang_phuc/hiem/ao_thanh_phong.svg" width="1024" height="1024"/>
+    <image href="../characters/nhan_vat_chinh_dau.svg" width="1024" height="1024"/>
+    <image href="../equipment/mu/hiem/tram_thanh_phong.svg" width="1024" height="1024"/>
+  </g>
+  <path transform="translate(-80 492) scale(1.2)" fill="#fff" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <path transform="translate(110 500) scale(1.2)" fill="#fff" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+  <path transform="translate(320 488) scale(1.4)" fill="#fff" d="M0 60 C-40 60 -46 8 -4 6 C2 -34 60 -40 74 -6 C98 -30 142 -14 138 16 C176 14 180 60 144 60Z"/>
+</svg>

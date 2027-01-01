@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -150 800 300" width="800" height="300">
+  <title>Tà Cốt Trượng (vũ khí kẻ thù). Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 510.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-16" width="560" height="32" rx="14" fill="#3a3228" stroke-width="22"/>
+    <path d="M-60 -15 l16 30 M-24 -15 l16 30 M12 -15 l16 30" fill="none" stroke="#7fe05a" stroke-width="10"/>
+    <path d="M350 -60 C420 -90 510 -60 510 0 C510 60 420 90 350 60 L330 0 Z" fill="#e6e0cc"/>
+    <circle cx="430" cy="-26" r="16" fill="#7fe05a" stroke-width="10"/>
+    <circle cx="430" cy="26" r="16" fill="#7fe05a" stroke-width="10"/>
+    <path d="M350 -30 H374 M350 0 H374 M350 30 H374" fill="none" stroke="#161616" stroke-width="10"/>
+  </g>
+</svg>

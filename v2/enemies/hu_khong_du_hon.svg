@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hư Không Du Hồn (Tà tu, Thường): du hồn hư không áo tím than rách, mặt trống sáng xanh, tay cầm mảnh vỡ, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="520" cy="838" rx="200" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M430 170 C600 140 720 280 730 460 C740 560 790 620 840 640 C810 680 770 690 740 680 C750 730 790 760 820 766 C740 810 660 780 630 740 C610 790 560 810 510 800 C520 770 510 750 490 740 C450 790 380 790 340 760 C370 740 370 710 350 690 C290 560 250 260 430 170 Z" fill="#352a5a"/>
+    <path d="M620 300 C660 420 640 560 690 650 M560 620 C560 680 580 720 600 740 M450 640 C440 680 450 710 470 730" fill="none" stroke="#4a3a78" stroke-width="16"/>
+    <path d="M330 220 C430 90 640 110 740 200 C780 230 830 230 860 210 C850 290 780 330 710 320 C720 420 690 520 600 580 C500 640 330 620 280 520 C230 410 260 300 330 220 Z" fill="#4a3a78"/>
+    <path d="M300 330 C360 240 500 250 540 350 C570 450 520 550 420 570 C320 570 260 440 300 330 Z" fill="#140f28"/>
+    <path d="M360 500 Q400 480 446 500" fill="none" stroke="#5fe0d8" stroke-width="12"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="418" y="386" width="38" height="72" rx="19" fill="#5fe0d8" stroke="none"/>
+    <rect x="322" y="386" width="38" height="72" rx="19" fill="#5fe0d8" stroke="none"/>
+    <path d="M310 358 L366 378 M412 378 L468 358" fill="none" stroke="#5fe0d8" stroke-width="16"/>
+    <path d="M440 620 C370 620 310 600 270 570 L230 640 C300 690 380 700 450 690 Z" fill="#4a3a78"/>
+    <g transform="translate(190 650) rotate(-16)"><path d="M-36 0 L-36 -84 L0 -130 L36 -84 L36 0 Z" fill="#5fe0d8" stroke-width="18"/><path d="M-13 -8 V-86" fill="none" stroke="#fff" stroke-width="12"/></g>
+  </g>
+</svg>

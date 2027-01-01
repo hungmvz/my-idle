@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hỏa Tích (Độc vật, Thường): thằn lằn lửa đỏ cam, gai lửa dọc lưng, đuôi cháy, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="300" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi cháy -->
+    <path d="M690 740 C820 760 880 690 850 600" fill="none" stroke-width="92"/>
+    <path d="M690 740 C820 760 880 690 850 600" fill="none" stroke="#c9502e" stroke-width="48"/>
+    <path d="M850 640 C790 600 790 530 826 490 C830 516 844 520 850 500 C846 460 866 430 890 410 C886 450 930 480 934 540 C938 600 900 640 850 640 Z" fill="#f0a33c"/>
+    <path d="M858 616 C834 590 840 560 860 536 C870 556 896 566 890 596 C886 612 872 620 858 616 Z" fill="#ffd36b" stroke="none"/>
+    <!-- Chân phía xa -->
+    <path d="M470 730 L420 826 M650 740 L690 826" fill="none" stroke-width="66"/>
+    <path d="M470 730 L420 826 M650 740 L690 826" fill="none" stroke="#9c3b22" stroke-width="24"/>
+    <!-- Gai lửa trên lưng -->
+    <path d="M440 640 L456 540 L506 600 L540 510 L586 590 L630 516 L664 610 L720 560 L730 690 Z" fill="#f0a33c"/>
+    <!-- Thân thấp -->
+    <path d="M380 700 C420 610 640 590 740 690 C770 740 730 800 660 800 L440 800 C380 800 356 750 380 700 Z" fill="#c9502e"/>
+    <path d="M410 776 Q560 740 716 776 Q690 800 660 800 L440 800 Q420 800 410 776 Z" fill="#ffd36b" stroke="none"/>
+    <circle cx="560" cy="670" r="15" fill="#8a2c1c" stroke="none"/><circle cx="626" cy="690" r="12" fill="#8a2c1c" stroke="none"/><circle cx="672" cy="724" r="11" fill="#8a2c1c" stroke="none"/>
+    <!-- Chân phía gần -->
+    <path d="M520 760 L480 830 M690 760 L740 830" fill="none" stroke-width="72"/>
+    <path d="M520 760 L480 830 M690 760 L740 830" fill="none" stroke="#c9502e" stroke-width="28"/>
+    <!-- Mào lửa, đầu -->
+    <path d="M400 420 L450 330 L480 410 L550 370 L540 460 L600 480 L520 560 Z" fill="#f0a33c"/>
+    <path d="M300 420 C380 370 520 420 520 530 C520 620 440 660 350 656 L200 648 C130 644 116 580 164 554 C220 530 240 460 300 420 Z" fill="#c9502e"/>
+    <path d="M160 604 Q290 632 400 596" fill="none" stroke-width="12"/>
+    <path d="M216 616 L226 642 L242 618 Z M286 616 L298 640 L310 612 Z" fill="#fff" stroke-width="8"/>
+    <path d="M156 590 C120 580 96 596 74 580 C92 612 84 624 60 632 C100 648 140 640 166 612 Z" fill="#f0a33c" stroke-width="13"/>
+    <circle cx="180" cy="566" r="7" fill="#161616" stroke="none"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="372" y="478" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="286" y="478" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M274 450 L330 470 M366 470 L422 450" fill="none" stroke-width="16"/>
+  </g>
+</svg>

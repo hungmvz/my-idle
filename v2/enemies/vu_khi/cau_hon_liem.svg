@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -80 790 270" width="790" height="270">
+  <title>Câu Hồn Liêm (vũ khí kẻ thù): lưỡi hái câu hồn cán dài. Điểm cầm = gốc toạ độ (0, 0) ở cán; đầu cán hướng +x, tại x = 520.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-16" width="690" height="32" rx="14" fill="#2f3438"/>
+    <path d="M-60 -16 L-44 16 M-24 -16 L-8 16 M12 -16 L28 16" fill="none" stroke="#a9c4c0" stroke-width="10"/>
+    <!-- Lưỡi hái cong xuống phía trước -->
+    <path d="M400 -34 C470 -44 520 -20 520 30 C510 100 430 160 300 164 C380 130 420 90 420 40 L400 34 Z" fill="#a9c4c0"/>
+    <path d="M500 30 C490 90 430 140 350 152 C420 116 456 80 462 20 Z" fill="#e6f3ee" stroke="none"/>
+    <circle cx="410" cy="0" r="26" fill="#4d6b68"/><circle cx="410" cy="0" r="8" fill="#161616" stroke="none"/>
+  </g>
+</svg>

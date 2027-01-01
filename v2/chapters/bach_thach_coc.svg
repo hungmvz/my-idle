@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 4, Bạch Thạch Cốc: vách và cột đá trắng, cửa động phủ, luồng hắc phong -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#6d6a66" stroke-width="3.5"/>
+  <path d="M12 160L228 160" fill="none" stroke="#57544f" stroke-width="3"/>
+  <ellipse cx="40" cy="152" rx="5" ry="3" fill="#8a8780" stroke="none"/>
+  <ellipse cx="96" cy="170" rx="6" ry="3" fill="#8a8780" stroke="none"/>
+  <ellipse cx="168" cy="152" rx="4" ry="2.5" fill="#8a8780" stroke="none"/>
+  <ellipse cx="206" cy="170" rx="5" ry="3" fill="#8a8780" stroke="none"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#97938a" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#a3ad86"/>
+  <ellipse cx="60" cy="98" rx="22" ry="7" fill="#b4bd97" stroke="none"/>
+  <ellipse cx="188" cy="122" rx="20" ry="6" fill="#b4bd97" stroke="none"/>
+  <ellipse cx="112" cy="126" rx="16" ry="4" fill="#b4bd97" stroke="none"/>
+  <path d="M22 90L30 22L48 10L66 26L74 52L96 66L104 90Z" fill="#e4e4de" stroke="none"/>
+  <path d="M48 10L66 26L74 52L96 66L104 90L70 90L58 50Z" fill="#bfc1bd" stroke="none"/>
+  <path d="M22 90L30 22L48 10L66 26L74 52L96 66L104 90Z" fill="none" stroke-width="3"/>
+  <path d="M136 90L144 60L160 48L170 18L192 6L212 30L218 90Z" fill="#e4e4de" stroke="none"/>
+  <path d="M192 6L212 30L218 90L186 90L196 46Z" fill="#bfc1bd" stroke="none"/>
+  <path d="M136 90L144 60L160 48L170 18L192 6L212 30L218 90Z" fill="none" stroke-width="3"/>
+  <path d="M92 82L106 58L122 50L138 60L148 82Z" fill="#c4c9cf" stroke-width="3"/>
+  <path d="M108 88Q108 66 121 65Q134 66 134 88Z" fill="#23212a" stroke-width="2.5"/>
+  <path d="M121 67L121 86" fill="none" stroke="#4a4658" stroke-width="2"/>
+  <path d="M34 40L46 36M38 62L50 58M156 66L166 62M178 34L190 30" fill="none" stroke="#a9aba8" stroke-width="2"/>
+  <path d="M96 134Q92 116 108 106Q114 98 108 88L134 88Q132 100 140 108Q152 120 136 134Z" fill="#d9cfae" stroke-width="2.5"/>
+  <path d="M44 128L40 100L48 88L58 96L62 128Z" fill="#eeeeea" stroke="none"/>
+  <path d="M48 88L58 96L62 128L52 128Z" fill="#c6c8c4" stroke="none"/>
+  <path d="M44 128L40 100L48 88L58 96L62 128Z" fill="none" stroke-width="2.5"/>
+  <path d="M68 130L66 112L73 104L81 112L82 130Z" fill="#eeeeea" stroke="none"/>
+  <path d="M73 104L81 112L82 130L75 130Z" fill="#c6c8c4" stroke="none"/>
+  <path d="M68 130L66 112L73 104L81 112L82 130Z" fill="none" stroke-width="2.5"/>
+  <path d="M178 126L174 96L184 82L196 92L200 126Z" fill="#eeeeea" stroke="none"/>
+  <path d="M184 82L196 92L200 126L188 126Z" fill="#c6c8c4" stroke="none"/>
+  <path d="M178 126L174 96L184 82L196 92L200 126Z" fill="none" stroke-width="2.5"/>
+  <path d="M147.6 130Q146.3 120.2 154.8 118.3Q164.5 115.7 167.8 124.2Q170.3 130 167.8 130.7Z" fill="#d5d5cf" stroke-width="2.3"/>
+  <path d="M152.2 122.2Q155.4 120.2 159.9 120.9" fill="none" stroke="#f7f7f3" stroke-width="1.5"/>
+  <path d="M200.4 131Q199.2 122 207 120.2Q216 117.8 219 125.6Q221.4 131 219 131.6Z" fill="#d5d5cf" stroke-width="2.3"/>
+  <path d="M204.6 123.8Q207.6 122 211.8 122.6" fill="none" stroke="#f7f7f3" stroke-width="1.5"/>
+  <path d="M92.7 42Q122.6 37.4 134.1 30.5Q141 21.3 130.7 19Q122.6 19 124.9 25.9M101.9 48.9Q129.5 48.9 143.3 43.1" fill="none" stroke="#55505f" stroke-width="3.2"/>
+  <path d="M122.4 24Q143.2 20.8 151.2 16Q156 9.6 148.8 8Q143.2 8 144.8 12.8M128.8 28.8Q148 28.8 157.6 24.8" fill="none" stroke="#55505f" stroke-width="3"/>
+  <path d="M25 128L28 121L31 128" fill="none" stroke="#76845e" stroke-width="2"/>
+  <path d="M89 100L92 93L95 100" fill="none" stroke="#76845e" stroke-width="2"/>
+  <path d="M147 112L150 105L153 112" fill="none" stroke="#76845e" stroke-width="2"/>
+  <path d="M163 104L166 97L169 104" fill="none" stroke="#76845e" stroke-width="2"/>
+  </g>
+</svg>

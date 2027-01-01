@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tà Tu Học Đồ (Tà tu, Tinh nhuệ): người, cùng dáng thân và khung toạ độ với nhân vật chính; áo choàng tím trùm đầu, mặt xanh xao, vòng cổ sắt đeo đầu lâu. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#26202e"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#312a3b"/>
+      <!-- Áo choàng -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#56407a"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#432f61" stroke="none"/>
+      <path d="M560 540 C552 630 552 720 566 798" fill="none" stroke-width="12"/>
+      <path d="M364 742 Q492 782 619 742 L618 780 Q492 822 362 780 Z" fill="#2f2145" stroke-width="14"/>
+      <!-- Đai sắt -->
+      <path d="M362 668 Q492 690 616 668 L618 706 Q492 728 362 706 Z" fill="#7b838c" stroke-width="16"/>
+      <circle cx="430" cy="690" r="7" fill="#c9ced4" stroke-width="5"/><circle cx="500" cy="694" r="7" fill="#c9ced4" stroke-width="5"/>
+      <!-- Chóp mũ trùm phía sau -->
+      <path d="M300 250 C240 220 190 240 160 300 C210 300 240 330 256 380 Z" fill="#56407a"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#c3cdb4"/>
+      <g clip-path="url(#dau)">
+        <!-- Mũ trùm, mép trong tối -->
+        <path d="M700 230 C600 200 480 230 430 320 C390 400 410 510 480 600 L200 640 L200 100 L720 100 Z" fill="#2f2145" stroke="none"/>
+        <path d="M700 196 C570 170 440 210 396 310 C356 410 370 520 430 610 L200 640 L200 100 L720 100 Z" fill="#56407a" stroke-width="16"/>
+        <path d="M300 200 C260 280 250 420 300 520" fill="none" stroke="#432f61" stroke-width="18"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Vòng cổ sắt, đầu lâu -->
+      <path d="M420 580 Q500 640 590 566" fill="none" stroke-width="28"/>
+      <path d="M420 580 Q500 640 590 566" fill="none" stroke="#9aa2aa" stroke-width="10"/>
+      <path d="M484 606 C484 576 548 576 548 606 C548 626 540 632 534 634 L534 650 L498 650 L498 634 C490 632 484 626 484 606 Z" fill="#efe6d0" stroke-width="10"/>
+      <circle cx="504" cy="612" r="7" fill="#161616" stroke="none"/><circle cx="529" cy="612" r="7" fill="#161616" stroke="none"/>
+      <!-- Ấn tà trên trán -->
+      <path d="M580 262 C606 290 600 316 580 330 C560 316 556 290 580 262 Z" fill="#a463d6" stroke-width="9"/>
+      <!-- Quầng thâm, mắt, lông mày nhíu -->
+      <path d="M488 484 Q516 502 546 484 M608 484 Q634 502 660 482" fill="none" stroke="#8f7aa3" stroke-width="12"/>
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

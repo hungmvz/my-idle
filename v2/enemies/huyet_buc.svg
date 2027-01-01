@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Huyết Bức (Dã thú, Thường): dơi máu bay lơ lửng, cánh màng đỏ, tai lớn, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="500" cy="838" rx="190" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cánh phía xa -->
+    <path d="M430 560 C400 640 330 690 236 700 L262 640 L190 640 L240 590 L180 560 C260 500 340 480 430 500 Z" fill="#7a1f2b"/>
+    <!-- Cánh phía gần -->
+    <path d="M540 520 C600 360 720 260 900 250 C870 300 880 340 910 380 C860 390 840 420 850 470 C800 470 770 500 780 556 C720 550 690 580 690 640 C630 620 580 620 540 640 Z" fill="#b8323c"/>
+    <path d="M560 540 L890 262 M600 520 L836 452 M590 560 L764 546" fill="none" stroke="#7a1f2b" stroke-width="16"/>
+    <!-- Thân, chân -->
+    <path d="M450 700 L440 760 M530 700 L536 760" fill="none" stroke-width="30"/>
+    <ellipse cx="490" cy="600" rx="112" ry="126" fill="#4a2430"/>
+    <path d="M440 620 q18 20 36 0 q18 20 36 0 M456 664 q18 20 36 0" fill="none" stroke="#8a4a55" stroke-width="13"/>
+    <!-- Tai -->
+    <path d="M300 330 L260 150 L410 270 Z" fill="#4a2430"/><path d="M314 292 L292 210 L364 268 Z" fill="#d0707a" stroke="none"/>
+    <path d="M460 270 L580 140 L570 350 Z" fill="#4a2430"/><path d="M496 276 L556 202 L548 310 Z" fill="#d0707a" stroke="none"/>
+    <!-- Đầu -->
+    <circle cx="420" cy="420" r="164" fill="#4a2430"/>
+    <path d="M276 400 Q326 340 372 380 Q420 340 470 396 Q474 490 372 500 Q276 490 276 400 Z" fill="#c98a90" stroke="none"/>
+    <path d="M300 486 Q290 456 322 462 Q350 456 342 486 Z" fill="#161616" stroke-width="8"/>
+    <path d="M270 512 Q340 544 430 506" fill="none" stroke-width="12"/>
+    <path d="M292 520 L306 566 L324 526 Z M368 526 L386 566 L402 516 Z" fill="#fff" stroke-width="8"/>
+    <path d="M306 574 q-13 20 0 30 q13 -10 0 -30 Z" fill="#d23b3b" stroke-width="8"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="396" y="384" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="300" y="384" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M288 356 L344 376 M390 376 L446 356" fill="none" stroke-width="16"/>
+  </g>
+</svg>

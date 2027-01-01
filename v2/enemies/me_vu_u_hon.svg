@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mê Vụ U Hồn (Tà tu, Thường): u hồn trùm áo sương tím xám, mặt tối chỉ có đôi mắt, tay xách đèn ma, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="520" cy="838" rx="200" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Áo sương tơi tả -->
+    <path d="M430 170 C600 140 720 280 730 460 C740 560 790 620 840 640 C810 680 770 690 740 680 C750 730 790 760 820 766 C740 810 660 780 630 740 C610 790 560 810 510 800 C520 770 510 750 490 740 C450 790 380 790 340 760 C370 740 370 710 350 690 C290 560 250 260 430 170 Z" fill="#8f86ac"/>
+    <path d="M620 300 C660 420 640 560 690 650 M560 620 C560 680 580 720 600 740 M450 640 C440 680 450 710 470 730" fill="none" stroke="#6a6188" stroke-width="16"/>
+    <!-- Mũ trùm nhọn đổ sau -->
+    <path d="M330 220 C430 90 640 110 740 200 C780 230 830 230 860 210 C850 290 780 330 710 320 C720 420 690 520 600 580 C500 640 330 620 280 520 C230 410 260 300 330 220 Z" fill="#a89fc4"/>
+    <!-- Lòng mũ tối -->
+    <path d="M300 330 C360 240 500 250 540 350 C570 450 520 550 420 570 C320 570 260 440 300 330 Z" fill="#2f2742"/>
+    <path d="M360 500 Q400 480 446 500" fill="none" stroke="#c9b8f0" stroke-width="12"/>
+    <rect x="322" y="386" width="40" height="72" rx="20" fill="#e8dcff" stroke="none"/><rect x="418" y="386" width="40" height="72" rx="20" fill="#e8dcff" stroke="none"/>
+    <path d="M312 352 L368 376 M412 376 L470 352" fill="none" stroke="#e8dcff" stroke-width="16"/>
+    <!-- Tay áo, đèn ma -->
+    <path d="M440 620 C370 620 310 600 270 570 L230 640 C300 690 380 700 450 690 Z" fill="#a89fc4"/>
+    <path d="M250 606 L190 596" fill="none" stroke-width="34"/><path d="M250 606 L194 597" fill="none" stroke="#d9d0e8" stroke-width="12"/>
+    <path d="M190 596 V640" fill="none" stroke-width="14"/>
+    <path d="M150 640 H230 L246 740 L220 764 H160 L134 740 Z" fill="#e8c8ff"/><path d="M190 672 q-28 40 0 66 q28 -26 0 -66 Z" fill="#b05ae0" stroke-width="10"/>
+    <path d="M140 640 H240 M156 766 H224" fill="none" stroke-width="28"/>
+  </g>
+</svg>

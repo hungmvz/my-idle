@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Nhẫn Huyền Nguyệt, phẩm Tốt. Khung 256, chỉ có icon.</title>
+<defs></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M56 166 a72 66 0 1 0 144 0 a72 66 0 1 0 -144 0 Z M80 164 a48 42 0 1 0 96 0 a48 42 0 1 0 -96 0 Z" fill="#cdc6e4" stroke="#332b66" stroke-width="11" fill-rule="evenodd"/>
+<path d="M68 168 A60 54 0 0 0 188 168" fill="none" stroke="#978bc0" stroke-width="13"/>
+<path d="M66 152 A62 58 0 0 1 84 122" fill="none" stroke="#f1edfb" stroke-width="6"/>
+<g transform="translate(82 194) scale(0.72)">
+<path d="M-6 -7 H6 M-6 0 H-2 M2 0 H6 M-6 7 H6" fill="none" stroke="#332b66" stroke-width="4"/>
+</g>
+<g transform="translate(104 212) scale(0.72)">
+<path d="M-6 -4 L0 -8 L6 -4 M-6 3 L0 -1 L6 3 M0 7 V8" fill="none" stroke="#332b66" stroke-width="4"/>
+</g>
+<g transform="translate(128 219) scale(0.72)">
+<path d="M-6 -6 Q0 -10 6 -6 M0 -7 V8 M-6 2 Q0 6 6 2" fill="none" stroke="#332b66" stroke-width="4"/>
+</g>
+<g transform="translate(152 212) scale(0.72)">
+<path d="M0 -8 L7 0 L0 8 L-7 0 Z M0 -1 V1" fill="none" stroke="#332b66" stroke-width="4"/>
+</g>
+<g transform="translate(174 194) scale(0.72)">
+<path d="M-6 -7 H-2 M2 -7 H6 M-6 0 H6 M-6 7 H-2 M2 7 H6" fill="none" stroke="#332b66" stroke-width="4"/>
+</g>
+<path d="M92 122 Q128 104 164 122 L156 138 Q128 126 100 138 Z" fill="#cdc6e4" stroke="#332b66" stroke-width="9"/>
+<g transform="translate(128 88) rotate(-18)">
+<path d="M-36.8 -27.6 A46.0 46.0 0 1 0 36.8 -27.6 A37.3 37.3 0 1 1 -36.8 -27.6 Z" fill="#cdc6e4" stroke="#332b66" stroke-width="16"/>
+</g>
+<g transform="translate(128 88) rotate(-18)">
+<path d="M-36.0 -27.0 A45.0 45.0 0 1 0 36.0 -27.0 A36.5 36.5 0 1 1 -36.0 -27.0 Z" fill="#cdc6e4"/>
+</g>
+<g transform="translate(128 89) rotate(-18)">
+<path d="M-28.8 -21.6 A36.0 36.0 0 1 0 28.8 -21.6 A29.2 29.2 0 1 1 -28.8 -21.6 Z" fill="#8a72d6" stroke="#332b66" stroke-width="5"/>
+<path d="M-19.8 22.3 A30.2 30.2 0 0 0 26.6 11.5" fill="none" stroke="#6a58ac" stroke-width="5.3999999999999995"/>
+<path d="M-31.7 -1.8 A31.3 31.3 0 0 0 -22.3 20.9" fill="none" stroke="#dcd2f7" stroke-width="4.32"/>
+</g>
+<path d="M132 60 Q134.2 71.8 142.5 74 Q134.2 76.2 132 88 Q129.8 76.2 121.5 74 Q129.8 71.8 132 60 Z" fill="#f1edfb" stroke="#332b66" stroke-width="6"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Cổ Tiên Tàn Hồn (Tà tu, Thường): tàn hồn cổ tiên, thân khói vàng nhạt, tóc trắng, vòng sáng sau đầu, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="540" cy="838" rx="290" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="520" cy="330" r="236" fill="none" stroke-width="46"/>
+    <circle cx="520" cy="330" r="236" fill="none" stroke="#e8c95c" stroke-width="20"/>
+    <path d="M330 480 C300 600 330 700 400 750 C440 790 520 800 600 780 C680 780 740 740 760 680 C790 700 800 730 790 760 C850 700 820 600 740 590 C700 584 680 610 660 600 C700 560 690 500 660 470 Z" fill="#e8dcae"/>
+    <path d="M400 560 C390 640 420 700 480 740 M520 600 C520 660 560 710 620 724" fill="none" stroke="#c9b878" stroke-width="16"/>
+    <path d="M400 570 C330 570 270 590 230 560" fill="none" stroke="#161616" stroke-width="86"/>
+    <path d="M400 570 C330 570 270 590 230 560" fill="none" stroke="#fbf3dc" stroke-width="42"/>
+    <path d="M206 540 L166 526 M200 562 L156 566 M210 584 L172 604" fill="none" stroke="#161616" stroke-width="22"/>
+    <path d="M440 160 C600 130 700 250 690 400 C690 500 720 560 690 630 L640 570 L616 640 L570 560 L520 600 L440 500 Z" fill="#f4f2ec"/>
+    <circle cx="440" cy="360" r="188" fill="#fbf3dc" stroke-width="22"/>
+    <path d="M280 262 C330 170 460 150 560 218 C620 270 632 360 610 440 C590 380 560 330 520 300 C520 340 500 340 480 300 C470 330 440 330 430 290 C400 320 340 310 280 262 Z" fill="#f4f2ec" stroke-width="18"/>
+    <ellipse cx="350" cy="488" rx="34" ry="28" fill="#f4f2ec" stroke-width="12"/>
+    <ellipse cx="315" cy="398" rx="44" ry="56" fill="#c9b878" stroke="none"/>
+    <ellipse cx="415" cy="398" rx="44" ry="56" fill="#c9b878" stroke="none"/>
+    <path d="M420 196 q-20 28 0 50 q20 -22 0 -50 Z" fill="#e8c95c" stroke-width="10"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="396" y="364" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="296" y="364" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M284 336 L340 356 M390 356 L446 336" fill="none" stroke-width="16"/>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hộ Sơn Trưởng Lão (Đạo tặc, Boss): người, dáng thân của nhân vật chính phóng to 1,15 lần; trưởng lão râu tóc bạc, đạo bào lam ngọc viền vàng, mũ quan vàng, bát quái trước ngực. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="300" ry="50" fill="#000" opacity=".3" filter="url(#soft)"/>
+    <g transform="translate(516 840) scale(1.15) translate(-516 -840)" stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Tay áo rộng, dải lụa -->
+      <path d="M400 540 C310 570 250 640 220 740 C260 736 280 750 290 780 C330 750 380 760 420 780 Z" fill="#2f6f86"/>
+      <path d="M240 726 C270 720 296 736 304 758" fill="none" stroke="#e0b84e" stroke-width="16"/>
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#2b3a48"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#374a5c"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#3d8aa0"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#2f6f86" stroke="none"/>
+      <path d="M363 744 Q492 784 619 744 L618 780 Q492 822 362 780 Z" fill="#e0b84e" stroke-width="14"/>
+      <!-- Cổ áo vắt chéo -->
+      <path d="M604 524 L500 668 L448 668 L560 520 Z" fill="#e0b84e" stroke-width="14"/>
+      <path d="M612 560 L540 668 L616 666 Z" fill="#f2f4f0" stroke-width="12"/>
+      <!-- Bát quái -->
+      <circle cx="450" cy="616" r="46" fill="#f2f4f0" stroke-width="15"/><path d="M450 570 a23 23 0 0 1 0 46 a23 23 0 0 0 0 46 a46 46 0 0 1 0 -92 Z" fill="#161616" stroke="none"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#e0b84e" stroke-width="16"/>
+      <path d="M546 674 L600 672 L596 740 L574 756 L552 740 Z" fill="#8fe0d0" stroke-width="14"/>
+      <!-- Giáp vai sắt -->
+      <path d="M340 600 Q384 586 430 600 L428 650 Q384 640 346 656 Q336 630 340 600 Z" fill="#9aa2aa"/>
+      <path d="M328 566 Q376 520 436 552 L432 610 Q384 596 336 614 Q322 590 328 566 Z" fill="#c9ced4"/>
+      <path d="M556 600 Q600 586 646 606 Q646 640 632 660 Q596 642 562 646 Z" fill="#9aa2aa"/>
+      <path d="M544 560 Q596 518 652 552 Q660 586 646 612 Q598 594 552 604 Z" fill="#c9ced4"/>
+      <g fill="#c9ced4" stroke-width="5"><circle cx="356" cy="576" r="7"/><circle cx="408" cy="568" r="7"/><circle cx="572" cy="580" r="7"/><circle cx="626" cy="574" r="7"/></g>
+      <!-- Tóc bạc dài -->
+      <path d="M300 360 C240 450 236 560 262 660 L306 620 L336 676 L380 560 Z" fill="#dfe3e6"/>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#f0c4a4"/>
+      <g clip-path="url(#dau)">
+        <path d="M720 120 L680 226 C600 246 470 262 380 330 C350 354 330 388 318 430 L300 500 L180 500 L180 100 Z" fill="#dfe3e6" stroke-width="14"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Râu bạc dài -->
+      <path d="M470 520 C500 490 540 494 574 506 C610 490 640 490 662 506 C676 570 650 640 600 700 C590 670 580 660 570 664 C560 690 550 700 536 706 C500 650 470 590 470 520 Z" fill="#f2f4f6" stroke-width="18"/>
+      <path d="M540 540 Q576 556 612 536" fill="none" stroke-width="12"/><path d="M530 580 C536 610 546 630 556 646 M610 570 C612 600 606 630 598 650" fill="none" stroke="#c3cdd6" stroke-width="11"/>
+      <!-- Mũ quan vàng -->
+      <path d="M390 208 L370 144 L430 172 L474 134 L518 172 L578 148 L566 212 Q480 180 390 208 Z" fill="#e0b84e"/>
+      <circle cx="476" cy="172" r="13" fill="#3d8aa0" stroke-width="9"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M470 350 L546 384 M606 384 L684 346" fill="none" stroke-width="38"/><path d="M470 350 L546 384 M606 384 L684 346" fill="none" stroke="#f2f4f6" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Hà Lý Tinh (Dã thú, Thường): cá chép tinh đứng bằng hai chân, vảy cam trắng, vây xoè, râu dài, quay mặt sang trái. Khung 1024, mặt đất cùng mức với nhân vật chính.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="500" cy="838" rx="260" ry="42" fill="#000" opacity=".28" filter="url(#soft)"/>
+
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Đuôi cá -->
+    <path d="M720 600 C800 560 850 480 930 460 C910 540 910 580 940 650 C860 640 800 670 730 690 Z" fill="#e8863a"/>
+    <path d="M790 606 L880 520 M800 630 L890 610" fill="none" stroke="#b85a22" stroke-width="13"/>
+    <!-- Vây lưng -->
+    <path d="M440 330 L520 190 L570 280 L640 230 L660 330 L730 320 L740 460 Z" fill="#e8863a"/>
+    <!-- Chân -->
+    <path d="M440 760 V820 M570 750 V820" fill="none" stroke-width="58"/><path d="M440 760 V816 M570 750 V816" fill="none" stroke="#e8a45a" stroke-width="18"/>
+    <path d="M370 838 Q376 796 440 800 L466 838 Z M500 838 Q506 796 570 800 L596 838 Z" fill="#e8a45a" stroke-width="18"/>
+    <!-- Thân cá -->
+    <path d="M200 520 C230 370 400 290 560 340 C690 380 760 520 760 640 C700 740 600 790 470 786 C320 780 190 680 200 520 Z" fill="#f2ede2"/>
+    <path d="M330 366 C400 310 520 316 600 356 C620 430 560 480 480 450 C400 440 340 420 330 366 Z M640 480 C700 480 740 560 748 630 C700 660 640 620 630 560 Z" fill="#e8863a" stroke="none"/>
+    <path d="M540 520 q22 26 44 0 M590 570 q22 26 44 0 M540 620 q22 26 44 0 M640 640 q22 26 44 0 M590 680 q22 26 44 0 M640 460 q22 26 44 0" fill="none" stroke="#c9b896" stroke-width="13"/>
+    <path d="M480 420 Q540 540 470 680" fill="none" stroke-width="14"/>
+    <path d="M200 520 C230 370 400 290 560 340 C690 380 760 520 760 640 C700 740 600 790 470 786 C320 780 190 680 200 520 Z" fill="none"/>
+    <!-- Vây tay -->
+    <path d="M500 610 C440 620 380 670 370 740 C430 730 450 740 470 760 C500 730 540 690 550 640 Z" fill="#e8863a"/>
+    <!-- Miệng, râu -->
+    <path d="M196 560 C150 570 150 630 200 640 C250 646 290 620 280 590 C260 566 230 556 196 560 Z" fill="#e8a45a" stroke-width="18"/><path d="M170 602 H250" fill="none" stroke-width="11"/>
+    <path d="M250 644 C240 700 200 720 160 716 M290 626 C300 690 280 730 250 750" fill="none" stroke-width="15"/>
+    <!-- Mắt và lông mày nhíu -->
+    <rect x="380" y="450" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <rect x="280" y="450" width="38" height="72" rx="19" fill="#161616" stroke="none"/>
+    <path d="M268 422 L324 442 M374 442 L430 422" fill="none" stroke-width="16"/>
+  </g>
+</svg>

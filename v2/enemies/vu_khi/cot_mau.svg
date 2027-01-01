@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -90 790 180" width="790" height="180">
+  <title>Cốt Mâu (vũ khí kẻ thù): giáo cán gỗ mục, mũi xương. Điểm cầm = gốc toạ độ (0, 0) ở cán; mũi hướng +x, tại x = 530.</title>
+  <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-200" y="-15" width="570" height="30" rx="13" fill="#6b5040"/>
+    <path d="M-60 -15 L-44 15 M-24 -15 L-8 15 M12 -15 L28 15" fill="none" stroke="#4c6152" stroke-width="10"/>
+    <path d="M340 -20 L380 -54 L420 -34 L530 0 L420 34 L380 54 L340 20 Z" fill="#e6e0cc"/>
+    <path d="M390 0 H470" fill="none" stroke="#b4ad96" stroke-width="10"/>
+    <path d="M330 14 L306 70 L336 56 L352 78 L362 20 Z" fill="#b3322b" stroke-width="13"/>
+    <path d="M326 -20 V20 M348 -20 V20" fill="none" stroke-width="12"/>
+  </g>
+</svg>

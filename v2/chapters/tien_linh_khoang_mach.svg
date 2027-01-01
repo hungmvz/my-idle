@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Sa bàn Chapter 39, Tiên Linh Khoáng Mạch. Sinh bằng specs/mockup/ve_100_chapter/sa_ban.mjs -->
+  <g stroke="#161616" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="190" rx="108" ry="8" fill="#000" opacity=".35" stroke="none"/>
+  <path d="M10 130H230V172Q230 182 220 182H20Q10 182 10 172Z" fill="#3f4a6a" stroke-width="3.5"/>
+  <path d="M40 148 l4 6 l-4 6 l-4 -6 Z" fill="#7fe0f0" stroke="none"/><path d="M96 160 l4 6 l-4 6 l-4 -6 Z" fill="#7fe0f0" stroke="none"/><path d="M150 148 l4 6 l-4 6 l-4 -6 Z" fill="#7fe0f0" stroke="none"/><path d="M200 162 l4 6 l-4 6 l-4 -6 Z" fill="#7fe0f0" stroke="none"/>
+  <rect x="10" y="58" width="220" height="84" rx="10" fill="#6a78a0" stroke-width="3.5"/>
+  <rect x="18" y="64" width="204" height="70" rx="6" fill="#8a96b8"/>
+  <g><g transform="translate(60 92)"><path d="M-45 0 L-14.4 -47.519999999999996 L0 -66 L18 -39.6 L45 0 Z" fill="#6a78a0" /><path d="M0 -66 L18 -39.6 L45 0 H7.2 L-1.8 -33 Z" fill="#535f82" stroke="none"/><path d="M-45 0 L-14.4 -47.519999999999996 L0 -66 L18 -39.6 L45 0" fill="none" /></g>
+  <g transform="translate(180 92)"><path d="M-48 0 L-15.36 -51.839999999999996 L0 -72 L19.200000000000003 -43.199999999999996 L48 0 Z" fill="#6a78a0" /><path d="M0 -72 L19.200000000000003 -43.199999999999996 L48 0 H7.68 L-1.92 -36 Z" fill="#535f82" stroke="none"/><path d="M-48 0 L-15.36 -51.839999999999996 L0 -72 L19.200000000000003 -43.199999999999996 L48 0" fill="none" /></g>
+  <g transform="translate(120 96)"><path d="M-42 0 L-13.44 -60.48 L0 -84 L16.8 -50.4 L42 0 Z" fill="#5a6890" /><path d="M0 -84 L16.8 -50.4 L42 0 H6.72 L-1.68 -42 Z" fill="#485373" stroke="none"/><path d="M-42 0 L-13.44 -60.48 L0 -84 L16.8 -50.4 L42 0" fill="none" /></g></g>
+  <g transform="translate(120 104) scale(0.55)"><path d="M-6 0 L-14 -24 L-4 -34 L-12 -60 L2 -84 L0 -58 L12 -46 L4 -26 L12 -8 Z" fill="#26283f" /><path d="M-3 -8 L-7 -24 L1 -34 L-5 -58 L0 -68 L-3 -56 L6 -45 L-1 -26 L5 -11 Z" fill="#1a1830" stroke="none"/></g>
+  <g transform="translate(52 124) scale(1.1)"><path d="M-13 0 L-17 -14 L-11 -22 L-4 -12 L-4 0 Z M5 0 L6 -13 L13 -21 L18 -11 L14 0 Z" fill="#7fd8f0" stroke-width="2.2"/><path d="M-7 0 L-8 -28 L0 -40 L8 -28 L7 0 Z" fill="#7fd8f0" /><path d="M-5 -2 L-6 -27 L0 -36 L-1 -2 Z" fill="#e8f8fc" stroke="none"/></g>
+  <g transform="translate(186 124) scale(1.15)"><path d="M-13 0 L-17 -14 L-11 -22 L-4 -12 L-4 0 Z M5 0 L6 -13 L13 -21 L18 -11 L14 0 Z" fill="#c08aff" stroke-width="2.2"/><path d="M-7 0 L-8 -28 L0 -40 L8 -28 L7 0 Z" fill="#c08aff" /><path d="M-5 -2 L-6 -27 L0 -36 L-1 -2 Z" fill="#f1e5ff" stroke="none"/></g>
+  <g transform="translate(92 128) scale(0.65)"><path d="M-13 0 L-17 -14 L-11 -22 L-4 -12 L-4 0 Z M5 0 L6 -13 L13 -21 L18 -11 L14 0 Z" fill="#8ff0d0" stroke-width="2.2"/><path d="M-7 0 L-8 -28 L0 -40 L8 -28 L7 0 Z" fill="#8ff0d0" /><path d="M-5 -2 L-6 -27 L0 -36 L-1 -2 Z" fill="#e9fcf6" stroke="none"/></g>
+  <g transform="translate(138 124) scale(0.7)"><ellipse cx="0" cy="0" rx="44" ry="10.559999999999999" fill="#8ff0e0" /><path d="M-22 -1 h15.399999999999999 M4.4 3 h17.6" fill="none" stroke="#e9fcf9" stroke-width="1.8"/></g>
+  <g transform="translate(214 128) scale(0.8)"><path d="M-12 0 L-9 -9 L1 -13 L10 -8 L13 0 Z" fill="#8d97a2" stroke-width="2.2"/></g>
+  </g>
+</svg>

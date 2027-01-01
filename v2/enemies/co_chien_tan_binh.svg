@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Cổ Chiến Tàn Binh (Đạo tặc, Tinh nhuệ): người, cùng dáng thân và khung toạ độ với nhân vật chính; tàn binh giáp đồng xanh rỉ, tên cắm sau lưng, mũ trụ sứt. Lật ngang để quay mặt sang trái. Vũ khí là file riêng.</title>
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="dau"><circle cx="470" cy="370" r="206"/></clipPath>
+  </defs>
+  <!-- Vẽ theo hướng của nhân vật chính (quay phải) rồi lật ngang -->
+  <g transform="translate(1024 0) scale(-1 1)">
+    <ellipse cx="516" cy="836" rx="250" ry="44" fill="#000" opacity=".28" filter="url(#soft)"/>
+    <g stroke="#161616" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Tên cắm sau lưng -->
+      <path d="M400 640 L240 560 M400 700 L232 690" fill="none" stroke-width="34"/><path d="M400 640 L240 560 M400 700 L232 690" fill="none" stroke="#c9a46a" stroke-width="12"/>
+      <path d="M262 552 L196 512 L200 560 L240 584 Z M250 676 L180 662 L196 692 L176 720 L250 708 Z" fill="#b8323c" stroke-width="14"/>
+      <!-- Giày -->
+      <rect x="388" y="772" width="112" height="68" rx="26" fill="#4a4236"/>
+      <rect x="522" y="772" width="118" height="68" rx="26" fill="#5a5042"/>
+      <!-- Áo -->
+      <path d="M370 520 L604 520 C620 610 626 700 618 780 Q492 822 362 780 C354 700 358 610 370 520 Z" fill="#7a5a44"/>
+      <path d="M378 560 C368 630 366 700 370 770 L410 782 C404 710 406 640 418 566 Z" fill="#5e4434" stroke="none"/>
+      <!-- Giáp vảy đồng rỉ -->
+      <path d="M400 560 L610 560 Q618 620 616 668 L396 672 Z" fill="#5f9a86" stroke-width="16"/>
+      <path d="M420 596 q22 20 44 0 q22 20 44 0 q22 20 44 0 q22 20 44 0 M430 634 q22 20 44 0 q22 20 44 0 q22 20 44 0" fill="none" stroke-width="9"/>
+      <path d="M366 726 L426 732 L424 800 L364 784 Z M560 732 L618 726 L618 784 L564 800 Z" fill="#5f9a86" stroke-width="14"/>
+      <!-- Đai -->
+      <path d="M362 668 Q492 690 616 668 L618 708 Q492 730 362 708 Z" fill="#4a3a2c" stroke-width="16"/>
+      <!-- Giáp vai sắt -->
+      <path d="M340 600 Q384 586 430 600 L428 650 Q384 640 346 656 Q336 630 340 600 Z" fill="#4a7a6a"/>
+      <path d="M328 566 Q376 520 436 552 L432 610 Q384 596 336 614 Q322 590 328 566 Z" fill="#6fae98"/>
+      <path d="M556 600 Q600 586 646 606 Q646 640 632 660 Q596 642 562 646 Z" fill="#4a7a6a"/>
+      <path d="M544 560 Q596 518 652 552 Q660 586 646 612 Q598 594 552 604 Z" fill="#6fae98"/>
+      <g fill="#c9ced4" stroke-width="5"><circle cx="356" cy="576" r="7"/><circle cx="408" cy="568" r="7"/><circle cx="572" cy="580" r="7"/><circle cx="626" cy="574" r="7"/></g>
+      <!-- Đầu -->
+      <circle cx="470" cy="370" r="206" fill="#b9b39a"/>
+      <g clip-path="url(#dau)">
+        <path d="M530 520 L560 506 L590 520 L624 502" fill="none" stroke-width="12"/>
+        <path d="M400 420 L380 460 L404 480 L386 520" fill="none" stroke="#7d785f" stroke-width="12"/>
+        <path d="M572 440 L560 474 L584 474" fill="none" stroke="#7d785f" stroke-width="10"/>
+      </g>
+      <circle cx="470" cy="370" r="206" fill="none"/>
+      <!-- Mũ trụ sứt, che gáy -->
+      <path d="M256 330 C250 200 350 130 470 130 C590 130 684 210 694 330 L640 316 L620 336 L590 308 Q470 290 390 330 L380 470 L330 540 L272 490 Z" fill="#5f9a86"/>
+      <path d="M262 326 Q470 250 690 312" fill="none" stroke="#c9a452" stroke-width="22"/>
+      <path d="M440 134 L452 70 L500 70 L506 134 Z" fill="#c9a452" stroke-width="18"/>
+      <path d="M476 74 C440 40 380 50 330 90 C360 96 370 116 366 136 C400 110 440 100 470 104 Z" fill="#8a2c2c" stroke-width="18"/>
+      <path d="M560 180 L540 214 L570 230 L556 262" fill="none" stroke-width="12"/>
+      <path d="M340 200 q26 -24 56 -28 M320 250 q8 -14 18 -20" fill="none" stroke="#9fd0bd" stroke-width="14"/>
+      <!-- Mắt và lông mày nhíu -->
+      <rect x="496" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <rect x="614" y="396" width="42" height="80" rx="21" fill="#161616" stroke="none"/>
+      <path d="M484 362 L546 382 M606 382 L666 362" fill="none" stroke-width="18"/>
+    </g>
+  </g>
+</svg>
